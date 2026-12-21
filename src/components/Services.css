@@ -1,0 +1,644 @@
+/* =========================================
+   NATIONAL TRAVELS - SERVICES SECTION
+========================================= */
+
+.nt-services-section {
+    --nt-navy: #10264d;
+    --nt-dark: #09182f;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    padding: 15px 0;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(32, 74, 135, 0.12),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at bottom right,
+            rgba(255, 193, 7, 0.16),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #edf3fc,
+            #ffffff 50%,
+            #fff7e7
+        );
+}
+
+.nt-services-section,
+.nt-services-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.nt-services-heading {
+    max-width: 850px;
+
+    margin: 0 auto 40px;
+    padding: 0 15px;
+
+    text-align: center;
+}
+
+.nt-services-label {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 9px 20px;
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff;
+
+    border: 1px solid #204a87;
+    border-left: 4px solid #ffc107;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    box-shadow: 0 4px 12px rgba(16, 38, 77, 0.15);
+}
+
+.nt-services-label i {
+    color: #ffc107;
+    font-size: 17px;
+}
+
+.nt-services-heading h2 {
+    margin: 0 0 16px;
+
+    color: #10264d;
+
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 850;
+    line-height: 1.3;
+}
+
+.nt-services-heading h2 span {
+    color: #d95515;
+}
+
+.nt-services-divider {
+    width: 125px;
+    height: 5px;
+
+    margin: 0 auto 20px;
+
+    background: linear-gradient(
+        90deg,
+        #10264d 0%,
+        #10264d 45%,
+        #f26522 45%,
+        #f26522 80%,
+        #ffc107 80%,
+        #ffc107 100%
+    );
+
+    border-radius: 20px;
+}
+
+.nt-services-heading p {
+    max-width: 780px;
+
+    margin: 0 auto;
+
+    color: #34465e;
+
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* =========================================
+   EQUAL HEIGHT GRID
+========================================= */
+
+.nt-services-section .row > div {
+    display: flex;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.nt-service-card {
+    --service-primary: #10264d;
+    --service-secondary: #204a87;
+    --service-bg-start: #ffffff;
+    --service-bg-end: #edf4ff;
+    --service-border: #b6cbed;
+    --service-icon-bg: #10264d;
+    --service-icon-text: #ffc107;
+
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+
+    background: linear-gradient(
+        145deg,
+        var(--service-bg-start),
+        var(--service-bg-end)
+    );
+
+    border: 1px solid var(--service-border);
+    border-radius: 15px;
+
+    box-shadow: 0 7px 25px rgba(16, 38, 77, 0.10);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease,
+        border-color 0.35s ease;
+}
+
+/* =========================================
+   BLUE COLOUR COMBINATION
+========================================= */
+
+.nt-services-section .row > div:nth-child(3n + 1)
+.nt-service-card {
+    --service-primary: #10264d;
+    --service-secondary: #204a87;
+    --service-bg-start: #ffffff;
+    --service-bg-end: #e3edfc;
+    --service-border: #b6cbed;
+    --service-icon-bg: #10264d;
+    --service-icon-text: #ffc107;
+}
+
+/* =========================================
+   ORANGE COLOUR COMBINATION
+========================================= */
+
+.nt-services-section .row > div:nth-child(3n + 2)
+.nt-service-card {
+    --service-primary: #a93e0c;
+    --service-secondary: #f26522;
+    --service-bg-start: #ffffff;
+    --service-bg-end: #ffeadb;
+    --service-border: #f4bd96;
+    --service-icon-bg: #b9430b;
+    --service-icon-text: #ffffff;
+}
+
+/* =========================================
+   GOLDEN YELLOW COLOUR COMBINATION
+========================================= */
+
+.nt-services-section .row > div:nth-child(3n + 3)
+.nt-service-card {
+    --service-primary: #10264d;
+    --service-secondary: #ffc107;
+    --service-bg-start: #ffffff;
+    --service-bg-end: #fff1c5;
+    --service-border: #e9cc73;
+    --service-icon-bg: #ffc107;
+    --service-icon-text: #10264d;
+}
+
+/* =========================================
+   SERVICE IMAGE
+========================================= */
+
+.nt-service-image {
+    position: relative;
+    overflow: hidden;
+
+    width: 100%;
+    aspect-ratio: 350 / 250;
+
+    background: #e3ecfa;
+}
+
+.nt-service-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.6s ease;
+}
+
+.nt-service-image-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(9, 24, 47, 0.08),
+        transparent 45%,
+        rgba(9, 24, 47, 0.50)
+    );
+
+    pointer-events: none;
+}
+
+/* =========================================
+   SERVICE NUMBER BADGE
+========================================= */
+
+.nt-service-number {
+    position: absolute;
+    top: 13px;
+    right: 13px;
+    z-index: 2;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    background: #10264d;
+    color: #ffffff;
+
+    border: 2px solid #ffc107;
+    border-radius: 9px;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    box-shadow: 0 4px 15px rgba(9, 24, 47, 0.25);
+}
+
+/* =========================================
+   SERVICE CONTENT
+========================================= */
+
+.nt-service-body {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    flex: 1;
+    min-width: 0;
+
+    padding: 45px 23px 26px;
+}
+
+/* =========================================
+   FLOATING SERVICE ICON
+========================================= */
+
+.nt-service-icon {
+    position: absolute;
+    top: -32px;
+    left: 23px;
+    z-index: 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    background: var(--service-icon-bg);
+    color: var(--service-icon-text);
+
+    border: 4px solid #ffffff;
+    border-radius: 14px 14px 14px 4px;
+
+    font-size: 26px;
+
+    box-shadow: 0 5px 18px rgba(16, 38, 77, 0.20);
+
+    transition:
+        transform 0.35s ease,
+        background 0.35s ease,
+        color 0.35s ease;
+}
+
+/* =========================================
+   SERVICE TITLE
+========================================= */
+
+.nt-service-body h3 {
+    width: 100%;
+    margin: 0 0 12px;
+
+    color: var(--service-primary);
+
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.45;
+
+    overflow-wrap: anywhere;
+
+    transition: color 0.3s ease;
+}
+
+/* =========================================
+   SERVICE TITLE UNDERLINE
+========================================= */
+
+.nt-service-line {
+    width: 65px;
+    height: 4px;
+
+    margin-bottom: 15px;
+
+    background: linear-gradient(
+        90deg,
+        #f26522 60%,
+        #ffc107 60%
+    );
+
+    border-radius: 20px;
+
+    transition: width 0.35s ease;
+}
+
+/* =========================================
+   SERVICE DESCRIPTION
+========================================= */
+
+.nt-service-body p {
+    width: 100%;
+    margin: 0;
+
+    color: #34465e;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.85;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   LOGO COLOUR BOTTOM STRIP
+========================================= */
+
+.nt-service-bottom {
+    display: flex;
+
+    width: 100%;
+    height: 5px;
+
+    margin-top: auto;
+}
+
+.nt-service-bottom span:nth-child(1) {
+    width: 50%;
+    background: #10264d;
+}
+
+.nt-service-bottom span:nth-child(2) {
+    width: 32%;
+    background: #f26522;
+}
+
+.nt-service-bottom span:nth-child(3) {
+    width: 18%;
+    background: #ffc107;
+}
+
+/* =========================================
+   PREMIUM HOVER EFFECTS
+========================================= */
+
+@media (hover: hover) {
+
+    .nt-service-card:hover {
+        transform: translateY(-7px);
+
+        border-color: var(--service-secondary);
+
+        box-shadow:
+            0 15px 35px rgba(16, 38, 77, 0.18);
+    }
+
+    .nt-service-card:hover .nt-service-image img {
+        transform: scale(1.08);
+    }
+
+    .nt-service-card:hover .nt-service-icon {
+        background: #10264d;
+        color: #ffc107;
+
+        transform: translateY(-4px) rotate(-5deg);
+    }
+
+    .nt-service-card:hover .nt-service-body h3 {
+        color: #b9430b;
+    }
+
+    .nt-service-card:hover .nt-service-line {
+        width: 110px;
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .nt-services-section {
+        padding: 45px 0;
+    }
+
+    .nt-services-heading {
+        margin-bottom: 30px;
+    }
+
+    .nt-services-heading h2 {
+        font-size: 34px;
+    }
+
+    .nt-service-body {
+        padding: 40px 20px 23px;
+    }
+
+    .nt-service-body h3 {
+        font-size: 20px;
+    }
+
+    .nt-service-icon {
+        left: 20px;
+        top: -29px;
+
+        width: 59px;
+        height: 59px;
+
+        font-size: 23px;
+    }
+
+    .nt-service-body p {
+        font-size: 14px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .nt-services-section {
+        padding: 35px 0;
+    }
+
+    .nt-services-heading {
+        margin-bottom: 25px;
+        padding: 0 5px;
+    }
+
+    .nt-services-label {
+        padding: 8px 14px;
+        margin-bottom: 12px;
+
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .nt-services-heading h2 {
+        font-size: 28px;
+        line-height: 1.4;
+    }
+
+    .nt-services-heading p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .nt-services-divider {
+        width: 95px;
+        height: 4px;
+
+        margin-bottom: 15px;
+    }
+
+    .nt-service-card {
+        border-radius: 12px;
+    }
+
+    .nt-service-image {
+        aspect-ratio: 350 / 250;
+    }
+
+    .nt-service-body {
+        padding: 37px 18px 22px;
+    }
+
+    .nt-service-icon {
+        top: -27px;
+        left: 18px;
+
+        width: 55px;
+        height: 55px;
+
+        border-width: 3px;
+        border-radius: 11px 11px 11px 3px;
+
+        font-size: 22px;
+    }
+
+    .nt-service-number {
+        top: 10px;
+        right: 10px;
+
+        width: 35px;
+        height: 35px;
+
+        font-size: 14px;
+    }
+
+    .nt-service-body h3 {
+        font-size: 19px;
+    }
+
+    .nt-service-body p {
+        font-size: 13px;
+        line-height: 1.85;
+    }
+
+    .nt-service-line {
+        width: 50px;
+        height: 3px;
+
+        margin-bottom: 12px;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .nt-services-heading h2 {
+        font-size: 24px;
+    }
+
+    .nt-service-body {
+        padding: 35px 15px 20px;
+    }
+
+    .nt-service-body h3 {
+        font-size: 17px;
+    }
+
+    .nt-service-body p {
+        font-size: 12px;
+    }
+
+    .nt-service-icon {
+        left: 15px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-service-card,
+    .nt-service-image img,
+    .nt-service-icon,
+    .nt-service-body h3,
+    .nt-service-line {
+        transition: none;
+    }
+
+    .nt-service-card:hover,
+    .nt-service-card:hover .nt-service-image img,
+    .nt-service-card:hover .nt-service-icon {
+        transform: none;
+    }
+}

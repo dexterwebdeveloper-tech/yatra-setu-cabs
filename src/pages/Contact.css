@@ -1,0 +1,816 @@
+/* ==========================================
+   YATRA SETU CABS - CONTACT SECTION
+========================================== */
+
+.ysc-contact-section {
+    --ysc-orange: #f7941d;
+    --ysc-brown: #482014;
+    --ysc-navy: #092d46;
+    --ysc-gold: #ffb347;
+    --ysc-cream: #fff3e5;
+
+    position: relative;
+    padding: 65px 0;
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #fff1df 0%,
+        #ffffff 45%,
+        #f9e9d9 100%
+    );
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.ysc-contact-heading {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 38px;
+}
+
+.ysc-contact-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    padding: 8px 16px;
+
+    background: #ffe6c8;
+    color: #874008;
+
+    border: 1px solid #f5c58b;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ysc-contact-heading h2 {
+    color: #482014;
+    font-size: clamp(30px, 4vw, 46px);
+    font-weight: 800;
+    line-height: 1.25;
+    margin: 16px 0;
+}
+
+.ysc-contact-heading h2 em {
+    color: #c56508;
+    font-style: normal;
+}
+
+.ysc-contact-heading p {
+    color: #725345;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 18px auto 0;
+    max-width: 760px;
+}
+
+.ysc-contact-heading-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.ysc-contact-heading-line span {
+    width: 30px;
+    height: 4px;
+    background: #482014;
+    border-radius: 10px;
+}
+
+.ysc-contact-heading-line span:nth-child(2) {
+    width: 50px;
+    background: #f7941d;
+}
+
+.ysc-contact-heading-line span:nth-child(3) {
+    background: #092d46;
+}
+
+/* ==========================================
+   CONTACT CARD COMMON DESIGN
+========================================== */
+
+.ysc-contact-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    min-height: 355px;
+
+    padding: 27px;
+
+    background: var(--card-bg);
+    color: var(--card-text);
+
+    border-radius: 18px;
+    border-bottom: 5px solid var(--card-border);
+
+    overflow: hidden;
+    isolation: isolate;
+
+    box-shadow: 0 8px 25px rgba(72, 32, 20, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* Phone Card */
+
+.ysc-phone-card {
+    --card-bg: linear-gradient(
+        145deg,
+        #69351f,
+        #482014
+    );
+
+    --card-text: #ffffff;
+    --card-label: #ffb347;
+    --card-description: #f4ddd0;
+    --card-border: #f7941d;
+    --card-icon-bg: #f7941d;
+    --card-icon-color: #482014;
+    --card-btn-bg: #f7941d;
+    --card-btn-color: #482014;
+}
+
+/* Email Card */
+
+.ysc-email-card {
+    --card-bg: linear-gradient(
+        145deg,
+        #ffb347,
+        #f7941d
+    );
+
+    --card-text: #482014;
+    --card-label: #69351f;
+    --card-description: #482014;
+    --card-border: #482014;
+    --card-icon-bg: #ffffff;
+    --card-icon-color: #482014;
+    --card-btn-bg: #482014;
+    --card-btn-color: #ffffff;
+}
+
+/* Address Card */
+
+.ysc-address-card {
+    --card-bg: linear-gradient(
+        145deg,
+        #174763,
+        #092d46
+    );
+
+    --card-text: #ffffff;
+    --card-label: #ffb347;
+    --card-description: #e0ebf3;
+    --card-border: #f7941d;
+    --card-icon-bg: #ffb347;
+    --card-icon-color: #482014;
+    --card-btn-bg: #ffb347;
+    --card-btn-color: #482014;
+}
+
+/* Decorative Shapes */
+
+.ysc-contact-card::before {
+    content: "";
+    position: absolute;
+    top: -65px;
+    right: -55px;
+
+    width: 190px;
+    height: 190px;
+
+    border: 25px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+.ysc-contact-card::after {
+    content: "";
+    position: absolute;
+    bottom: -65px;
+    left: -45px;
+
+    width: 170px;
+    height: 170px;
+
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+.ysc-contact-number {
+    position: absolute;
+    top: 17px;
+    right: 23px;
+
+    color: var(--card-text);
+    opacity: 0.13;
+
+    font-size: 55px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.ysc-contact-bg-icon {
+    position: absolute;
+    right: -10px;
+    bottom: 65px;
+
+    color: var(--card-text);
+    opacity: 0.06;
+
+    font-size: 135px;
+
+    transform: rotate(-15deg);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* ==========================================
+   CONTACT ICON
+========================================== */
+
+.ysc-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+
+    background: var(--card-icon-bg);
+    color: var(--card-icon-color);
+
+    border-radius: 16px;
+    font-size: 27px;
+
+    margin-bottom: 23px;
+
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+
+    transition: transform 0.3s ease;
+}
+
+/* ==========================================
+   CONTACT CARD CONTENT
+========================================== */
+
+.ysc-contact-content {
+    position: relative;
+    flex: 1;
+}
+
+.ysc-contact-label {
+    display: block;
+    color: var(--card-label);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+
+    margin-bottom: 9px;
+}
+
+.ysc-contact-content h3 {
+    color: var(--card-text) !important;
+
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.35;
+
+    margin: 0 0 13px;
+}
+
+.ysc-contact-line {
+    width: 48px;
+    height: 3px;
+
+    background: var(--card-label);
+    border-radius: 10px;
+
+    margin-bottom: 16px;
+}
+
+.ysc-contact-content p {
+    color: var(--card-description) !important;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    margin-bottom: 18px;
+}
+
+.ysc-contact-value {
+    display: block;
+
+    color: var(--card-text) !important;
+    font-size: 21px;
+    font-weight: 800;
+    line-height: 1.6;
+
+    text-decoration: none !important;
+    overflow-wrap: anywhere;
+
+    margin-bottom: 22px;
+}
+
+.ysc-contact-email {
+    font-size: 16px;
+}
+
+.ysc-contact-address {
+    color: var(--card-description) !important;
+
+    font-size: 14px;
+    font-style: normal;
+    line-height: 1.8;
+
+    margin-bottom: 22px;
+}
+
+.ysc-contact-address strong {
+    display: inline-block;
+
+    color: #ffb347;
+    font-size: 17px;
+    font-weight: 800;
+
+    margin-bottom: 5px;
+}
+
+/* ==========================================
+   CONTACT BUTTONS
+========================================== */
+
+.ysc-contact-btn {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    width: 100%;
+    min-height: 46px;
+
+    padding: 13px 16px;
+    margin-top: auto;
+
+    background: var(--card-btn-bg) !important;
+    color: var(--card-btn-color) !important;
+
+    border: 1px solid transparent;
+    border-radius: 9px;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition: 0.3s ease;
+}
+
+.ysc-contact-btn i:last-child {
+    margin-left: auto;
+    font-size: 12px;
+}
+
+.ysc-contact-btn:hover {
+    background: #ffffff !important;
+    color: #482014 !important;
+
+    border-color: #f7941d;
+}
+
+.ysc-contact-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 16px 35px rgba(72, 32, 20, 0.22);
+}
+
+.ysc-contact-card:hover .ysc-contact-icon {
+    transform: rotate(-7deg) scale(1.05);
+}
+
+/* ==========================================
+   GOOGLE MAP CARD
+========================================== */
+
+.ysc-contact-map-card {
+    position: relative;
+
+    margin-top: 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #ead4bd;
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(72, 32, 20, 0.12);
+}
+
+/* Map Header */
+
+.ysc-contact-map-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 24px;
+
+    background: linear-gradient(
+        120deg,
+        #482014,
+        #69351f
+    );
+
+    border-bottom: 4px solid #f7941d;
+}
+
+.ysc-contact-map-heading {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    min-width: 0;
+}
+
+.ysc-contact-map-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 60px;
+    width: 60px;
+    height: 60px;
+
+    background: #f7941d;
+    color: #482014;
+
+    border-radius: 13px;
+    font-size: 25px;
+}
+
+.ysc-contact-map-heading span {
+    color: #ffb347;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ysc-contact-map-heading h3 {
+    color: #ffffff !important;
+
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 5px 0;
+}
+
+.ysc-contact-map-heading p {
+    color: #f7d9bf !important;
+    font-size: 13px;
+    margin: 0;
+}
+
+.ysc-contact-map-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    flex-shrink: 0;
+
+    padding: 13px 18px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition: 0.3s ease;
+}
+
+.ysc-contact-map-btn:hover {
+    background: #ffffff !important;
+    color: #482014 !important;
+}
+
+/* Google Map iframe */
+
+.ysc-contact-map-body {
+    width: 100%;
+    padding: 8px;
+
+    background: #fff3e5;
+}
+
+.ysc-contact-map-body iframe {
+    display: block;
+
+    width: 100% !important;
+    height: 420px !important;
+
+    border: 0 !important;
+    border-radius: 9px;
+}
+
+/* Map Bottom Details */
+
+.ysc-contact-map-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 17px 23px;
+
+    background: #fff0dc;
+
+    color: #482014;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ysc-contact-map-footer > div,
+.ysc-contact-map-footer > a {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: #482014 !important;
+
+    text-decoration: none !important;
+    overflow-wrap: anywhere;
+}
+
+.ysc-contact-map-footer i {
+    color: #b85c09;
+    font-size: 16px;
+}
+
+/* Bottom Logo Colour Strip */
+
+.ysc-contact-color-strip {
+    display: flex;
+    width: 100%;
+    height: 6px;
+}
+
+.ysc-contact-color-strip span {
+    flex: 1;
+    background: #482014;
+}
+
+.ysc-contact-color-strip span:nth-child(2) {
+    flex: 2;
+    background: #f7941d;
+}
+
+.ysc-contact-color-strip span:nth-child(3) {
+    background: #092d46;
+}
+
+/* Keyboard Accessibility */
+
+.ysc-contact-section a:focus-visible {
+    outline: 3px solid #ffb347;
+    outline-offset: 4px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1199px) {
+    .ysc-contact-card {
+        padding: 22px;
+    }
+
+    .ysc-contact-content h3 {
+        font-size: 21px;
+    }
+
+    .ysc-contact-email {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 991px) {
+    .ysc-contact-section {
+        padding: 45px 0;
+    }
+
+    .ysc-contact-card {
+        padding: 18px;
+    }
+
+    .ysc-contact-content h3 {
+        font-size: 19px;
+    }
+
+    .ysc-contact-content p,
+    .ysc-contact-address {
+        font-size: 13px;
+    }
+
+    .ysc-contact-value {
+        font-size: 18px;
+    }
+
+    .ysc-contact-email {
+        font-size: 13px;
+    }
+
+    .ysc-contact-icon {
+        width: 55px;
+        height: 55px;
+        font-size: 23px;
+    }
+
+    .ysc-contact-map-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .ysc-contact-map-btn {
+        align-self: flex-start;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+    .ysc-contact-section {
+        padding: 30px 0;
+    }
+
+    .ysc-contact-heading {
+        margin-bottom: 25px;
+    }
+
+    .ysc-contact-subtitle {
+        font-size: 9px;
+        letter-spacing: 0.7px;
+        padding: 7px 11px;
+    }
+
+    .ysc-contact-heading h2 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .ysc-contact-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ysc-contact-card {
+        min-height: auto;
+        padding: 22px;
+        border-radius: 13px;
+    }
+
+    .ysc-contact-icon {
+        width: 53px;
+        height: 53px;
+        font-size: 23px;
+
+        border-radius: 12px;
+        margin-bottom: 17px;
+    }
+
+    .ysc-contact-content h3 {
+        font-size: 22px;
+    }
+
+    .ysc-contact-content p {
+        font-size: 13px;
+        margin-bottom: 13px;
+    }
+
+    .ysc-contact-value {
+        font-size: 20px;
+        margin-bottom: 17px;
+    }
+
+    .ysc-contact-email {
+        font-size: 16px;
+    }
+
+    .ysc-contact-address {
+        font-size: 13px;
+    }
+
+    .ysc-contact-btn {
+        font-size: 13px;
+        padding: 11px 14px;
+    }
+
+    .ysc-contact-card:hover {
+        transform: none;
+    }
+
+    .ysc-contact-map-card {
+        border-radius: 12px;
+        margin-top: 0;
+    }
+
+    .ysc-contact-map-header {
+        padding: 16px;
+        gap: 16px;
+    }
+
+    .ysc-contact-map-heading {
+        gap: 11px;
+        align-items: flex-start;
+    }
+
+    .ysc-contact-map-icon {
+        flex-basis: 43px;
+        width: 43px;
+        height: 43px;
+
+        font-size: 18px;
+        border-radius: 9px;
+    }
+
+    .ysc-contact-map-heading span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .ysc-contact-map-heading h3 {
+        font-size: 18px;
+    }
+
+    .ysc-contact-map-heading p {
+        font-size: 11px;
+    }
+
+    .ysc-contact-map-btn {
+        width: 100%;
+        padding: 12px;
+        font-size: 12px;
+    }
+
+    .ysc-contact-map-body {
+        padding: 5px;
+    }
+
+    .ysc-contact-map-body iframe {
+        height: 300px !important;
+        border-radius: 7px;
+    }
+
+    .ysc-contact-map-footer {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 14px;
+        gap: 10px;
+
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .ysc-contact-card,
+    .ysc-contact-icon,
+    .ysc-contact-btn,
+    .ysc-contact-map-btn {
+        transition: none !important;
+        transform: none !important;
+    }
+}

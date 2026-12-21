@@ -1,0 +1,986 @@
+/* =========================================
+   NATIONAL TRAVELS HEADER COLORS
+========================================= */
+
+.nt-mobile-header,
+.nt-mobile-drawer {
+    --nt-navy: #10264d;
+    --nt-blue: #204a87;
+    --nt-orange: #f26522;
+    --nt-yellow: #ffc107;
+    --nt-white: #ffffff;
+    --nt-light: #f1f5fc;
+    --nt-text: #34465e;
+}
+
+.nt-mobile-header *,
+.nt-mobile-drawer * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   MOBILE HEADER
+========================================= */
+
+.nt-mobile-header {
+    position: relative;
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0 4px 15px rgba(16, 38, 77, 0.10);
+}
+
+/* =========================================
+   MOBILE TOP BAR
+========================================= */
+
+.nt-mobile-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+
+    width: 100%;
+    min-height: 35px;
+    padding: 8px 10px;
+
+    background: linear-gradient(
+        110deg,
+        #10264d,
+        #204a87
+    );
+}
+
+.nt-mobile-topbar a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    color: #ffffff !important;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+
+    text-decoration: none !important;
+    white-space: nowrap;
+}
+
+.nt-mobile-topbar a i {
+    color: #ffc107;
+    font-size: 15px;
+}
+
+.nt-mobile-top-divider {
+    width: 1px;
+    height: 15px;
+    background: rgba(255, 255, 255, 0.35);
+}
+
+/* =========================================
+   MOBILE MAIN HEADER
+========================================= */
+
+.nt-mobile-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    min-height: 80px;
+    padding: 8px 15px;
+
+    background: #ffffff;
+}
+
+.nt-mobile-logo {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+}
+
+.nt-mobile-logo img {
+    display: block;
+    width: 155px;
+    max-width: 100%;
+    height: 65px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.nt-mobile-header-actions {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 10px;
+}
+
+/* =========================================
+   MOBILE CALL ICON
+========================================= */
+
+.nt-mobile-call-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+
+    background: #ffc107;
+    color: #10264d !important;
+
+    border: 1px solid #ffc107;
+    border-radius: 10px;
+
+    font-size: 17px;
+    text-decoration: none !important;
+
+    box-shadow: 0 4px 12px rgba(255, 193, 7, 0.25);
+}
+
+/* =========================================
+   CUSTOM HAMBURGER MENU
+========================================= */
+
+.nt-mobile-menu-toggle {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 5px;
+
+    width: 45px;
+    height: 45px;
+    padding: 10px;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(16, 38, 77, 0.20);
+}
+
+.nt-mobile-menu-toggle span {
+    display: block;
+    height: 3px;
+    border-radius: 5px;
+}
+
+.nt-mobile-menu-toggle span:nth-child(1) {
+    width: 24px;
+    background: #ffffff;
+}
+
+.nt-mobile-menu-toggle span:nth-child(2) {
+    width: 18px;
+    background: #ffc107;
+}
+
+.nt-mobile-menu-toggle span:nth-child(3) {
+    width: 24px;
+    background: #ffffff;
+}
+
+/* =========================================
+   LOGO COLOR STRIP
+========================================= */
+
+.nt-header-color-strip {
+    display: flex;
+    flex-shrink: 0;
+    width: 100%;
+    height: 4px;
+}
+
+.nt-header-color-strip span:nth-child(1) {
+    width: 50%;
+    background: #10264d;
+}
+
+.nt-header-color-strip span:nth-child(2) {
+    width: 30%;
+    background: #f26522;
+}
+
+.nt-header-color-strip span:nth-child(3) {
+    width: 20%;
+    background: #ffc107;
+}
+
+/* =========================================
+   MOBILE OFFCANVAS DRAWER
+========================================= */
+
+.nt-mobile-drawer.offcanvas {
+    --bs-offcanvas-width: 365px;
+
+    width: 365px;
+    max-width: 94vw;
+
+    background: #f1f5fc;
+    border: none !important;
+
+    z-index: 1060;
+
+    box-shadow: -10px 0 45px rgba(16, 38, 77, 0.25);
+}
+
+.offcanvas-backdrop.show {
+    opacity: 0.65;
+}
+
+/* =========================================
+   DRAWER HEADER
+========================================= */
+
+.nt-drawer-header.offcanvas-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    flex-shrink: 0;
+    padding: 12px 16px;
+
+    background: #ffffff;
+}
+
+.nt-drawer-logo {
+    display: block;
+    min-width: 0;
+}
+
+.nt-drawer-logo img {
+    display: block;
+    width: 160px;
+    max-width: 100%;
+    height: 65px;
+    object-fit: contain;
+}
+
+.nt-drawer-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 40px;
+    height: 40px;
+
+    background: #10264d;
+    color: #ffffff;
+
+    border: 1px solid #10264d;
+    border-radius: 9px;
+
+    font-size: 21px;
+    cursor: pointer;
+
+    transition: background 0.25s ease;
+}
+
+.nt-drawer-close:hover {
+    background: #b9430b;
+    border-color: #b9430b;
+}
+
+/* =========================================
+   SCROLLABLE DRAWER BODY
+========================================= */
+
+.nt-drawer-body.offcanvas-body {
+    flex: 1 1 auto;
+    min-height: 0;
+
+    padding: 15px;
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    overscroll-behavior: contain;
+
+    background: linear-gradient(
+        160deg,
+        #edf3fc 0%,
+        #ffffff 55%,
+        #fff5e2 100%
+    );
+
+    scrollbar-width: thin;
+    scrollbar-color: #204a87 #e5edf9;
+}
+
+.nt-drawer-body::-webkit-scrollbar {
+    width: 4px;
+}
+
+.nt-drawer-body::-webkit-scrollbar-thumb {
+    background: #204a87;
+    border-radius: 10px;
+}
+
+/* =========================================
+   WELCOME BANNER
+========================================= */
+
+.nt-drawer-welcome {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding: 20px 16px;
+    margin-bottom: 22px;
+
+    background: linear-gradient(
+        125deg,
+        #10264d,
+        #204a87
+    );
+
+    border-radius: 12px;
+    border-bottom: 4px solid #ffc107;
+
+    box-shadow: 0 6px 18px rgba(16, 38, 77, 0.15);
+}
+
+.nt-drawer-welcome-subtitle {
+    position: relative;
+    z-index: 1;
+
+    display: block;
+    margin-bottom: 8px;
+
+    color: #ffc107;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+.nt-drawer-welcome h3 {
+    position: relative;
+    z-index: 1;
+
+    margin: 0 0 8px;
+
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.nt-drawer-welcome p {
+    position: relative;
+    z-index: 1;
+
+    margin: 0;
+
+    color: #e4edfa;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.nt-drawer-bg-icon {
+    position: absolute;
+    z-index: 0;
+    right: -10px;
+    bottom: -18px;
+
+    color: rgba(255, 255, 255, 0.08);
+    font-size: 105px;
+
+    transform: rotate(-15deg);
+}
+
+/* =========================================
+   MENU SECTION LABEL
+========================================= */
+
+.nt-drawer-menu-label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 12px;
+}
+
+.nt-drawer-menu-label span:first-child {
+    color: #10264d;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+    white-space: nowrap;
+}
+
+.nt-drawer-menu-label span:last-child {
+    flex: 1;
+    height: 2px;
+
+    background: linear-gradient(
+        90deg,
+        #f26522,
+        #ffc107,
+        transparent
+    );
+}
+
+/* =========================================
+   NAVIGATION MENU
+========================================= */
+
+.nt-drawer-navigation {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.nt-drawer-menu-item {
+    --menu-color: #204a87;
+    --menu-light: #e6eefb;
+    --menu-border: #d4e0f1;
+
+    width: 100%;
+    min-width: 0;
+}
+
+.nt-menu-theme-1 {
+    --menu-color: #204a87;
+    --menu-light: #e6eefb;
+    --menu-border: #d4e0f1;
+}
+
+.nt-menu-theme-2 {
+    --menu-color: #b9430b;
+    --menu-light: #ffebdf;
+    --menu-border: #f3d2bb;
+}
+
+.nt-menu-theme-3 {
+    --menu-color: #10264d;
+    --menu-light: #fff1c4;
+    --menu-border: #eddda2;
+}
+
+.nt-drawer-menu-link {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 53px;
+    padding: 8px 12px 8px 9px;
+
+    background: #ffffff;
+    color: #10264d !important;
+
+    border: 1px solid var(--menu-border);
+    border-left: 3px solid var(--menu-color);
+    border-radius: 9px;
+
+    font-family: inherit;
+    text-align: left;
+    text-decoration: none !important;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+/* =========================================
+   MENU ICON
+========================================= */
+
+.nt-drawer-menu-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 35px;
+    height: 35px;
+
+    background: var(--menu-light);
+    color: var(--menu-color);
+
+    border-radius: 8px;
+
+    font-size: 15px;
+}
+
+.nt-drawer-menu-title {
+    flex: 1;
+    min-width: 0;
+
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.nt-drawer-arrow {
+    flex-shrink: 0;
+
+    color: var(--menu-color);
+    font-size: 11px;
+
+    transition: transform 0.3s ease;
+}
+
+/* =========================================
+   ACTIVE MENU
+========================================= */
+
+.nt-drawer-menu-link.nt-menu-active {
+    background: linear-gradient(
+        120deg,
+        #10264d,
+        #204a87
+    );
+
+    color: #ffffff !important;
+
+    border-color: #204a87;
+    border-left-color: #ffc107;
+
+    box-shadow: 0 4px 12px rgba(16, 38, 77, 0.15);
+}
+
+.nt-menu-active .nt-drawer-menu-icon {
+    background: #ffc107;
+    color: #10264d;
+}
+
+.nt-menu-active .nt-drawer-arrow {
+    color: #ffc107;
+}
+
+.nt-menu-expanded .nt-drawer-arrow {
+    transform: rotate(180deg);
+}
+
+.nt-drawer-menu-link:not(.nt-menu-active):hover {
+    background: var(--menu-light);
+}
+
+/* =========================================
+   MOBILE SUBMENU
+========================================= */
+
+.nt-drawer-submenu {
+    margin: 5px 0 3px 20px;
+    padding: 5px 0 5px 12px;
+
+    border-left: 2px solid #f26522;
+}
+
+.nt-drawer-submenu[hidden] {
+    display: none !important;
+}
+
+.nt-submenu-open {
+    animation: ntSubmenuOpen 0.25s ease;
+}
+
+@keyframes ntSubmenuOpen {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.nt-drawer-submenu-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-height: 42px;
+    margin-bottom: 5px;
+    padding: 10px;
+
+    background: #ffffff;
+    color: #34465e !important;
+
+    border: 1px solid #dce5f2;
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none !important;
+}
+
+.nt-drawer-submenu-link:last-child {
+    margin-bottom: 0;
+}
+
+.nt-submenu-dot {
+    flex-shrink: 0;
+
+    width: 7px;
+    height: 7px;
+
+    background: #f26522;
+    border-radius: 50%;
+}
+
+.nt-drawer-submenu-link span:nth-child(2) {
+    flex: 1;
+}
+
+.nt-drawer-submenu-link i {
+    color: #204a87;
+    font-size: 10px;
+}
+
+.nt-drawer-submenu-link:hover,
+.nt-drawer-submenu-link.nt-submenu-active {
+    background: #fff1c4;
+    color: #10264d !important;
+    border-color: #ffc107;
+}
+
+/* =========================================
+   POPULAR ROUTES
+========================================= */
+
+.nt-drawer-popular-routes {
+    margin-top: 22px;
+    padding: 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #d4e0f1;
+    border-top: 3px solid #f26522;
+    border-radius: 10px;
+}
+
+.nt-drawer-popular-routes h4 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin: 0 0 12px;
+
+    color: #10264d;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.nt-drawer-popular-routes h4 i {
+    color: #c74a10;
+}
+
+.nt-drawer-popular-routes a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 11px 0;
+
+    color: #204a87 !important;
+
+    border-bottom: 1px dashed #d4e0f1;
+
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none !important;
+}
+
+.nt-drawer-popular-routes a:last-child {
+    padding-bottom: 0;
+    border-bottom: none;
+}
+
+.nt-drawer-popular-routes a i {
+    color: #c74a10;
+    font-size: 11px;
+}
+
+/* =========================================
+   CONTACT INFORMATION
+========================================= */
+
+.nt-drawer-contact {
+    margin-top: 18px;
+    padding: 15px;
+
+    background: linear-gradient(
+        135deg,
+        #10264d,
+        #204a87
+    );
+
+    border-radius: 10px;
+}
+
+.nt-drawer-contact h4 {
+    margin: 0 0 15px;
+
+    color: #ffc107;
+    font-size: 14px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.nt-drawer-contact a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-bottom: 13px;
+
+    color: #ffffff !important;
+    text-decoration: none !important;
+}
+
+.nt-drawer-contact a:last-child {
+    margin-bottom: 0;
+}
+
+.nt-drawer-contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+
+    width: 34px;
+    height: 34px;
+
+    background: #ffc107;
+    color: #10264d;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+.nt-drawer-contact a > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.nt-drawer-contact small {
+    display: block;
+    margin-bottom: 4px;
+
+    color: #d7e3f6;
+    font-size: 10px;
+}
+
+.nt-drawer-contact strong {
+    display: block;
+
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.6;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   FIXED DRAWER BOTTOM BUTTONS
+========================================= */
+
+.nt-drawer-footer {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+
+    flex-shrink: 0;
+
+    padding: 12px 15px;
+    padding-bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+
+    background: #ffffff;
+    border-top: 1px solid #d4e0f1;
+
+    box-shadow: 0 -4px 18px rgba(16, 38, 77, 0.08);
+}
+
+.nt-drawer-call-btn,
+.nt-drawer-whatsapp-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 45px;
+    padding: 12px 8px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none !important;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.nt-drawer-call-btn {
+    background: #10264d;
+    color: #ffffff !important;
+}
+
+.nt-drawer-whatsapp-btn {
+    background: #ffc107;
+    color: #10264d !important;
+}
+
+.nt-drawer-call-btn i,
+.nt-drawer-whatsapp-btn i {
+    font-size: 17px;
+}
+
+.nt-drawer-call-btn:hover {
+    background: #204a87;
+}
+
+.nt-drawer-whatsapp-btn:hover {
+    background: #ffce35;
+}
+
+/* =========================================
+   KEYBOARD ACCESSIBILITY
+========================================= */
+
+.nt-mobile-header a:focus-visible,
+.nt-mobile-header button:focus-visible,
+.nt-mobile-drawer a:focus-visible,
+.nt-mobile-drawer button:focus-visible {
+    outline: 3px solid #f26522;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   SMALL MOBILE DEVICES
+========================================= */
+
+@media (max-width: 375px) {
+
+    .nt-mobile-topbar {
+        gap: 9px;
+        padding: 8px 6px;
+    }
+
+    .nt-mobile-topbar a {
+        font-size: 11px;
+        gap: 5px;
+    }
+
+    .nt-mobile-main {
+        padding: 7px 12px;
+        min-height: 72px;
+    }
+
+    .nt-mobile-logo img {
+        width: 135px;
+        height: 58px;
+    }
+
+    .nt-mobile-header-actions {
+        gap: 7px;
+    }
+
+    .nt-mobile-call-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+
+    .nt-mobile-menu-toggle {
+        width: 40px;
+        height: 40px;
+    }
+
+    .nt-drawer-body.offcanvas-body {
+        padding: 12px;
+    }
+
+    .nt-drawer-welcome h3 {
+        font-size: 18px;
+    }
+
+    .nt-drawer-menu-title {
+        font-size: 13px;
+    }
+
+    .nt-drawer-menu-link {
+        gap: 9px;
+    }
+
+    .nt-drawer-footer {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+}
+
+/* =========================================
+   TABLET HEADER
+========================================= */
+
+@media (min-width: 576px) and (max-width: 991px) {
+
+    .nt-mobile-main {
+        padding: 10px 25px;
+    }
+
+    .nt-mobile-logo img {
+        width: 180px;
+        height: 75px;
+    }
+
+    .nt-mobile-topbar {
+        gap: 25px;
+    }
+
+    .nt-mobile-topbar a {
+        font-size: 13px;
+    }
+
+    .nt-mobile-drawer.offcanvas {
+        width: 390px;
+    }
+}
+
+/* =========================================
+   DESKTOP VISIBILITY
+========================================= */
+
+@media (min-width: 992px) {
+
+    .nt-mobile-header,
+    .nt-mobile-drawer {
+        display: none !important;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .nt-mobile-header *,
+    .nt-mobile-drawer *,
+    .nt-mobile-drawer {
+        animation: none !important;
+        transition: none !important;
+    }
+}

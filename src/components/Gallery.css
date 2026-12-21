@@ -1,0 +1,1348 @@
+/* ==========================================
+   YATRA SETU CABS - GALLERY SECTION
+========================================== */
+
+.ysc-gallery-section {
+    --gallery-brown: #482014;
+    --gallery-orange: #f7941d;
+    --gallery-navy: #092d46;
+    --gallery-gold: #ffb347;
+    --gallery-cream: #fff3e5;
+
+    position: relative;
+    padding: 10px 0;
+
+    background:
+        radial-gradient(
+            circle at 0% 0%,
+            rgba(247, 148, 29, 0.14),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff3e5,
+            #ffffff 50%,
+            #fff7ed
+        ) !important;
+
+    overflow: hidden;
+}
+
+.ysc-gallery-section *,
+.ysc-lightbox * {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   GALLERY HEADING
+========================================== */
+
+.ysc-gallery-heading {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.ysc-gallery-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 17px;
+
+    background: #ffe5c4 !important;
+    color: #914608 !important;
+
+    border: 1px solid #f1c58e;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.ysc-gallery-heading h2 {
+    color: #482014 !important;
+
+    font-size: clamp(29px, 4vw, 45px);
+    font-weight: 800;
+    line-height: 1.3;
+
+    margin: 16px 0;
+}
+
+.ysc-gallery-heading h2 em {
+    color: #c56508 !important;
+    font-style: normal;
+}
+
+.ysc-gallery-heading p {
+    max-width: 780px;
+
+    color: #725345 !important;
+
+    font-size: 15px;
+    line-height: 1.85;
+
+    margin: 18px auto 0;
+}
+
+.ysc-gallery-heading-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.ysc-gallery-heading-line span {
+    width: 30px;
+    height: 4px;
+
+    background: #482014;
+    border-radius: 10px;
+}
+
+.ysc-gallery-heading-line span:nth-child(2) {
+    width: 50px;
+    background: #f7941d;
+}
+
+.ysc-gallery-heading-line span:nth-child(3) {
+    background: #092d46;
+}
+
+/* ==========================================
+   CATEGORY FILTER
+========================================== */
+
+.ysc-gallery-filter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 17px;
+    margin-bottom: 25px;
+
+    background: #ffffff !important;
+
+    border: 1px solid #efdac4;
+    border-radius: 15px;
+
+    box-shadow: 0 5px 20px rgba(72, 32, 20, 0.07);
+}
+
+.ysc-gallery-filter-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 44px;
+    padding: 11px 19px;
+
+    background: #fff0dc !important;
+    color: #482014 !important;
+
+    border: 1px solid #efd1ad;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+}
+
+.ysc-gallery-filter-btn i {
+    color: #b85c09 !important;
+}
+
+.ysc-gallery-filter-btn:hover,
+.ysc-gallery-filter-btn.active {
+    background: linear-gradient(
+        135deg,
+        #69351f,
+        #482014
+    ) !important;
+
+    color: #ffffff !important;
+    border-color: #482014;
+
+    box-shadow: 0 4px 12px rgba(72, 32, 20, 0.18);
+}
+
+.ysc-gallery-filter-btn:hover i,
+.ysc-gallery-filter-btn.active i {
+    color: #ffb347 !important;
+}
+
+/* ==========================================
+   GALLERY RESULT BAR
+========================================== */
+
+.ysc-gallery-result {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding: 12px 15px;
+    margin-bottom: 20px;
+
+    background: #ffe8cc !important;
+
+    border-left: 4px solid #f7941d;
+    border-radius: 7px;
+}
+
+.ysc-gallery-result span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #482014 !important;
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ysc-gallery-result i {
+    color: #b85c09 !important;
+}
+
+/* ==========================================
+   GALLERY CARD THEMES
+========================================== */
+
+.ysc-gallery-theme-1 {
+    --card-bg: linear-gradient(
+        135deg,
+        #69351f,
+        #482014
+    );
+
+    --card-text: #ffffff;
+    --card-description: #f5dfd0;
+    --card-accent: #f7941d;
+    --card-icon-bg: #f7941d;
+    --card-icon-color: #482014;
+}
+
+.ysc-gallery-theme-2 {
+    --card-bg: linear-gradient(
+        135deg,
+        #ffb347,
+        #f7941d
+    );
+
+    --card-text: #482014;
+    --card-description: #482014;
+    --card-accent: #482014;
+    --card-icon-bg: #ffffff;
+    --card-icon-color: #482014;
+}
+
+.ysc-gallery-theme-3 {
+    --card-bg: linear-gradient(
+        135deg,
+        #20516d,
+        #092d46
+    );
+
+    --card-text: #ffffff;
+    --card-description: #e0ebf3;
+    --card-accent: #ffb347;
+    --card-icon-bg: #ffb347;
+    --card-icon-color: #482014;
+}
+
+/* ==========================================
+   GALLERY CARD
+========================================== */
+
+.ysc-gallery-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+
+    background: #ffffff !important;
+
+    border: 1px solid #ead8c5;
+    border-bottom: 5px solid var(--card-accent);
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 7px 22px rgba(72, 32, 20, 0.12);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.ysc-gallery-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 30px rgba(72, 32, 20, 0.20);
+}
+
+/* ==========================================
+   GALLERY IMAGE
+========================================== */
+
+.ysc-gallery-image {
+    position: relative;
+
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 4 / 3;
+
+    padding: 0;
+
+    background: #ffffff !important;
+    border: none;
+
+    cursor: zoom-in;
+    overflow: hidden;
+}
+
+.ysc-gallery-image img {
+    display: block;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.55s ease;
+}
+
+.ysc-gallery-card:hover .ysc-gallery-image img {
+    transform: scale(1.07);
+}
+
+/* Image Category */
+
+.ysc-gallery-category {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+
+    padding: 7px 12px;
+
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 6px;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    z-index: 2;
+}
+
+.ysc-gallery-image-number {
+    position: absolute;
+    top: 13px;
+    right: 13px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 900;
+
+    z-index: 2;
+}
+
+/* ==========================================
+   IMAGE HOVER OVERLAY
+========================================== */
+
+.ysc-gallery-overlay {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: linear-gradient(
+        135deg,
+        rgba(72, 32, 20, 0.80),
+        rgba(9, 45, 70, 0.75)
+    );
+
+    color: #ffffff !important;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    opacity: 0;
+
+    transition: opacity 0.35s ease;
+}
+
+.ysc-gallery-image:hover .ysc-gallery-overlay,
+.ysc-gallery-image:focus-visible .ysc-gallery-overlay {
+    opacity: 1;
+}
+
+.ysc-gallery-zoom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 62px;
+    height: 62px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border: 3px solid rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+
+    font-size: 26px;
+
+    transform: scale(0.7);
+    transition: transform 0.35s ease;
+}
+
+.ysc-gallery-image:hover .ysc-gallery-zoom,
+.ysc-gallery-image:focus-visible .ysc-gallery-zoom {
+    transform: scale(1);
+}
+
+/* ==========================================
+   GALLERY CARD CONTENT
+========================================== */
+
+.ysc-gallery-card-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    flex: 1;
+
+    min-height: 100px;
+    padding: 17px 14px;
+
+    background: var(--card-bg) !important;
+}
+
+.ysc-gallery-card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 44px;
+
+    width: 44px;
+    height: 44px;
+
+    background: var(--card-icon-bg) !important;
+    color: var(--card-icon-color) !important;
+
+    border-radius: 10px;
+
+    font-size: 20px;
+}
+
+.ysc-gallery-card-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-gallery-card-text h3 {
+    color: var(--card-text) !important;
+
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.35;
+
+    margin: 0 0 5px;
+}
+
+.ysc-gallery-card-text p {
+    color: var(--card-description) !important;
+
+    font-size: 11px;
+    line-height: 1.6;
+
+    margin: 0;
+}
+
+.ysc-gallery-open-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 34px;
+
+    width: 34px;
+    height: 34px;
+
+    padding: 0;
+
+    background: rgba(255, 255, 255, 0.16) !important;
+    color: var(--card-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.ysc-gallery-open-btn:hover {
+    background: #ffffff !important;
+    color: #482014 !important;
+}
+
+/* ==========================================
+   BOTTOM CONTACT BANNER
+========================================== */
+
+.ysc-gallery-bottom {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    margin-top: 35px;
+    padding: 23px;
+
+    background: linear-gradient(
+        120deg,
+        #ffce8c,
+        #f7941d
+    ) !important;
+
+    border-left: 6px solid #482014;
+    border-radius: 13px;
+
+    box-shadow: 0 7px 20px rgba(72, 32, 20, 0.10);
+}
+
+.ysc-gallery-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 58px;
+
+    width: 58px;
+    height: 58px;
+
+    background: #482014 !important;
+    color: #ffb347 !important;
+
+    border-radius: 13px;
+
+    font-size: 25px;
+}
+
+.ysc-gallery-bottom-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-gallery-bottom-text h3 {
+    color: #482014 !important;
+
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 0 0 6px;
+}
+
+.ysc-gallery-bottom-text p {
+    color: #482014 !important;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.ysc-gallery-call {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    flex-shrink: 0;
+
+    padding: 15px 20px;
+
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border-radius: 9px;
+
+    font-size: 15px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition: 0.3s ease;
+}
+
+.ysc-gallery-call i {
+    color: #ffb347 !important;
+}
+
+.ysc-gallery-call:hover {
+    background: #092d46 !important;
+}
+
+/* ==========================================
+   FULL SCREEN IMAGE LIGHTBOX
+========================================== */
+
+.ysc-lightbox {
+    position: fixed !important;
+    inset: 0 !important;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+    height: 100dvh;
+
+    padding: 20px;
+
+    background: rgba(8, 15, 22, 0.96) !important;
+
+    backdrop-filter: blur(8px);
+
+    z-index: 999999 !important;
+
+    animation: yscLightboxFade 0.25s ease;
+}
+
+.ysc-lightbox-container {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 1100px;
+    max-height: 95vh;
+    max-height: 95dvh;
+
+    background: #102c3e !important;
+
+    border: 1px solid rgba(255, 179, 71, 0.25);
+    border-radius: 17px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    box-shadow: 0 20px 70px rgba(0, 0, 0, 0.45);
+}
+
+/* ==========================================
+   LIGHTBOX HEADER
+========================================== */
+
+.ysc-lightbox-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    flex-shrink: 0;
+
+    padding: 17px 22px;
+
+    background: linear-gradient(
+        120deg,
+        #482014,
+        #69351f
+    ) !important;
+
+    border-bottom: 3px solid #f7941d;
+}
+
+.ysc-lightbox-heading {
+    min-width: 0;
+}
+
+.ysc-lightbox-heading > span {
+    color: #ffb347 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ysc-lightbox-heading h3 {
+    color: #ffffff !important;
+
+    font-size: 23px;
+    font-weight: 800;
+
+    margin: 5px 0 0;
+}
+
+.ysc-lightbox-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    flex-shrink: 0;
+}
+
+.ysc-lightbox-counter {
+    color: #ffb347 !important;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.ysc-lightbox-play,
+.ysc-lightbox-close {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 0;
+
+    border: none;
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.ysc-lightbox-play {
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    font-size: 16px;
+}
+
+.ysc-lightbox-close {
+    background: #ffffff !important;
+    color: #482014 !important;
+
+    font-size: 24px;
+}
+
+.ysc-lightbox-play:hover,
+.ysc-lightbox-close:hover {
+    background: #ffce8c !important;
+    color: #482014 !important;
+}
+
+/* ==========================================
+   LIGHTBOX MAIN IMAGE
+========================================== */
+
+.ysc-lightbox-stage {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 100%;
+    height: min(55vh, 560px);
+    height: min(55dvh, 560px);
+
+    padding: 15px 65px;
+
+    background: #071a27 !important;
+
+    overflow: hidden;
+    touch-action: pan-y;
+}
+
+.ysc-lightbox-main-image {
+    display: block;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: contain !important;
+    object-position: center;
+
+    user-select: none;
+
+    animation: yscGallerySlide 0.35s ease;
+}
+
+/* ==========================================
+   PREVIOUS & NEXT ARROWS
+========================================== */
+
+.ysc-lightbox-arrow {
+    position: absolute;
+    top: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 55px;
+
+    padding: 0;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 21px;
+
+    cursor: pointer;
+
+    transform: translateY(-50%);
+
+    z-index: 5;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease;
+}
+
+.ysc-lightbox-prev {
+    left: 12px;
+}
+
+.ysc-lightbox-next {
+    right: 12px;
+}
+
+.ysc-lightbox-arrow:hover {
+    background: #ffffff !important;
+    color: #482014 !important;
+}
+
+.ysc-lightbox button:disabled {
+    opacity: 0.35;
+    cursor: not-allowed;
+}
+
+/* ==========================================
+   IMAGE CAPTION
+========================================== */
+
+.ysc-lightbox-caption {
+    flex-shrink: 0;
+
+    padding: 13px 15px;
+
+    background: #092d46 !important;
+
+    text-align: center;
+}
+
+.ysc-lightbox-caption h4 {
+    color: #ffb347 !important;
+
+    font-size: 19px;
+    font-weight: 800;
+
+    margin: 0 0 5px;
+}
+
+.ysc-lightbox-caption p {
+    color: #e3edf4 !important;
+
+    font-size: 13px;
+    line-height: 1.6;
+
+    margin: 0;
+}
+
+/* ==========================================
+   LIGHTBOX THUMBNAILS
+========================================== */
+
+.ysc-lightbox-thumbnails {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    flex-shrink: 0;
+
+    padding: 13px 18px;
+
+    background: #102c3e !important;
+
+    overflow-x: auto;
+
+    scrollbar-width: thin;
+    scrollbar-color: #f7941d #092d46;
+}
+
+.ysc-lightbox-thumbnail {
+    position: relative;
+
+    flex: 0 0 95px;
+
+    width: 95px;
+    height: 65px;
+
+    padding: 3px;
+
+    background: #ffffff !important;
+
+    border: 3px solid transparent;
+    border-radius: 8px;
+
+    opacity: 0.55;
+
+    cursor: pointer;
+    overflow: hidden;
+
+    transition: 0.25s ease;
+}
+
+.ysc-lightbox-thumbnail img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.ysc-lightbox-thumbnail:hover,
+.ysc-lightbox-thumbnail.active {
+    border-color: #f7941d;
+    opacity: 1;
+}
+
+.ysc-lightbox-thumbnail.active {
+    background: #f7941d !important;
+}
+
+/* ==========================================
+   LIGHTBOX HELP TEXT
+========================================== */
+
+.ysc-lightbox-help {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    flex-shrink: 0;
+
+    padding: 10px;
+
+    background: #071a27 !important;
+    color: #c8d8e2 !important;
+
+    font-size: 11px;
+}
+
+.ysc-lightbox-help i {
+    color: #ffb347 !important;
+}
+
+/* ==========================================
+   ANIMATIONS
+========================================== */
+
+@keyframes yscLightboxFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes yscGallerySlide {
+    from {
+        opacity: 0;
+        transform: translateX(18px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0) scale(1);
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.ysc-gallery-section button:focus-visible,
+.ysc-gallery-section a:focus-visible,
+.ysc-lightbox button:focus-visible {
+    outline: 3px solid #ffb347 !important;
+    outline-offset: 3px;
+}
+
+.ysc-gallery-image:focus-visible {
+    outline-offset: -4px !important;
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 1199px) {
+
+    .ysc-gallery-card-content {
+        gap: 9px;
+        padding: 14px 11px;
+    }
+
+    .ysc-gallery-card-icon {
+        flex-basis: 38px;
+
+        width: 38px;
+        height: 38px;
+
+        font-size: 17px;
+    }
+
+    .ysc-gallery-card-text h3 {
+        font-size: 17px;
+    }
+
+    .ysc-gallery-card-text p {
+        font-size: 10px;
+    }
+
+    .ysc-gallery-open-btn {
+        flex-basis: 30px;
+
+        width: 30px;
+        height: 30px;
+
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 991px) {
+
+    .ysc-gallery-section {
+        padding: 40px 0;
+    }
+
+    .ysc-gallery-filter-btn {
+        padding: 10px 14px;
+        font-size: 12px;
+    }
+
+    .ysc-gallery-card-content {
+        flex-wrap: wrap;
+    }
+
+    .ysc-gallery-card-text h3 {
+        font-size: 16px;
+    }
+
+    .ysc-gallery-bottom {
+        flex-wrap: wrap;
+    }
+
+    .ysc-gallery-call {
+        margin-left: 76px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 767px) {
+
+    .ysc-gallery-section {
+        padding: 28px 0;
+    }
+
+    .ysc-gallery-heading {
+        margin-bottom: 23px;
+    }
+
+    .ysc-gallery-eyebrow {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+        padding: 7px 12px;
+    }
+
+    .ysc-gallery-heading h2 {
+        font-size: 29px;
+        line-height: 1.3;
+    }
+
+    .ysc-gallery-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ysc-gallery-filter {
+        padding: 11px;
+        gap: 7px;
+
+        margin-bottom: 17px;
+
+        border-radius: 11px;
+    }
+
+    .ysc-gallery-filter-btn {
+        min-height: 37px;
+
+        padding: 8px 11px;
+
+        font-size: 11px;
+        gap: 6px;
+    }
+
+    .ysc-gallery-result {
+        padding: 10px;
+        margin-bottom: 16px;
+    }
+
+    .ysc-gallery-result span {
+        font-size: 10px;
+    }
+
+    .ysc-gallery-card {
+        border-radius: 12px;
+    }
+
+    .ysc-gallery-card:hover {
+        transform: none;
+    }
+
+    .ysc-gallery-image {
+        aspect-ratio: 4 / 3;
+    }
+
+    .ysc-gallery-card-content {
+        flex-wrap: nowrap;
+
+        min-height: 85px;
+        padding: 14px 12px;
+    }
+
+    .ysc-gallery-card-text h3 {
+        font-size: 18px;
+    }
+
+    .ysc-gallery-card-text p {
+        font-size: 11px;
+    }
+
+    .ysc-gallery-card-icon {
+        flex-basis: 40px;
+
+        width: 40px;
+        height: 40px;
+    }
+
+    .ysc-gallery-open-btn {
+        flex-basis: 36px;
+
+        width: 36px;
+        height: 36px;
+    }
+
+    /* Bottom Banner */
+
+    .ysc-gallery-bottom {
+        padding: 17px 13px;
+        margin-top: 23px;
+        gap: 12px;
+    }
+
+    .ysc-gallery-bottom-icon {
+        flex-basis: 43px;
+
+        width: 43px;
+        height: 43px;
+
+        font-size: 20px;
+    }
+
+    .ysc-gallery-bottom-text h3 {
+        font-size: 17px;
+    }
+
+    .ysc-gallery-bottom-text p {
+        font-size: 11px;
+    }
+
+    .ysc-gallery-call {
+        width: 100%;
+        margin-left: 0;
+
+        padding: 12px;
+
+        font-size: 14px;
+    }
+
+    /* Mobile Lightbox */
+
+    .ysc-lightbox {
+        padding: 8px;
+    }
+
+    .ysc-lightbox-container {
+        max-height: 95vh;
+        max-height: 95dvh;
+
+        border-radius: 11px;
+    }
+
+    .ysc-lightbox-header {
+        padding: 12px 10px;
+        gap: 8px;
+    }
+
+    .ysc-lightbox-heading > span {
+        font-size: 8px;
+        letter-spacing: 0.6px;
+    }
+
+    .ysc-lightbox-heading h3 {
+        font-size: 17px;
+    }
+
+    .ysc-lightbox-actions {
+        gap: 6px;
+    }
+
+    .ysc-lightbox-counter {
+        font-size: 11px;
+    }
+
+    .ysc-lightbox-play,
+    .ysc-lightbox-close {
+        width: 34px;
+        height: 34px;
+
+        border-radius: 6px;
+    }
+
+    .ysc-lightbox-play {
+        font-size: 12px;
+    }
+
+    .ysc-lightbox-close {
+        font-size: 19px;
+    }
+
+    .ysc-lightbox-stage {
+        height: min(45vh, 400px);
+        height: min(45dvh, 400px);
+
+        padding: 10px 5px;
+    }
+
+    .ysc-lightbox-arrow {
+        width: 32px;
+        height: 43px;
+
+        font-size: 15px;
+
+        border-radius: 7px;
+
+        background: rgba(247, 148, 29, 0.92) !important;
+    }
+
+    .ysc-lightbox-prev {
+        left: 6px;
+    }
+
+    .ysc-lightbox-next {
+        right: 6px;
+    }
+
+    .ysc-lightbox-caption {
+        padding: 11px 10px;
+    }
+
+    .ysc-lightbox-caption h4 {
+        font-size: 17px;
+    }
+
+    .ysc-lightbox-caption p {
+        font-size: 11px;
+    }
+
+    .ysc-lightbox-thumbnails {
+        gap: 7px;
+        padding: 10px;
+    }
+
+    .ysc-lightbox-thumbnail {
+        flex-basis: 70px;
+
+        width: 70px;
+        height: 50px;
+
+        padding: 2px;
+
+        border-width: 2px;
+        border-radius: 6px;
+    }
+
+    .ysc-lightbox-help {
+        font-size: 10px;
+        padding: 9px 5px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ysc-gallery-section *,
+    .ysc-lightbox * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .ysc-gallery-card:hover,
+    .ysc-gallery-card:hover .ysc-gallery-image img {
+        transform: none !important;
+    }
+}
