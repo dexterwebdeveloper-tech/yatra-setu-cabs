@@ -4,3 +4,567 @@
 @media(max-width:991px){.ysf-route-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ysf-directory{padding:20px}.ysf-directory-head{align-items:flex-start;flex-direction:column}.ysf-search{width:100%}.ysf-contact-grid{gap:14px}.ysf-contact-card{padding:20px}.ysf-banner{align-items:flex-start;flex-direction:column}}
 @media(max-width:767px){.ysf{padding-top:28px!important}.ysf-container{width:94%}.ysf-area-list{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ysf-area-list a{font-size:12px;padding:7px!important;gap:7px;overflow-wrap:anywhere}.ysf-area-list i{width:26px;height:26px;flex-basis:26px}.ysf-directory{padding:13px;border-radius:14px}.ysf-route-grid,.ysf-contact-grid{grid-template-columns:minmax(0,1fr)}.ysf-route{min-height:85px;padding:12px!important}.ysf-filters{gap:6px}.ysf-filters button{font-size:12px;padding:8px 10px}.ysf-contact{padding-top:30px}.ysf-map iframe{min-height:320px}.ysf-map-head{padding:13px}.ysf-map-head h3{font-size:15px!important}.ysf-banner{padding:18px}.ysf-banner a{width:100%}.ysf-copyright span{display:block;margin:5px 0 0}.ysf-route:hover,.ysf-area-list a:hover{transform:none}}
 @media(prefers-reduced-motion:reduce){.ysf *{transition:none!important;animation:none!important}}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   YATRA SETU CABS - PREMIUM CITY NETWORK
+========================================== */
+
+.ysf .ysf-areas {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    padding: 5px 2px !important;
+    margin-bottom: 30px !important;
+
+    background:
+        radial-gradient(
+            circle at 0% 0%,
+            rgba(247, 148, 29, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 100% 100%,
+            rgba(72, 32, 20, 0.13),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #fff0dc,
+            #ffffff,
+            #fff5e9
+        ) !important;
+
+    border: 1px solid #ead5bd;
+    border-radius: 20px !important;
+
+    box-shadow: 0 8px 30px rgba(72, 32, 20, 0.08);
+
+    overflow: hidden;
+}
+
+/* Decorative Background Circles */
+
+.ysf .ysf-areas::before {
+    content: "";
+    position: absolute;
+
+    top: -160px;
+    left: -160px;
+
+    width: 340px;
+    height: 340px;
+
+    border: 35px solid rgba(247, 148, 29, 0.10);
+    border-radius: 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+.ysf .ysf-areas::after {
+    content: "";
+    position: absolute;
+
+    bottom: -150px;
+    right: -150px;
+
+    width: 320px;
+    height: 320px;
+
+    border: 35px solid rgba(72, 32, 20, 0.06);
+    border-radius: 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.ysf .ysf-areas .ysf-heading {
+    position: relative;
+
+    max-width: 1100px;
+
+    margin: 0 auto 30px !important;
+
+    text-align: center !important;
+}
+
+.ysf .ysf-areas .ysf-eyebrow {
+    display: inline-block !important;
+
+    padding: 8px 18px !important;
+    margin-bottom: 15px !important;
+
+    background: linear-gradient(
+        135deg,
+        #754129,
+        #482014
+    ) !important;
+
+    color: #ffcf91 !important;
+
+    border: 1px solid #f7941d;
+    border-radius: 5px 18px 5px 18px;
+
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px;
+}
+
+.ysf .ysf-areas h2 {
+    position: relative;
+
+    color: #482014 !important;
+
+    font-size: clamp(28px, 3.5vw, 44px) !important;
+    font-weight: 850 !important;
+    line-height: 1.3 !important;
+
+    padding-bottom: 20px !important;
+    margin-bottom: 16px !important;
+}
+
+.ysf .ysf-areas h2 span {
+    color: #b65c09 !important;
+}
+
+.ysf .ysf-areas h2::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+
+    width: 105px;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #482014 25%,
+        #f7941d 25%,
+        #f7941d 75%,
+        #092d46 75%
+    );
+
+    border-radius: 10px;
+
+    transform: translateX(-50%);
+}
+
+.ysf .ysf-areas .ysf-heading p {
+    color: #705447 !important;
+
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+
+    margin: 0 auto !important;
+}
+
+/* ==========================================
+   CITY LINKS CONTAINER
+========================================== */
+
+.ysf .ysf-area-list {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 100% !important;
+
+    gap: 12px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* ==========================================
+   COMMON CITY BUTTON DESIGN
+========================================== */
+
+.ysf .ysf-area-list a {
+    --city-dark: #482014;
+    --city-light: #79432b;
+    --city-accent: #ffb347;
+
+    position: relative;
+    isolation: isolate;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+
+    gap: 10px !important;
+
+    min-height: 52px;
+
+    padding: 8px 14px 8px 9px !important;
+    margin: 0 !important;
+
+    background: linear-gradient(
+        125deg,
+        var(--city-light),
+        var(--city-dark)
+    ) !important;
+
+    color: #ffffff !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.18) !important;
+    border-bottom: 3px solid var(--city-accent) !important;
+
+    border-radius: 7px 16px 7px 16px !important;
+
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+
+    text-decoration: none !important;
+    white-space: nowrap;
+
+    box-shadow: 0 5px 12px rgba(72, 32, 20, 0.14);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+/* ==========================================
+   FOUR ALTERNATING COLOUR THEMES
+========================================== */
+
+/* Chocolate Brown */
+
+.ysf .ysf-area-list a:nth-child(4n + 1) {
+    --city-dark: #482014;
+    --city-light: #79432b;
+    --city-accent: #ffb347;
+}
+
+/* Rich Golden Orange */
+
+.ysf .ysf-area-list a:nth-child(4n + 2) {
+    --city-dark: #9b4605;
+    --city-light: #c87516;
+    --city-accent: #ffcf80;
+}
+
+/* Deep Navy Blue */
+
+.ysf .ysf-area-list a:nth-child(4n + 3) {
+    --city-dark: #092d46;
+    --city-light: #245b79;
+    --city-accent: #ffb347;
+}
+
+/* Premium Copper Brown */
+
+.ysf .ysf-area-list a:nth-child(4n + 4) {
+    --city-dark: #71371e;
+    --city-light: #a3613c;
+    --city-accent: #efc39a;
+}
+
+/* ==========================================
+   DECORATIVE BUTTON PATTERN
+========================================== */
+
+.ysf .ysf-area-list a::before {
+    content: "";
+
+    position: absolute;
+
+    top: -35px;
+    right: -25px;
+
+    width: 95px;
+    height: 95px;
+
+    border: 12px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Right Arrow */
+
+.ysf .ysf-area-list a::after {
+    content: "\203A";
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 18px;
+    height: 18px;
+
+    margin-left: 3px;
+
+    color: var(--city-accent);
+
+    font-family: Arial, sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1;
+
+    transition: transform 0.3s ease;
+}
+
+/* ==========================================
+   CITY LOCATION ICON
+========================================== */
+
+.ysf .ysf-area-list a i {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 33px;
+
+    width: 33px !important;
+    height: 33px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: rgba(255, 255, 255, 0.15) !important;
+
+    color: #ffdfb5 !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    border-radius: 6px 11px 6px 11px !important;
+
+    font-size: 15px !important;
+    line-height: 1 !important;
+
+    -webkit-text-fill-color: currentColor !important;
+
+    transition: transform 0.3s ease;
+}
+
+.ysf .ysf-area-list a span {
+    color: #ffffff !important;
+
+    background: transparent !important;
+
+    font-size: inherit !important;
+    font-weight: inherit !important;
+}
+
+/* ==========================================
+   PREMIUM HOVER EFFECT
+========================================== */
+
+@media (hover: hover) {
+
+    .ysf .ysf-area-list a:hover {
+        background: linear-gradient(
+            135deg,
+            #ffb347,
+            #f7941d
+        ) !important;
+
+        color: #482014 !important;
+
+        border-bottom-color: #482014 !important;
+
+        transform: translateY(-4px);
+
+        box-shadow: 0 9px 22px rgba(72, 32, 20, 0.22);
+    }
+
+    .ysf .ysf-area-list a:hover span {
+        color: #482014 !important;
+    }
+
+    .ysf .ysf-area-list a:hover i {
+        background: #482014 !important;
+
+        color: #ffffff !important;
+
+        transform: rotate(-8deg);
+    }
+
+    .ysf .ysf-area-list a:hover::after {
+        color: #482014;
+
+        transform: translateX(3px);
+    }
+}
+
+/* ==========================================
+   TABLET VIEW
+========================================== */
+
+@media (max-width: 991px) {
+
+    .ysf .ysf-areas {
+        padding: 35px 18px !important;
+    }
+
+    .ysf .ysf-area-list {
+        gap: 10px !important;
+    }
+
+    .ysf .ysf-area-list a {
+        min-height: 48px;
+
+        padding: 7px 11px 7px 8px !important;
+
+        font-size: 13px !important;
+        gap: 8px !important;
+    }
+
+    .ysf .ysf-area-list a i {
+        flex-basis: 30px;
+
+        width: 30px !important;
+        height: 30px !important;
+    }
+}
+
+/* ==========================================
+   MOBILE VIEW - TWO COLUMNS
+========================================== */
+
+@media (max-width: 767px) {
+
+    .ysf .ysf-areas {
+        padding: 25px 12px !important;
+
+        border-radius: 12px !important;
+    }
+
+    .ysf .ysf-areas .ysf-heading {
+        margin-bottom: 22px !important;
+    }
+
+    .ysf .ysf-areas .ysf-eyebrow {
+        font-size: 9px !important;
+
+        padding: 7px 12px !important;
+    }
+
+    .ysf .ysf-areas h2 {
+        font-size: 27px !important;
+    }
+
+    .ysf .ysf-areas .ysf-heading p {
+        font-size: 12px !important;
+        line-height: 1.7 !important;
+    }
+
+    .ysf .ysf-area-list {
+        display: grid !important;
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 8px !important;
+    }
+
+    .ysf .ysf-area-list a {
+        width: 100% !important;
+        min-width: 0 !important;
+
+        min-height: 49px;
+
+        padding: 7px 8px !important;
+
+        font-size: 12px !important;
+        gap: 7px !important;
+
+        white-space: normal !important;
+        overflow-wrap: anywhere;
+
+        border-radius: 6px 11px 6px 11px !important;
+    }
+
+    .ysf .ysf-area-list a i {
+        flex: 0 0 27px;
+
+        width: 27px !important;
+        height: 27px !important;
+
+        font-size: 12px !important;
+    }
+
+    .ysf .ysf-area-list a::after {
+        width: 10px;
+
+        margin-left: auto;
+
+        font-size: 17px;
+    }
+}
+
+/* ==========================================
+   EXTRA SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .ysf .ysf-areas {
+        padding: 22px 8px !important;
+    }
+
+    .ysf .ysf-areas h2 {
+        font-size: 23px !important;
+    }
+
+    .ysf .ysf-area-list {
+        gap: 6px !important;
+    }
+
+    .ysf .ysf-area-list a {
+        font-size: 11px !important;
+        gap: 5px !important;
+    }
+
+    .ysf .ysf-area-list a i {
+        flex-basis: 24px;
+
+        width: 24px !important;
+        height: 24px !important;
+    }
+
+    .ysf .ysf-area-list a::after {
+        display: none !important;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+.ysf .ysf-area-list a:focus-visible {
+    outline: 3px solid #f7941d !important;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ysf .ysf-area-list a,
+    .ysf .ysf-area-list a i,
+    .ysf .ysf-area-list a::after {
+        transition: none !important;
+        transform: none !important;
+    }
+}

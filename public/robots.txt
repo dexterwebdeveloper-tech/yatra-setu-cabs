@@ -1,3 +1,12 @@
+
+# Robots.txt for Yatra Setu Cabs
 # https://www.robotstxt.org/robotstxt.html
+
 User-agent: *
 Disallow:
+
+# Content usage preferences
+Content-Signal: search=yes, ai-train=no
+
+# XML Sitemap
+Sitemap: https://yatrasetucabs.com/sitemap.xml

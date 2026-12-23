@@ -194,6 +194,8 @@ import OurFleet from './pages/OurFleet';
 import Packages from './pages/Packages';
 import OurNetwork from './components/OurNetwork';
 import FloatingContact from './components/FloatingContact';
+import WebMCP from './components/WebMCP';
+import BusinessSchema from './components/BusinessSchema';
 
 function App() {
   return (
@@ -201,6 +203,8 @@ function App() {
       {/* <ContactButtons /> */}
       <ScrollToTop />
       <FloatingContact />
+      <WebMCP/>
+      <BusinessSchema/>
 <Header />
       <Routes>
         <Route path="/" element={<HeroSection />} />

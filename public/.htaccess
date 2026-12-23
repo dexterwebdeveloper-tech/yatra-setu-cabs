@@ -1,0 +1,18 @@
+
+<IfModule mod_headers.c>
+    <If "%{REQUEST_URI} == '/'">
+        Header always set Link "<https://yatrasetucabs.com/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://yatrasetucabs.com/home.md>; rel=\"alternate\"; type=\"text/markdown\""
+    </If>
+</IfModule>
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+    RewriteRule ^index\.html$ - [L]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . /index.html [L]
+  </IfModule>
+  
+
+

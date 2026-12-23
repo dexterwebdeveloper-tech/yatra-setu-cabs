@@ -1,0 +1,11 @@
+
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card.json",
+  "name": "Yatra Setu Cabs",
+  "description": "Yatra Setu Cabs provides cab booking and travel transportation services in India.",
+  "version": "1.0.0",
+  "endpoint": "https://yatrasetucabs.com/mcp",
+  "capabilities": {
+    "tools": {}
+  }
+}
