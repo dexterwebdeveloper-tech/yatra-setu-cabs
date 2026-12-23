@@ -1,41 +1,34 @@
 /* =========================================
-   NATIONAL TRAVELS - SERVICES SECTION
+   YATRA SETU CABS - SERVICES SECTION
 ========================================= */
 
-.nt-services-section {
-    --nt-navy: #10264d;
-    --nt-dark: #09182f;
-    --nt-blue: #204a87;
-    --nt-orange: #f26522;
-    --nt-yellow: #ffc107;
+.ysc-services-section {
+    --ysc-brown: #482014;
+    --ysc-orange: #f7941d;
+    --ysc-navy: #092d46;
+    --ysc-gold: #ffb347;
+    --ysc-cream: #fff3e5;
 
     position: relative;
-    overflow: hidden;
-
-    width: 100%;
-    padding: 15px 0;
+    padding: 10px 0;
 
     background:
         radial-gradient(
             circle at top left,
-            rgba(32, 74, 135, 0.12),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at bottom right,
-            rgba(255, 193, 7, 0.16),
+            rgba(247, 148, 29, 0.13),
             transparent 35%
         ),
         linear-gradient(
             135deg,
-            #edf3fc,
+            #fff3e5,
             #ffffff 50%,
-            #fff7e7
-        );
+            #fff7ed
+        ) !important;
+
+    overflow: hidden;
 }
 
-.nt-services-section,
-.nt-services-section * {
+.ysc-services-section * {
     box-sizing: border-box;
 }
 
@@ -43,117 +36,136 @@
    SECTION HEADING
 ========================================= */
 
-.nt-services-heading {
+.ysc-services-heading {
     max-width: 850px;
-
-    margin: 0 auto 40px;
-    padding: 0 15px;
-
+    margin: 0 auto 35px;
     text-align: center;
 }
 
-.nt-services-label {
+.ysc-services-eyebrow {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 9px;
 
-    padding: 9px 20px;
-    margin-bottom: 15px;
+    padding: 9px 18px;
 
-    background: linear-gradient(
-        135deg,
-        #10264d,
-        #204a87
-    );
+    background: #ffe5c4 !important;
+    color: #914608 !important;
 
-    color: #ffffff;
+    border: 1px solid #efc18b;
+    border-radius: 30px;
 
-    border: 1px solid #204a87;
-    border-left: 4px solid #ffc107;
-    border-radius: 6px;
-
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 800;
-    letter-spacing: 1.5px;
-
-    box-shadow: 0 4px 12px rgba(16, 38, 77, 0.15);
+    letter-spacing: 1.2px;
 }
 
-.nt-services-label i {
-    color: #ffc107;
-    font-size: 17px;
-}
+.ysc-services-heading h2 {
+    color: #482014 !important;
 
-.nt-services-heading h2 {
-    margin: 0 0 16px;
-
-    color: #10264d;
-
-    font-size: clamp(28px, 4vw, 42px);
-    font-weight: 850;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800;
     line-height: 1.3;
+
+    margin: 16px 0;
 }
 
-.nt-services-heading h2 span {
-    color: #d95515;
+.ysc-services-heading h2 span {
+    color: #c56508 !important;
 }
 
-.nt-services-divider {
-    width: 125px;
-    height: 5px;
-
-    margin: 0 auto 20px;
-
-    background: linear-gradient(
-        90deg,
-        #10264d 0%,
-        #10264d 45%,
-        #f26522 45%,
-        #f26522 80%,
-        #ffc107 80%,
-        #ffc107 100%
-    );
-
-    border-radius: 20px;
-}
-
-.nt-services-heading p {
-    max-width: 780px;
-
-    margin: 0 auto;
-
-    color: #34465e;
+.ysc-services-heading p {
+    color: #725345 !important;
 
     font-size: 15px;
-    font-weight: 400;
-    line-height: 1.9;
+    line-height: 1.85;
+
+    margin: 18px auto 0;
+}
+
+.ysc-services-heading-line {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+.ysc-services-heading-line span {
+    width: 30px;
+    height: 4px;
+
+    background: #482014;
+    border-radius: 10px;
+}
+
+.ysc-services-heading-line span:nth-child(2) {
+    width: 55px;
+    background: #f7941d;
+}
+
+.ysc-services-heading-line span:nth-child(3) {
+    background: #092d46;
 }
 
 /* =========================================
-   EQUAL HEIGHT GRID
+   SERVICE CARD COLOR THEMES
 ========================================= */
 
-.nt-services-section .row > div {
-    display: flex;
+.ysc-service-theme-1 {
+    --service-bg: linear-gradient(
+        145deg,
+        #713d27,
+        #482014
+    );
+
+    --service-text: #ffffff;
+    --service-description: #f5e3d7;
+    --service-accent: #f7941d;
+    --service-icon-bg: #f7941d;
+    --service-icon-color: #482014;
+    --service-brand-bg: rgba(255, 255, 255, 0.09);
+    --service-brand-text: #ffb347;
+}
+
+.ysc-service-theme-2 {
+    --service-bg: linear-gradient(
+        145deg,
+        #ffce8c,
+        #f7941d
+    );
+
+    --service-text: #482014;
+    --service-description: #482014;
+    --service-accent: #482014;
+    --service-icon-bg: #482014;
+    --service-icon-color: #ffb347;
+    --service-brand-bg: rgba(72, 32, 20, 0.09);
+    --service-brand-text: #482014;
+}
+
+.ysc-service-theme-3 {
+    --service-bg: linear-gradient(
+        145deg,
+        #205674,
+        #092d46
+    );
+
+    --service-text: #ffffff;
+    --service-description: #e3edf4;
+    --service-accent: #ffb347;
+    --service-icon-bg: #ffb347;
+    --service-icon-color: #092d46;
+    --service-brand-bg: rgba(255, 255, 255, 0.09);
+    --service-brand-text: #ffb347;
 }
 
 /* =========================================
    SERVICE CARD
 ========================================= */
 
-.nt-service-card {
-    --service-primary: #10264d;
-    --service-secondary: #204a87;
-    --service-bg-start: #ffffff;
-    --service-bg-end: #edf4ff;
-    --service-border: #b6cbed;
-    --service-icon-bg: #10264d;
-    --service-icon-text: #ffc107;
-
+.ysc-service-card {
     position: relative;
-    isolation: isolate;
-    overflow: hidden;
 
     display: flex;
     flex-direction: column;
@@ -161,345 +173,448 @@
     width: 100%;
     height: 100%;
 
-    background: linear-gradient(
-        145deg,
-        var(--service-bg-start),
-        var(--service-bg-end)
-    );
+    background: var(--service-bg) !important;
 
-    border: 1px solid var(--service-border);
-    border-radius: 15px;
+    border: 1px solid rgba(72, 32, 20, 0.10);
+    border-bottom: 5px solid var(--service-accent);
+    border-radius: 16px;
 
-    box-shadow: 0 7px 25px rgba(16, 38, 77, 0.10);
+    overflow: hidden;
+
+    box-shadow: 0 8px 24px rgba(72, 32, 20, 0.13);
 
     transition:
         transform 0.35s ease,
-        box-shadow 0.35s ease,
-        border-color 0.35s ease;
+        box-shadow 0.35s ease;
 }
 
-/* =========================================
-   BLUE COLOUR COMBINATION
-========================================= */
+.ysc-service-card:hover {
+    transform: translateY(-7px);
 
-.nt-services-section .row > div:nth-child(3n + 1)
-.nt-service-card {
-    --service-primary: #10264d;
-    --service-secondary: #204a87;
-    --service-bg-start: #ffffff;
-    --service-bg-end: #e3edfc;
-    --service-border: #b6cbed;
-    --service-icon-bg: #10264d;
-    --service-icon-text: #ffc107;
-}
-
-/* =========================================
-   ORANGE COLOUR COMBINATION
-========================================= */
-
-.nt-services-section .row > div:nth-child(3n + 2)
-.nt-service-card {
-    --service-primary: #a93e0c;
-    --service-secondary: #f26522;
-    --service-bg-start: #ffffff;
-    --service-bg-end: #ffeadb;
-    --service-border: #f4bd96;
-    --service-icon-bg: #b9430b;
-    --service-icon-text: #ffffff;
-}
-
-/* =========================================
-   GOLDEN YELLOW COLOUR COMBINATION
-========================================= */
-
-.nt-services-section .row > div:nth-child(3n + 3)
-.nt-service-card {
-    --service-primary: #10264d;
-    --service-secondary: #ffc107;
-    --service-bg-start: #ffffff;
-    --service-bg-end: #fff1c5;
-    --service-border: #e9cc73;
-    --service-icon-bg: #ffc107;
-    --service-icon-text: #10264d;
+    box-shadow:
+        0 18px 35px rgba(72, 32, 20, 0.22);
 }
 
 /* =========================================
    SERVICE IMAGE
 ========================================= */
 
-.nt-service-image {
+.ysc-service-image {
     position: relative;
-    overflow: hidden;
 
     width: 100%;
-    aspect-ratio: 350 / 250;
+    aspect-ratio: 5 / 3;
 
-    background: #e3ecfa;
+    background: #ffffff;
+
+    overflow: hidden;
 }
 
-.nt-service-image img {
+.ysc-service-image img {
     display: block;
 
-    width: 100%;
-    height: 100%;
+    width: 100% !important;
+    height: 100% !important;
 
     object-fit: cover;
     object-position: center;
 
-    transition: transform 0.6s ease;
+    transition: transform 0.65s ease;
 }
 
-.nt-service-image-overlay {
+.ysc-service-card:hover .ysc-service-image img {
+    transform: scale(1.08);
+}
+
+.ysc-service-image-overlay {
     position: absolute;
     inset: 0;
 
     background: linear-gradient(
-        180deg,
-        rgba(9, 24, 47, 0.08),
-        transparent 45%,
-        rgba(9, 24, 47, 0.50)
+        to top,
+        rgba(0, 0, 0, 0.72),
+        transparent 55%
     );
 
     pointer-events: none;
 }
 
 /* =========================================
-   SERVICE NUMBER BADGE
+   IMAGE NUMBER AND CATEGORY
 ========================================= */
 
-.nt-service-number {
+.ysc-service-number {
     position: absolute;
     top: 13px;
     right: 13px;
-    z-index: 2;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    width: 42px;
-    height: 42px;
+    width: 39px;
+    height: 39px;
 
-    background: #10264d;
-    color: #ffffff;
+    background: #f7941d !important;
+    color: #482014 !important;
 
-    border: 2px solid #ffc107;
+    border: 2px solid rgba(255, 255, 255, 0.65);
     border-radius: 9px;
 
-    font-size: 17px;
-    font-weight: 800;
+    font-size: 14px;
+    font-weight: 900;
 
-    box-shadow: 0 4px 15px rgba(9, 24, 47, 0.25);
+    z-index: 2;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.ysc-service-category {
+    position: absolute;
+    bottom: 20px;
+    left: 16px;
+
+    max-width: calc(100% - 32px);
+
+    padding: 7px 11px;
+
+    background: rgba(72, 32, 20, 0.9) !important;
+    color: #ffffff !important;
+
+    border-left: 3px solid #f7941d;
+    border-radius: 4px;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+
+    z-index: 2;
 }
 
 /* =========================================
    SERVICE CONTENT
 ========================================= */
 
-.nt-service-body {
+.ysc-service-content {
     position: relative;
 
     display: flex;
     flex-direction: column;
-    align-items: flex-start;
 
     flex: 1;
-    min-width: 0;
 
-    padding: 45px 23px 26px;
+    padding: 38px 22px 20px;
+
+    background: var(--service-bg) !important;
+}
+
+.ysc-service-content::before {
+    content: "";
+
+    position: absolute;
+    top: 25px;
+    right: -45px;
+
+    width: 145px;
+    height: 145px;
+
+    border: 20px solid rgba(255, 255, 255, 0.04);
+    border-radius: 50%;
+
+    pointer-events: none;
 }
 
 /* =========================================
    FLOATING SERVICE ICON
 ========================================= */
 
-.nt-service-icon {
+.ysc-service-icon {
     position: absolute;
-    top: -32px;
-    left: 23px;
-    z-index: 3;
+    top: -29px;
+    right: 20px;
 
     display: flex;
     align-items: center;
     justify-content: center;
 
-    width: 65px;
-    height: 65px;
+    width: 60px;
+    height: 60px;
 
-    background: var(--service-icon-bg);
-    color: var(--service-icon-text);
+    background: var(--service-icon-bg) !important;
+    color: var(--service-icon-color) !important;
 
     border: 4px solid #ffffff;
-    border-radius: 14px 14px 14px 4px;
+    border-radius: 14px;
 
-    font-size: 26px;
+    font-size: 25px;
 
-    box-shadow: 0 5px 18px rgba(16, 38, 77, 0.20);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
 
-    transition:
-        transform 0.35s ease,
-        background 0.35s ease,
-        color 0.35s ease;
+    z-index: 3;
+
+    transition: transform 0.35s ease;
 }
 
-/* =========================================
-   SERVICE TITLE
-========================================= */
+.ysc-service-card:hover .ysc-service-icon {
+    transform: rotate(-8deg);
+}
 
-.nt-service-body h3 {
-    width: 100%;
-    margin: 0 0 12px;
+.ysc-service-content h3 {
+    position: relative;
 
-    color: var(--service-primary);
+    color: var(--service-text) !important;
 
-    font-size: 21px;
+    font-size: 22px;
     font-weight: 800;
-    line-height: 1.45;
+    line-height: 1.4;
 
-    overflow-wrap: anywhere;
-
-    transition: color 0.3s ease;
+    margin: 0 0 12px;
 }
 
-/* =========================================
-   SERVICE TITLE UNDERLINE
-========================================= */
+.ysc-service-divider {
+    display: flex;
+    align-items: center;
+    gap: 5px;
 
-.nt-service-line {
-    width: 65px;
-    height: 4px;
-
-    margin-bottom: 15px;
-
-    background: linear-gradient(
-        90deg,
-        #f26522 60%,
-        #ffc107 60%
-    );
-
-    border-radius: 20px;
-
-    transition: width 0.35s ease;
+    margin-bottom: 13px;
 }
 
-/* =========================================
-   SERVICE DESCRIPTION
-========================================= */
+.ysc-service-divider span:first-child {
+    width: 38px;
+    height: 3px;
 
-.nt-service-body p {
-    width: 100%;
-    margin: 0;
+    background: var(--service-accent);
+    border-radius: 5px;
+}
 
-    color: #34465e;
+.ysc-service-divider span:last-child {
+    width: 13px;
+    height: 3px;
 
-    font-size: 14px;
-    font-weight: 400;
+    background: var(--service-text);
+    border-radius: 5px;
+}
+
+.ysc-service-content p {
+    position: relative;
+
+    flex: 1;
+
+    color: var(--service-description) !important;
+
+    font-size: 13px;
     line-height: 1.85;
 
-    overflow-wrap: anywhere;
+    margin: 0 0 20px;
 }
 
 /* =========================================
-   LOGO COLOUR BOTTOM STRIP
+   SERVICE BRAND FOOTER
 ========================================= */
 
-.nt-service-bottom {
+.ysc-service-brand {
     display: flex;
-
-    width: 100%;
-    height: 5px;
+    align-items: center;
+    gap: 8px;
 
     margin-top: auto;
+    padding: 10px 12px;
+
+    background: var(--service-brand-bg) !important;
+    color: var(--service-brand-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 7px;
+
+    font-size: 11px;
+    font-weight: 800;
 }
 
-.nt-service-bottom span:nth-child(1) {
-    width: 50%;
-    background: #10264d;
-}
-
-.nt-service-bottom span:nth-child(2) {
-    width: 32%;
-    background: #f26522;
-}
-
-.nt-service-bottom span:nth-child(3) {
-    width: 18%;
-    background: #ffc107;
+.ysc-service-brand i {
+    color: var(--service-brand-text) !important;
+    font-size: 14px;
 }
 
 /* =========================================
-   PREMIUM HOVER EFFECTS
+   BOTTOM CONTACT BANNER
 ========================================= */
 
-@media (hover: hover) {
+.ysc-services-bottom {
+    position: relative;
 
-    .nt-service-card:hover {
-        transform: translateY(-7px);
+    display: flex;
+    align-items: center;
+    gap: 22px;
 
-        border-color: var(--service-secondary);
+    margin-top: 35px;
+    padding: 27px;
 
-        box-shadow:
-            0 15px 35px rgba(16, 38, 77, 0.18);
-    }
+    background: linear-gradient(
+        120deg,
+        #482014,
+        #69351f 55%,
+        #482014
+    ) !important;
 
-    .nt-service-card:hover .nt-service-image img {
-        transform: scale(1.08);
-    }
+    border-left: 6px solid #f7941d;
+    border-radius: 15px;
 
-    .nt-service-card:hover .nt-service-icon {
-        background: #10264d;
-        color: #ffc107;
+    box-shadow: 0 8px 25px rgba(72, 32, 20, 0.16);
 
-        transform: translateY(-4px) rotate(-5deg);
-    }
+    overflow: hidden;
+}
 
-    .nt-service-card:hover .nt-service-body h3 {
-        color: #b9430b;
-    }
+.ysc-services-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
 
-    .nt-service-card:hover .nt-service-line {
-        width: 110px;
-    }
+    flex: 0 0 70px;
+
+    width: 70px;
+    height: 70px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 15px;
+
+    font-size: 31px;
+}
+
+.ysc-services-bottom-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-services-bottom-content > span {
+    color: #ffb347 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+}
+
+.ysc-services-bottom-content h3 {
+    color: #ffffff !important;
+
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 7px 0;
+}
+
+.ysc-services-bottom-content p {
+    color: #f5dfd0 !important;
+
+    font-size: 13px;
+    line-height: 1.75;
+
+    margin: 0;
+}
+
+.ysc-services-bottom-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    flex-shrink: 0;
+}
+
+.ysc-services-call,
+.ysc-services-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 45px;
+    padding: 12px 19px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.ysc-services-call {
+    background: #f7941d !important;
+    color: #482014 !important;
+}
+
+.ysc-services-whatsapp {
+    background: #ffffff !important;
+    color: #482014 !important;
+}
+
+.ysc-services-whatsapp i {
+    color: #168346 !important;
+    font-size: 19px;
+}
+
+.ysc-services-call:hover,
+.ysc-services-whatsapp:hover {
+    background: #092d46 !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+.ysc-services-whatsapp:hover i {
+    color: #ffb347 !important;
+}
+
+.ysc-services-bottom-actions a:focus-visible {
+    outline: 3px solid #ffb347;
+    outline-offset: 3px;
 }
 
 /* =========================================
    TABLET RESPONSIVE
 ========================================= */
 
-@media (max-width: 991px) {
+@media (max-width: 1199px) {
 
-    .nt-services-section {
-        padding: 45px 0;
+    .ysc-service-content {
+        padding: 37px 17px 17px;
     }
 
-    .nt-services-heading {
-        margin-bottom: 30px;
-    }
-
-    .nt-services-heading h2 {
-        font-size: 34px;
-    }
-
-    .nt-service-body {
-        padding: 40px 20px 23px;
-    }
-
-    .nt-service-body h3 {
+    .ysc-service-content h3 {
         font-size: 20px;
     }
 
-    .nt-service-icon {
-        left: 20px;
-        top: -29px;
+    .ysc-service-content p {
+        font-size: 12px;
+    }
+}
 
-        width: 59px;
-        height: 59px;
+@media (max-width: 991px) {
 
-        font-size: 23px;
+    .ysc-services-section {
+        padding: 40px 0;
     }
 
-    .nt-service-body p {
-        font-size: 14px;
+    .ysc-services-bottom {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .ysc-services-bottom-actions {
+        flex-direction: row;
+
+        width: 100%;
+        padding-left: 86px;
+    }
+
+    .ysc-services-bottom-actions a {
+        flex: 1;
     }
 }
 
@@ -509,136 +624,129 @@
 
 @media (max-width: 767px) {
 
-    .nt-services-section {
-        padding: 35px 0;
+    .ysc-services-section {
+        padding: 28px 0;
     }
 
-    .nt-services-heading {
+    .ysc-services-heading {
         margin-bottom: 25px;
-        padding: 0 5px;
     }
 
-    .nt-services-label {
-        padding: 8px 14px;
-        margin-bottom: 12px;
+    .ysc-services-eyebrow {
+        padding: 8px 12px;
 
-        font-size: 10px;
-        letter-spacing: 1px;
+        font-size: 9px;
+        letter-spacing: 0.6px;
     }
 
-    .nt-services-heading h2 {
-        font-size: 28px;
-        line-height: 1.4;
+    .ysc-services-heading h2 {
+        font-size: 29px;
+        margin: 13px 0;
     }
 
-    .nt-services-heading p {
+    .ysc-services-heading p {
         font-size: 13px;
-        line-height: 1.85;
+        line-height: 1.8;
     }
 
-    .nt-services-divider {
-        width: 95px;
-        height: 4px;
-
-        margin-bottom: 15px;
-    }
-
-    .nt-service-card {
+    .ysc-service-card {
         border-radius: 12px;
     }
 
-    .nt-service-image {
-        aspect-ratio: 350 / 250;
+    .ysc-service-card:hover {
+        transform: none;
     }
 
-    .nt-service-body {
-        padding: 37px 18px 22px;
+    .ysc-service-image {
+        aspect-ratio: 5 / 3;
     }
 
-    .nt-service-icon {
-        top: -27px;
-        left: 18px;
+    .ysc-service-content {
+        padding: 35px 17px 17px;
+    }
 
-        width: 55px;
-        height: 55px;
+    .ysc-service-content h3 {
+        font-size: 21px;
+    }
 
-        border-width: 3px;
-        border-radius: 11px 11px 11px 3px;
+    .ysc-service-content p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ysc-service-icon {
+        top: -25px;
+        right: 16px;
+
+        width: 53px;
+        height: 53px;
 
         font-size: 22px;
+
+        border-width: 3px;
+        border-radius: 11px;
     }
 
-    .nt-service-number {
-        top: 10px;
-        right: 10px;
+    .ysc-service-number {
+        width: 34px;
+        height: 34px;
 
-        width: 35px;
-        height: 35px;
-
-        font-size: 14px;
-    }
-
-    .nt-service-body h3 {
-        font-size: 19px;
-    }
-
-    .nt-service-body p {
-        font-size: 13px;
-        line-height: 1.85;
-    }
-
-    .nt-service-line {
-        width: 50px;
-        height: 3px;
-
-        margin-bottom: 12px;
-    }
-}
-
-/* =========================================
-   SMALL MOBILE RESPONSIVE
-========================================= */
-
-@media (max-width: 360px) {
-
-    .nt-services-heading h2 {
-        font-size: 24px;
-    }
-
-    .nt-service-body {
-        padding: 35px 15px 20px;
-    }
-
-    .nt-service-body h3 {
-        font-size: 17px;
-    }
-
-    .nt-service-body p {
         font-size: 12px;
     }
 
-    .nt-service-icon {
-        left: 15px;
+    .ysc-services-bottom {
+        margin-top: 25px;
+        padding: 18px 14px;
+
+        gap: 12px;
+    }
+
+    .ysc-services-bottom-icon {
+        flex-basis: 45px;
+
+        width: 45px;
+        height: 45px;
+
+        font-size: 21px;
+        border-radius: 10px;
+    }
+
+    .ysc-services-bottom-content > span {
+        font-size: 8px;
+        letter-spacing: 0.5px;
+    }
+
+    .ysc-services-bottom-content h3 {
+        font-size: 18px;
+    }
+
+    .ysc-services-bottom-content p {
+        font-size: 11px;
+    }
+
+    .ysc-services-bottom-actions {
+        flex-direction: column;
+
+        padding-left: 0;
+        width: 100%;
+    }
+
+    .ysc-services-bottom-actions a {
+        width: 100%;
+        font-size: 13px;
     }
 }
 
-/* =========================================
-   REDUCED MOTION
-========================================= */
-
 @media (prefers-reduced-motion: reduce) {
 
-    .nt-service-card,
-    .nt-service-image img,
-    .nt-service-icon,
-    .nt-service-body h3,
-    .nt-service-line {
-        transition: none;
+    .ysc-services-section * {
+        animation: none !important;
+        transition: none !important;
     }
 
-    .nt-service-card:hover,
-    .nt-service-card:hover .nt-service-image img,
-    .nt-service-card:hover .nt-service-icon {
-        transform: none;
+    .ysc-service-card:hover,
+    .ysc-service-card:hover img,
+    .ysc-service-card:hover .ysc-service-icon {
+        transform: none !important;
     }
 }

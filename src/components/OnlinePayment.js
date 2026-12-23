@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./OnlinePayment.css";
 
 const MERCHANT_UPI_ID = "";
-const MERCHANT_NAME = "National Travels";
+const MERCHANT_NAME = "Yatra Setu Cabs";
 
 const WHATSAPP_NUMBER = "917414947373";
 const CONTACT_NUMBER = "+91 7414947373";
@@ -100,7 +100,7 @@ const OnlinePayment = () => {
 
     if (!isUpiConfigured) {
       setError(
-        "Online UPI payment is not configured yet. Please contact National Travels for verified payment details."
+        "Online UPI payment is not configured yet. Please contact Yatra Setu Cabs for verified payment details."
       );
 
       setShowPayment(false);
@@ -180,7 +180,7 @@ const OnlinePayment = () => {
 
     const message = [
       "💳 *PAYMENT VERIFICATION REQUEST*",
-      "*NATIONAL TRAVELS*",
+      "*Yatra Setu Cabs*",
       "",
       "👤 *CUSTOMER DETAILS*",
       `Customer Name: ${form.fullname.trim()}`,
@@ -196,7 +196,7 @@ const OnlinePayment = () => {
       "📝 *ADDITIONAL MESSAGE*",
       form.message.trim() || "No additional message",
       "",
-      "I have made a payment towards my cab booking with National Travels.",
+      "I have made a payment towards my cab booking with Yatra Setu Cabs.",
       "Please verify the transaction and confirm receipt of payment.",
       "",
       "Thank you!",
@@ -216,7 +216,7 @@ const OnlinePayment = () => {
   };
 
   const supportMessage = encodeURIComponent(
-    "Hello National Travels Team, I need assistance with my cab booking payment. Please share your verified payment details. Thank you!"
+    "Hello Yatra Setu Cabs Team, I need assistance with my cab booking payment. Please share your verified payment details. Thank you!"
   );
 
   const supportUrl =
@@ -236,7 +236,7 @@ const OnlinePayment = () => {
 
               <span className="ntpay-eyebrow">
                 <i className="fas fa-credit-card" />
-                NATIONAL TRAVELS PAYMENT CENTRE
+                Yatra Setu Cabs PAYMENT CENTRE
               </span>
 
               <h1>
@@ -280,7 +280,7 @@ const OnlinePayment = () => {
 
               <img
                 src="/images/logo.jpg"
-                alt="National Travels Logo"
+                alt="Yatra Setu Cabs Logo"
               />
 
               <div className="ntpay-brand-divider" />
@@ -317,7 +317,7 @@ const OnlinePayment = () => {
 
             <p>
               Enter your confirmed booking information and
-              the payment amount provided by National Travels
+              the payment amount provided by Yatra Setu Cabs
               to proceed with your cab reservation payment.
             </p>
 
@@ -502,7 +502,7 @@ const OnlinePayment = () => {
                             </strong>
 
                             <p>
-                              Please contact National Travels at{" "}
+                              Please contact Yatra Setu Cabs at{" "}
                               <a href="tel:+917414947373">
                                 {CONTACT_NUMBER}
                               </a>{" "}
@@ -670,7 +670,7 @@ const OnlinePayment = () => {
                 </div>
 
                 <span className="ntpay-info-eyebrow">
-                  NATIONAL TRAVELS SUPPORT
+                  Yatra Setu Cabs SUPPORT
                 </span>
 
                 <h3>Payment Assistance</h3>
@@ -741,7 +741,7 @@ const OnlinePayment = () => {
                 <ul>
 
                   <li>
-                    Confirm your booking with National Travels.
+                    Confirm your booking with Yatra Setu Cabs.
                   </li>
 
                   <li>
@@ -778,13 +778,12 @@ const OnlinePayment = () => {
 
                   <div>
 
-                    <strong>National Travels</strong>
+                    <strong>Yatra Setu Cabs</strong>
 
                     <address>
-                      Sr. No. 68/1/1, Sai Vishnu Park,
-                      Sapt Sange Colony Road, Tapkir Nagar,
-                      Kalewadi, Pimpri-Chinchwad, Pune,
-                      Maharashtra, India - 411017.
+                      Sr.No.24 Office No:103
+                   Kalptaru Apartment Dhankawdi,
+                   Pune, Maharashtra,India-  41104
                     </address>
 
                   </div>
@@ -817,7 +816,7 @@ const OnlinePayment = () => {
                   Complete your booking information above
                   and submit your payment transaction details
                   below for manual verification by the
-                  National Travels team through WhatsApp.
+                  Yatra Setu Cabs team through WhatsApp.
                 </p>
 
               </div>
@@ -948,7 +947,7 @@ const OnlinePayment = () => {
               <h4>Your Payment Safety Matters</h4>
 
               <p>
-                National Travels does not ask for your UPI
+                Yatra Setu Cabs does not ask for your UPI
                 PIN, banking password or OTP through this
                 website or WhatsApp. Always verify the
                 recipient details and booking amount before
@@ -970,7 +969,7 @@ const OnlinePayment = () => {
 
           <div>
 
-            <span>NATIONAL TRAVELS</span>
+            <span>Yatra Setu Cabs</span>
 
             <h2>Book Your Journey With Confidence</h2>
 

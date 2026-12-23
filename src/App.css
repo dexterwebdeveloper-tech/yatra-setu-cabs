@@ -1,7 +1,37 @@
 .bgg-darkk{
-  background-color: #192B51;
+  background-color: #431B10;
 }
 
+/* Yatra Setu Cabs - White Social Media Icons */
+
+.ysc-social-icons {
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+}
+
+.ysc-social-icons a,
+.ysc-social-icons a i,
+.ysc-social-icons a i::before {
+    color: #ffffff !important;
+    background: transparent !important;
+    background-image: none !important;
+    -webkit-text-fill-color: #ffffff !important;
+    border: none !important;
+    box-shadow: none !important;
+    text-decoration: none !important;
+}
+
+.ysc-social-icons a i {
+    font-size: 16px !important;
+    transition: transform 0.3s ease !important;
+}
+
+/* Hover Effect */
+
+.ysc-social-icons a:hover i {
+    transform: translateY(-3px);
+}
 
 a{
   text-decoration: none !important;
@@ -133,5 +163,4301 @@ li{
 
     .breadcrumb-title {
         font-size: 28px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - TOP PLACES
+========================================= */
+
+.topPlaces {
+    width: 100% !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+
+    padding: 15px !important;
+
+    background: linear-gradient(
+        145deg,
+        #fff3e5,
+        #ffffff,
+        #fff7ed
+    ) !important;
+
+    border: 1px solid #efd6bc !important;
+    border-radius: 14px !important;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.topPlaces .sectionLead {
+    position: relative;
+
+    color: #482014 !important;
+
+    font-size: 20px !important;
+    font-weight: 800 !important;
+    line-height: 1.5 !important;
+
+    padding: 0 0 14px !important;
+    margin: 0 0 5px !important;
+
+    text-align: left !important;
+}
+
+.topPlaces .sectionLead::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+    width: 85px;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #482014 30%,
+        #f7941d 30%,
+        #f7941d 70%,
+        #092d46 70%
+    );
+
+    border-radius: 10px;
+}
+
+/* =========================================
+   COLOUR COMBINATIONS
+========================================= */
+
+.topPlaces .placeCard:nth-of-type(6n + 1) {
+    --place-bg: linear-gradient(
+        135deg,
+        #754129,
+        #482014
+    );
+
+    --place-text: #ffffff;
+    --place-desc: #ffead9;
+    --place-accent: #ffb347;
+    --place-badge-text: #482014;
+}
+
+.topPlaces .placeCard:nth-of-type(6n + 2) {
+    --place-bg: linear-gradient(
+        135deg,
+        #ffbd65,
+        #f7941d
+    );
+
+    --place-text: #482014;
+    --place-desc: #482014;
+    --place-accent: #482014;
+    --place-badge-text: #ffffff;
+}
+
+.topPlaces .placeCard:nth-of-type(6n + 3) {
+    --place-bg: linear-gradient(
+        135deg,
+        #205674,
+        #092d46
+    );
+
+    --place-text: #ffffff;
+    --place-desc: #e0edf5;
+    --place-accent: #ffb347;
+    --place-badge-text: #482014;
+}
+
+.topPlaces .placeCard:nth-of-type(6n + 4) {
+    --place-bg: linear-gradient(
+        135deg,
+        #fff3e5,
+        #ffd9a5
+    );
+
+    --place-text: #482014;
+    --place-desc: #68412d;
+    --place-accent: #482014;
+    --place-badge-text: #ffffff;
+}
+
+.topPlaces .placeCard:nth-of-type(6n + 5) {
+    --place-bg: linear-gradient(
+        135deg,
+        #925637,
+        #60301e
+    );
+
+    --place-text: #ffffff;
+    --place-desc: #fff0e3;
+    --place-accent: #ffb347;
+    --place-badge-text: #482014;
+}
+
+.topPlaces .placeCard:nth-of-type(6n + 6) {
+    --place-bg: linear-gradient(
+        135deg,
+        #ffdc9e,
+        #ffb347
+    );
+
+    --place-text: #482014;
+    --place-desc: #482014;
+    --place-accent: #482014;
+    --place-badge-text: #ffffff;
+}
+
+/* =========================================
+   DESTINATION CARD
+========================================= */
+
+.topPlaces .placeCard {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    flex-direction: row !important;
+    gap: 13px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 100px !important;
+
+    padding: 17px 13px !important;
+    margin: 0 !important;
+
+    background: var(--place-bg) !important;
+    color: var(--place-text) !important;
+
+    border: none !important;
+    border-bottom: 4px solid var(--place-accent) !important;
+    border-radius: 12px !important;
+
+    box-shadow: 0 5px 16px rgba(72, 32, 20, 0.13) !important;
+
+    overflow: hidden !important;
+    isolation: isolate;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
+
+/* Decorative Circle */
+
+.topPlaces .placeCard::before {
+    content: "";
+
+    position: absolute;
+    top: -40px;
+    right: -40px;
+
+    width: 125px;
+    height: 125px;
+
+    background: transparent !important;
+
+    border: 20px solid rgba(255, 255, 255, 0.09);
+    border-radius: 50%;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+.topPlaces .placeCard::after {
+    display: none !important;
+}
+
+/* =========================================
+   NUMBER BADGE
+========================================= */
+
+.topPlaces .placeBadge {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 43px !important;
+
+    width: 43px !important;
+    height: 43px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: var(--place-accent) !important;
+    color: var(--place-badge-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 10px !important;
+
+    font-size: 18px !important;
+    font-weight: 900 !important;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+
+    transition: transform 0.3s ease;
+}
+
+/* =========================================
+   DESTINATION CONTENT
+========================================= */
+
+.topPlaces .placeBody {
+    position: relative;
+
+    flex: 1 !important;
+    min-width: 0 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    text-align: left !important;
+}
+
+.topPlaces .placeTitle {
+    color: var(--place-text) !important;
+
+    font-size: 16px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    margin: 0 0 6px !important;
+    padding: 0 !important;
+
+    overflow-wrap: anywhere;
+}
+
+.topPlaces .placeDesc {
+    color: var(--place-desc) !important;
+
+    font-size: 12px !important;
+    font-weight: 500 !important;
+    line-height: 1.7 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   RIGHT ARROW
+========================================= */
+
+.topPlaces .placeArrow {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 27px !important;
+
+    width: 27px !important;
+    height: 27px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: var(--place-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    border-radius: 50% !important;
+
+    font-size: 24px !important;
+    font-weight: 600 !important;
+    line-height: 1 !important;
+
+    transition: all 0.3s ease;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.topPlaces .placeCard:hover {
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 9px 23px rgba(72, 32, 20, 0.23) !important;
+}
+
+.topPlaces .placeCard:hover .placeBadge {
+    transform: scale(1.06);
+}
+
+.topPlaces .placeCard:hover .placeArrow {
+    background: var(--place-accent) !important;
+    color: var(--place-badge-text) !important;
+
+    transform: translateX(3px);
+}
+
+.topPlaces .placeCard:focus-visible {
+    outline: 3px solid #f7941d !important;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .topPlaces {
+        padding: 12px !important;
+        gap: 10px !important;
+    }
+
+    .topPlaces .placeCard {
+        padding: 14px 11px !important;
+        gap: 10px !important;
+    }
+
+    .topPlaces .placeBadge {
+        flex-basis: 38px !important;
+
+        width: 38px !important;
+        height: 38px !important;
+
+        font-size: 16px !important;
+    }
+
+    .topPlaces .placeTitle {
+        font-size: 15px !important;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .topPlaces {
+        padding: 10px !important;
+        gap: 10px !important;
+
+        border-radius: 10px !important;
+    }
+
+    .topPlaces .sectionLead {
+        font-size: 18px !important;
+    }
+
+    .topPlaces .placeCard {
+        width: 100% !important;
+        min-height: 85px !important;
+
+        padding: 13px 10px !important;
+        gap: 10px !important;
+
+        border-radius: 10px !important;
+    }
+
+    .topPlaces .placeBadge {
+        flex-basis: 35px !important;
+
+        width: 35px !important;
+        height: 35px !important;
+
+        font-size: 15px !important;
+        border-radius: 8px !important;
+    }
+
+    .topPlaces .placeTitle {
+        font-size: 14px !important;
+    }
+
+    .topPlaces .placeDesc {
+        font-size: 11px !important;
+        line-height: 1.65 !important;
+    }
+
+    .topPlaces .placeArrow {
+        flex-basis: 22px !important;
+
+        width: 22px !important;
+        height: 22px !important;
+
+        font-size: 19px !important;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .topPlaces .placeCard,
+    .topPlaces .placeBadge,
+    .topPlaces .placeArrow {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - SERVICES SECTION
+========================================= */
+
+.services-section {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 14px !important;
+
+    width: 100% !important;
+    padding: 12px !important;
+
+    background: linear-gradient(
+        145deg,
+        #fff3e5,
+        #ffffff,
+        #fff7ed
+    ) !important;
+
+    border: 1px solid #efd6bc !important;
+    border-radius: 14px !important;
+}
+
+/* =========================================
+   LOGO WISE COLOUR COMBINATIONS
+========================================= */
+
+.services-section .service-card:nth-child(6n + 1) {
+    --service-bg: linear-gradient(135deg, #754129, #482014);
+    --service-text: #ffffff;
+    --service-desc: #ffead9;
+    --service-accent: #ffb347;
+    --service-icon-text: #482014;
+}
+
+.services-section .service-card:nth-child(6n + 2) {
+    --service-bg: linear-gradient(135deg, #ffc77e, #f7941d);
+    --service-text: #482014;
+    --service-desc: #482014;
+    --service-accent: #482014;
+    --service-icon-text: #ffffff;
+}
+
+.services-section .service-card:nth-child(6n + 3) {
+    --service-bg: linear-gradient(135deg, #205674, #092d46);
+    --service-text: #ffffff;
+    --service-desc: #e0edf5;
+    --service-accent: #ffb347;
+    --service-icon-text: #482014;
+}
+
+.services-section .service-card:nth-child(6n + 4) {
+    --service-bg: linear-gradient(135deg, #fff3e5, #ffd9a5);
+    --service-text: #482014;
+    --service-desc: #68412d;
+    --service-accent: #482014;
+    --service-icon-text: #ffffff;
+}
+
+.services-section .service-card:nth-child(6n + 5) {
+    --service-bg: linear-gradient(135deg, #925637, #60301e);
+    --service-text: #ffffff;
+    --service-desc: #fff0e3;
+    --service-accent: #ffb347;
+    --service-icon-text: #482014;
+}
+
+.services-section .service-card:nth-child(6n + 6) {
+    --service-bg: linear-gradient(135deg, #ffe2ad, #ffb347);
+    --service-text: #482014;
+    --service-desc: #482014;
+    --service-accent: #482014;
+    --service-icon-text: #ffffff;
+}
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.services-section .service-card {
+    position: relative !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 15px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 125px !important;
+    height: auto !important;
+
+    padding: 20px 16px !important;
+    margin: 0 !important;
+
+    background: var(--service-bg) !important;
+    color: var(--service-text) !important;
+
+    border: none !important;
+    border-left: 5px solid var(--service-accent) !important;
+    border-radius: 12px !important;
+
+    box-shadow: 0 5px 18px rgba(72, 32, 20, 0.14) !important;
+
+    overflow: hidden !important;
+    isolation: isolate;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND
+========================================= */
+
+.services-section .service-card::before {
+    content: "" !important;
+
+    position: absolute !important;
+    top: -45px !important;
+    right: -35px !important;
+
+    width: 145px !important;
+    height: 145px !important;
+
+    background: transparent !important;
+
+    border: 22px solid rgba(255, 255, 255, 0.10) !important;
+    border-radius: 50% !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+.services-section .service-card::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: -65px !important;
+    right: 30px !important;
+
+    width: 110px !important;
+    height: 110px !important;
+
+    background: rgba(255, 255, 255, 0.06) !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+/* =========================================
+   SERVICE CONTENT
+========================================= */
+
+.services-section .service-content {
+    position: relative !important;
+
+    flex: 1 !important;
+    min-width: 0 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    text-align: left !important;
+}
+
+.services-section .service-content h4 {
+    color: var(--service-text) !important;
+
+    font-size: 17px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    margin: 0 0 10px !important;
+    padding: 0 !important;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   COLOURFUL HEADING LINE
+========================================= */
+
+.services-section .service-content .line {
+    display: block !important;
+
+    width: 45px !important;
+    height: 3px !important;
+
+    background: var(--service-accent) !important;
+
+    border: none !important;
+    border-radius: 20px !important;
+
+    padding: 0 !important;
+    margin: 0 0 10px !important;
+
+    transition: width 0.3s ease !important;
+}
+
+/* =========================================
+   SERVICE DESCRIPTION
+========================================= */
+
+.services-section .service-content p {
+    color: var(--service-desc) !important;
+
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    line-height: 1.75 !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    text-align: left !important;
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   SERVICE ARROW ICON
+========================================= */
+
+.services-section .service-icon {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 42px !important;
+
+    width: 42px !important;
+    height: 42px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: var(--service-accent) !important;
+    color: var(--service-icon-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 10px !important;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.13) !important;
+
+    transition:
+        transform 0.3s ease,
+        border-radius 0.3s ease !important;
+}
+
+.services-section .service-icon i {
+    color: var(--service-icon-text) !important;
+
+    font-size: 17px !important;
+    line-height: 1 !important;
+
+    transition: transform 0.3s ease !important;
+}
+
+/* =========================================
+   PREMIUM HOVER EFFECT
+========================================= */
+
+.services-section .service-card:hover {
+    transform: translateY(-4px) !important;
+
+    box-shadow: 0 10px 25px rgba(72, 32, 20, 0.23) !important;
+}
+
+.services-section .service-card:hover .line {
+    width: 75px !important;
+}
+
+.services-section .service-card:hover .service-icon {
+    border-radius: 50% !important;
+    transform: rotate(-8deg);
+}
+
+.services-section .service-card:hover .service-icon i {
+    transform: translateX(2px);
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .services-section {
+        padding: 10px !important;
+        gap: 12px !important;
+    }
+
+    .services-section .service-card {
+        padding: 17px 13px !important;
+        gap: 12px !important;
+    }
+
+    .services-section .service-content h4 {
+        font-size: 16px !important;
+    }
+
+    .services-section .service-content p {
+        font-size: 12px !important;
+    }
+
+    .services-section .service-icon {
+        flex-basis: 38px !important;
+
+        width: 38px !important;
+        height: 38px !important;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .services-section {
+        width: 100% !important;
+
+        padding: 9px !important;
+        gap: 10px !important;
+
+        border-radius: 10px !important;
+    }
+
+    .services-section .service-card {
+        width: 100% !important;
+        min-height: 105px !important;
+
+        padding: 15px 11px !important;
+        gap: 10px !important;
+
+        border-left-width: 4px !important;
+        border-radius: 10px !important;
+    }
+
+    .services-section .service-content h4 {
+        font-size: 15px !important;
+        margin-bottom: 8px !important;
+    }
+
+    .services-section .service-content .line {
+        width: 35px !important;
+        margin-bottom: 8px !important;
+    }
+
+    .services-section .service-content p {
+        font-size: 12px !important;
+        line-height: 1.65 !important;
+    }
+
+    .services-section .service-icon {
+        flex-basis: 32px !important;
+
+        width: 32px !important;
+        height: 32px !important;
+
+        border-radius: 8px !important;
+    }
+
+    .services-section .service-icon i {
+        font-size: 13px !important;
+    }
+
+    .services-section .service-card:hover {
+        transform: none !important;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .services-section .service-card,
+    .services-section .service-icon,
+    .services-section .service-icon i,
+    .services-section .line {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - KEYWORD GRID
+========================================= */
+
+.keyword-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+
+    width: 100% !important;
+    padding: 15px !important;
+    margin: 15px 0 !important;
+
+    background: linear-gradient(
+        145deg,
+        #fff3e5,
+        #ffffff,
+        #fff7ed
+    ) !important;
+
+    border: 1px solid #efd6bc !important;
+    border-radius: 14px !important;
+
+    box-sizing: border-box !important;
+}
+
+/* =========================================
+   LOGO WISE COLOUR COMBINATIONS
+========================================= */
+
+.keyword-grid .keyword-item:nth-child(6n + 1) {
+    --keyword-bg: linear-gradient(135deg, #754129, #482014);
+    --keyword-text: #ffffff;
+    --keyword-accent: #ffb347;
+    --keyword-icon: #482014;
+}
+
+.keyword-grid .keyword-item:nth-child(6n + 2) {
+    --keyword-bg: linear-gradient(135deg, #ffc77e, #f7941d);
+    --keyword-text: #482014;
+    --keyword-accent: #482014;
+    --keyword-icon: #ffffff;
+}
+
+.keyword-grid .keyword-item:nth-child(6n + 3) {
+    --keyword-bg: linear-gradient(135deg, #205674, #092d46);
+    --keyword-text: #ffffff;
+    --keyword-accent: #ffb347;
+    --keyword-icon: #482014;
+}
+
+.keyword-grid .keyword-item:nth-child(6n + 4) {
+    --keyword-bg: linear-gradient(135deg, #fff3e5, #ffd9a5);
+    --keyword-text: #482014;
+    --keyword-accent: #482014;
+    --keyword-icon: #ffffff;
+}
+
+.keyword-grid .keyword-item:nth-child(6n + 5) {
+    --keyword-bg: linear-gradient(135deg, #925637, #60301e);
+    --keyword-text: #ffffff;
+    --keyword-accent: #ffb347;
+    --keyword-icon: #482014;
+}
+
+.keyword-grid .keyword-item:nth-child(6n + 6) {
+    --keyword-bg: linear-gradient(135deg, #ffe2ad, #ffb347);
+    --keyword-text: #482014;
+    --keyword-accent: #482014;
+    --keyword-icon: #ffffff;
+}
+
+/* =========================================
+   KEYWORD CARD
+========================================= */
+
+.keyword-grid .keyword-item {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 10px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 65px !important;
+    height: 100% !important;
+
+    padding: 13px 12px !important;
+    margin: 0 !important;
+
+    background: var(--keyword-bg) !important;
+    color: var(--keyword-text) !important;
+
+    border: none !important;
+    border-bottom: 3px solid var(--keyword-accent) !important;
+    border-radius: 9px !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1.6 !important;
+
+    text-align: left !important;
+    overflow-wrap: anywhere !important;
+
+    box-shadow: 0 4px 12px rgba(72, 32, 20, 0.12) !important;
+
+    overflow: hidden !important;
+    isolation: isolate;
+    box-sizing: border-box !important;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease !important;
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND
+========================================= */
+
+.keyword-grid .keyword-item::before {
+    content: "" !important;
+
+    position: absolute !important;
+    top: -35px !important;
+    right: -30px !important;
+
+    width: 100px !important;
+    height: 100px !important;
+
+    background: transparent !important;
+
+    border: 15px solid rgba(255, 255, 255, 0.10) !important;
+    border-radius: 50% !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+.keyword-grid .keyword-item::after {
+    display: none !important;
+}
+
+/* =========================================
+   KEYWORD BULLET ICON
+========================================= */
+
+.keyword-grid .keyword-bullet {
+    position: relative !important;
+
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 27px !important;
+
+    width: 27px !important;
+    height: 27px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: var(--keyword-accent) !important;
+    color: var(--keyword-icon) !important;
+
+    border: none !important;
+    border-radius: 6px !important;
+
+    font-size: 0 !important;
+
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+
+    transition:
+        transform 0.25s ease,
+        border-radius 0.25s ease !important;
+}
+
+/* Replace Existing Dash With Check Icon */
+
+.keyword-grid .keyword-bullet::before {
+    content: "\f00c" !important;
+
+    font-family: "Font Awesome 6 Free", "Font Awesome 5 Free" !important;
+    font-weight: 900 !important;
+    font-size: 11px !important;
+    line-height: 1 !important;
+
+    color: var(--keyword-icon) !important;
+}
+
+.keyword-grid .keyword-bullet::after {
+    display: none !important;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.keyword-grid .keyword-item:hover {
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 8px 20px rgba(72, 32, 20, 0.23) !important;
+}
+
+.keyword-grid .keyword-item:hover .keyword-bullet {
+    transform: scale(1.08) !important;
+    border-radius: 50% !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .keyword-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 10px !important;
+        padding: 12px !important;
+    }
+
+    .keyword-grid .keyword-item {
+        min-height: 60px !important;
+
+        padding: 11px 10px !important;
+        gap: 8px !important;
+
+        font-size: 12px !important;
+    }
+
+    .keyword-grid .keyword-bullet {
+        flex-basis: 24px !important;
+
+        width: 24px !important;
+        height: 24px !important;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .keyword-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 8px !important;
+        padding: 8px !important;
+
+        border-radius: 10px !important;
+    }
+
+    .keyword-grid .keyword-item {
+        min-height: 65px !important;
+
+        padding: 10px 8px !important;
+        gap: 7px !important;
+
+        font-size: 11px !important;
+        line-height: 1.5 !important;
+
+        border-radius: 7px !important;
+    }
+
+    .keyword-grid .keyword-bullet {
+        flex-basis: 20px !important;
+
+        width: 20px !important;
+        height: 20px !important;
+
+        border-radius: 5px !important;
+    }
+
+    .keyword-grid .keyword-bullet::before {
+        font-size: 9px !important;
+    }
+
+    .keyword-grid .keyword-item:hover {
+        transform: none !important;
+    }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .keyword-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    .keyword-grid .keyword-item {
+        min-height: 48px !important;
+        font-size: 12px !important;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .keyword-grid .keyword-item,
+    .keyword-grid .keyword-bullet {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - WHY CHOOSE US
+========================================= */
+
+#why-choose-section.why-choose-section {
+    position: relative !important;
+
+    width: 100% !important;
+    padding: 25px 18px !important;
+    margin: 25px 0 !important;
+
+    background: linear-gradient(
+        145deg,
+        #fff3e5,
+        #ffffff 50%,
+        #fff7ed
+    ) !important;
+
+    border: 1px solid #efd6bc !important;
+    border-radius: 16px !important;
+
+    box-sizing: border-box !important;
+}
+
+/* =========================================
+   SECTION TITLE
+========================================= */
+
+#why-choose-section .section-title {
+    position: relative !important;
+
+    color: #482014 !important;
+
+    font-size: clamp(23px, 3vw, 32px) !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    text-align: center !important;
+
+    padding: 0 0 20px !important;
+    margin: 0 0 25px !important;
+}
+
+#why-choose-section .section-title span {
+    color: #b65c09 !important;
+}
+
+#why-choose-section .section-title::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
+
+    transform: translateX(-50%) !important;
+
+    width: 110px !important;
+    height: 4px !important;
+
+    background: linear-gradient(
+        90deg,
+        #482014 25%,
+        #f7941d 25%,
+        #f7941d 75%,
+        #092d46 75%
+    ) !important;
+
+    border-radius: 20px !important;
+}
+
+/* =========================================
+   BENTO GRID - TWO CARDS PER ROW
+========================================= */
+
+#why-choose-section .bento-grid {
+    display: grid !important;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: auto !important;
+    grid-auto-rows: 1fr !important;
+    grid-template-areas: none !important;
+
+    gap: 16px !important;
+
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+
+    align-items: stretch !important;
+}
+
+/* =========================================
+   EIGHT UNIQUE COLOUR COMBINATIONS
+========================================= */
+
+#why-choose-section .bento-card:nth-child(8n + 1) {
+    --bento-bg: linear-gradient(135deg, #754129, #482014);
+    --bento-text: #ffffff;
+    --bento-desc: #ffead9;
+    --bento-accent: #ffb347;
+    --bento-number-text: #482014;
+}
+
+#why-choose-section .bento-card:nth-child(8n + 2) {
+    --bento-bg: linear-gradient(135deg, #ffc77e, #f7941d);
+    --bento-text: #482014;
+    --bento-desc: #482014;
+    --bento-accent: #482014;
+    --bento-number-text: #ffffff;
+}
+
+#why-choose-section .bento-card:nth-child(8n + 3) {
+    --bento-bg: linear-gradient(135deg, #205674, #092d46);
+    --bento-text: #ffffff;
+    --bento-desc: #e0edf5;
+    --bento-accent: #ffb347;
+    --bento-number-text: #482014;
+}
+
+#why-choose-section .bento-card:nth-child(8n + 4) {
+    --bento-bg: linear-gradient(135deg, #fff3e5, #ffd9a5);
+    --bento-text: #482014;
+    --bento-desc: #68412d;
+    --bento-accent: #482014;
+    --bento-number-text: #ffffff;
+}
+
+#why-choose-section .bento-card:nth-child(8n + 5) {
+    --bento-bg: linear-gradient(135deg, #925637, #60301e);
+    --bento-text: #ffffff;
+    --bento-desc: #fff0e3;
+    --bento-accent: #ffb347;
+    --bento-number-text: #482014;
+}
+
+#why-choose-section .bento-card:nth-child(8n + 6) {
+    --bento-bg: linear-gradient(135deg, #ffe2ad, #ffb347);
+    --bento-text: #482014;
+    --bento-desc: #482014;
+    --bento-accent: #482014;
+    --bento-number-text: #ffffff;
+}
+
+#why-choose-section .bento-card:nth-child(8n + 7) {
+    --bento-bg: linear-gradient(135deg, #286783, #123c56);
+    --bento-text: #ffffff;
+    --bento-desc: #e5f1f7;
+    --bento-accent: #ffb347;
+    --bento-number-text: #092d46;
+}
+
+#why-choose-section .bento-card:nth-child(8n + 8) {
+    --bento-bg: linear-gradient(135deg, #fff8ef, #ffe2c0);
+    --bento-text: #482014;
+    --bento-desc: #68412d;
+    --bento-accent: #482014;
+    --bento-number-text: #ffffff;
+}
+
+/* =========================================
+   PREMIUM BENTO CARD
+========================================= */
+
+#why-choose-section .bento-card {
+    position: relative !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: flex-start !important;
+
+    grid-column: auto !important;
+    grid-row: auto !important;
+    grid-area: auto !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 220px !important;
+    height: 100% !important;
+
+    padding: 22px 18px !important;
+    margin: 0 !important;
+
+    background: var(--bento-bg) !important;
+    color: var(--bento-text) !important;
+
+    border: none !important;
+    border-bottom: 5px solid var(--bento-accent) !important;
+    border-radius: 14px !important;
+
+    box-shadow: 0 6px 20px rgba(72, 32, 20, 0.14) !important;
+
+    text-align: left !important;
+
+    overflow: hidden !important;
+    isolation: isolate;
+    box-sizing: border-box !important;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND PATTERN
+========================================= */
+
+#why-choose-section .bento-card::before {
+    content: "" !important;
+
+    position: absolute !important;
+    top: -65px !important;
+    right: -55px !important;
+
+    width: 190px !important;
+    height: 190px !important;
+
+    background: transparent !important;
+
+    border: 25px solid rgba(255, 255, 255, 0.09) !important;
+    border-radius: 50% !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+#why-choose-section .bento-card::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: -55px !important;
+    right: -20px !important;
+
+    width: 140px !important;
+    height: 140px !important;
+
+    background: rgba(255, 255, 255, 0.07) !important;
+
+    border: none !important;
+    border-radius: 30px !important;
+
+    transform: rotate(35deg) !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+/* =========================================
+   NUMBER BADGE
+========================================= */
+
+#why-choose-section .bento-number {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex-shrink: 0 !important;
+
+    width: 47px !important;
+    height: 47px !important;
+
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+
+    padding: 0 !important;
+    margin: 0 0 18px !important;
+
+    background: var(--bento-accent) !important;
+    color: var(--bento-number-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 11px !important;
+
+    font-size: 21px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+
+    opacity: 1 !important;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    transition:
+        transform 0.3s ease,
+        border-radius 0.3s ease !important;
+}
+
+/* =========================================
+   LARGE DECORATIVE NUMBER
+========================================= */
+
+#why-choose-section .bento-grid {
+    counter-reset: ysc-bento-counter;
+}
+
+#why-choose-section .bento-card {
+    counter-increment: ysc-bento-counter;
+}
+
+#why-choose-section .bento-number::after {
+    content: counter(ysc-bento-counter, decimal-leading-zero);
+
+    position: absolute !important;
+    top: -7px !important;
+    left: auto !important;
+    right: auto !important;
+
+    margin-left: 140px;
+
+    color: var(--bento-text) !important;
+    background: transparent !important;
+
+    font-size: 65px !important;
+    font-weight: 900 !important;
+    line-height: 1 !important;
+
+    opacity: 0.13 !important;
+
+    pointer-events: none !important;
+}
+
+/* =========================================
+   CARD HEADING
+========================================= */
+
+#why-choose-section .bento-card h4 {
+    position: relative !important;
+
+    color: var(--bento-text) !important;
+
+    font-size: 19px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    padding: 0 0 13px !important;
+    margin: 0 0 13px !important;
+
+    text-align: left !important;
+    overflow-wrap: anywhere !important;
+}
+
+/* Double Colour Heading Underline */
+
+#why-choose-section .bento-card h4::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 0 !important;
+
+    width: 48px !important;
+    height: 3px !important;
+
+    background: linear-gradient(
+        90deg,
+        var(--bento-accent) 75%,
+        transparent 75%,
+        transparent 82%,
+        var(--bento-text) 82%
+    ) !important;
+
+    border-radius: 10px !important;
+
+    transition: width 0.3s ease !important;
+}
+
+/* =========================================
+   CARD DESCRIPTION
+========================================= */
+
+#why-choose-section .bento-card p {
+    position: relative !important;
+
+    color: var(--bento-desc) !important;
+
+    font-size: 13px !important;
+    font-weight: 500 !important;
+    line-height: 1.85 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    text-align: left !important;
+    overflow-wrap: anywhere !important;
+}
+
+/* =========================================
+   PREMIUM HOVER ANIMATION
+========================================= */
+
+#why-choose-section .bento-card:hover {
+    transform: translateY(-5px) !important;
+
+    box-shadow: 0 12px 28px rgba(72, 32, 20, 0.24) !important;
+}
+
+#why-choose-section .bento-card:hover .bento-number {
+    transform: rotate(-7deg) scale(1.06) !important;
+
+    border-radius: 50% !important;
+}
+
+#why-choose-section .bento-card:hover h4::after {
+    width: 75px !important;
+}
+
+/* =========================================
+   TABLET - TWO CARDS PER ROW
+========================================= */
+
+@media (max-width: 991px) {
+
+    #why-choose-section.why-choose-section {
+        padding: 20px 13px !important;
+    }
+
+    #why-choose-section .bento-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+        gap: 12px !important;
+    }
+
+    #why-choose-section .bento-card {
+        min-height: 200px !important;
+
+        padding: 18px 15px !important;
+    }
+
+    #why-choose-section .bento-card h4 {
+        font-size: 17px !important;
+    }
+
+    #why-choose-section .bento-card p {
+        font-size: 12px !important;
+    }
+
+    #why-choose-section .bento-number {
+        width: 42px !important;
+        height: 42px !important;
+
+        font-size: 19px !important;
+    }
+}
+
+/* =========================================
+   MOBILE - ONE CARD PER ROW
+========================================= */
+
+@media (max-width: 767px) {
+
+    #why-choose-section.why-choose-section {
+        width: 100% !important;
+
+        padding: 18px 10px !important;
+        margin: 18px 0 !important;
+
+        border-radius: 12px !important;
+    }
+
+    #why-choose-section .section-title {
+        font-size: 23px !important;
+
+        padding-bottom: 15px !important;
+        margin-bottom: 20px !important;
+    }
+
+    #why-choose-section .bento-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-auto-rows: auto !important;
+
+        gap: 13px !important;
+    }
+
+    #why-choose-section .bento-card {
+        grid-column: auto !important;
+        grid-row: auto !important;
+
+        width: 100% !important;
+        min-height: 170px !important;
+        height: auto !important;
+
+        padding: 18px 16px !important;
+
+        border-radius: 12px !important;
+        border-bottom-width: 4px !important;
+    }
+
+    #why-choose-section .bento-number {
+        width: 40px !important;
+        height: 40px !important;
+
+        font-size: 18px !important;
+
+        margin-bottom: 13px !important;
+
+        border-radius: 9px !important;
+    }
+
+    #why-choose-section .bento-number::after {
+        font-size: 60px !important;
+
+        margin-left: 180px;
+    }
+
+    #why-choose-section .bento-card h4 {
+        font-size: 17px !important;
+
+        padding-bottom: 10px !important;
+        margin-bottom: 10px !important;
+    }
+
+    #why-choose-section .bento-card p {
+        font-size: 13px !important;
+        line-height: 1.75 !important;
+    }
+
+    #why-choose-section .bento-card:hover {
+        transform: none !important;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #why-choose-section .bento-card,
+    #why-choose-section .bento-number,
+    #why-choose-section .bento-card h4::after {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - FAQ SECTION
+========================================= */
+
+.twm-faq-section-1 {
+    --faq-brown: #482014;
+    --faq-orange: #f7941d;
+    --faq-navy: #092d46;
+    --faq-gold: #ffb347;
+    --faq-cream: #fff3e5;
+
+    margin-bottom: 30px !important;
+}
+
+.twm-faq-section-1 .twm-faq-info-wrap {
+    position: relative !important;
+
+    width: 100% !important;
+    padding: 25px 20px !important;
+
+    background: linear-gradient(
+        145deg,
+        #fff3e5,
+        #ffffff 50%,
+        #fff7ed
+    ) !important;
+
+    border: 1px solid #efd6bc !important;
+    border-radius: 16px !important;
+
+    box-shadow: 0 6px 22px rgba(72, 32, 20, 0.08) !important;
+
+    box-sizing: border-box !important;
+}
+
+/* =========================================
+   FAQ SECTION HEADING
+========================================= */
+
+.twm-faq-section-1 .section-head {
+    text-align: center !important;
+    margin: 0 0 25px !important;
+    padding: 0 !important;
+}
+
+.twm-faq-section-1 .twm-large-title {
+    position: relative !important;
+
+    color: #482014 !important;
+
+    font-size: clamp(23px, 3vw, 32px) !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    text-align: center !important;
+
+    margin: 0 !important;
+    padding: 0 0 18px !important;
+
+    overflow-wrap: anywhere !important;
+}
+
+.twm-faq-section-1 .twm-large-title::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
+
+    transform: translateX(-50%) !important;
+
+    width: 110px !important;
+    height: 4px !important;
+
+    background: linear-gradient(
+        90deg,
+        #482014 25%,
+        #f7941d 25%,
+        #f7941d 75%,
+        #092d46 75%
+    ) !important;
+
+    border-radius: 20px !important;
+}
+
+/* =========================================
+   FAQ ACCORDION CONTAINER
+========================================= */
+
+.twm-faq-section-1 .twm-faq-info,
+#sf-faq-accordion {
+    width: 100% !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+}
+
+/* =========================================
+   SIX LOGO WISE COLOUR COMBINATIONS
+========================================= */
+
+#sf-faq-accordion .accordion-item,
+#sf-faq-accordion .faq-item,
+#sf-faq-accordion .panel {
+    --faq-bg: linear-gradient(135deg, #754129, #482014);
+    --faq-text: #ffffff;
+    --faq-accent: #ffb347;
+    --faq-icon-text: #482014;
+}
+
+#sf-faq-accordion :is(.accordion-item, .faq-item, .panel):nth-child(6n + 2) {
+    --faq-bg: linear-gradient(135deg, #ffc77e, #f7941d);
+    --faq-text: #482014;
+    --faq-accent: #482014;
+    --faq-icon-text: #ffffff;
+}
+
+#sf-faq-accordion :is(.accordion-item, .faq-item, .panel):nth-child(6n + 3) {
+    --faq-bg: linear-gradient(135deg, #205674, #092d46);
+    --faq-text: #ffffff;
+    --faq-accent: #ffb347;
+    --faq-icon-text: #482014;
+}
+
+#sf-faq-accordion :is(.accordion-item, .faq-item, .panel):nth-child(6n + 4) {
+    --faq-bg: linear-gradient(135deg, #fff3e5, #ffd9a5);
+    --faq-text: #482014;
+    --faq-accent: #482014;
+    --faq-icon-text: #ffffff;
+}
+
+#sf-faq-accordion :is(.accordion-item, .faq-item, .panel):nth-child(6n + 5) {
+    --faq-bg: linear-gradient(135deg, #925637, #60301e);
+    --faq-text: #ffffff;
+    --faq-accent: #ffb347;
+    --faq-icon-text: #482014;
+}
+
+#sf-faq-accordion :is(.accordion-item, .faq-item, .panel):nth-child(6n + 6) {
+    --faq-bg: linear-gradient(135deg, #ffe2ad, #ffb347);
+    --faq-text: #482014;
+    --faq-accent: #482014;
+    --faq-icon-text: #ffffff;
+}
+
+/* =========================================
+   FAQ CARD
+========================================= */
+
+#sf-faq-accordion :is(.accordion-item, .faq-item, .panel) {
+    position: relative !important;
+
+    width: 100% !important;
+    margin: 0 0 13px !important;
+    padding: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 1px solid #ead5c1 !important;
+    border-radius: 11px !important;
+
+    box-shadow: 0 4px 14px rgba(72, 32, 20, 0.10) !important;
+
+    overflow: hidden !important;
+
+    transition: box-shadow 0.3s ease !important;
+}
+
+/* =========================================
+   FAQ QUESTION HEADER
+========================================= */
+
+#sf-faq-accordion :is(
+    .accordion-header,
+    .panel-heading
+) {
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: transparent !important;
+    border: none !important;
+}
+
+#sf-faq-accordion :is(
+    .accordion-button,
+    .faq-question,
+    .acdn-title,
+    .panel-title a
+) {
+    position: relative !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 13px !important;
+
+    width: 100% !important;
+    min-height: 65px !important;
+
+    padding: 17px 16px !important;
+    margin: 0 !important;
+
+    background: var(
+        --faq-bg,
+        linear-gradient(135deg, #754129, #482014)
+    ) !important;
+
+    color: var(--faq-text, #ffffff) !important;
+
+    border: none !important;
+    border-left: 5px solid var(--faq-accent, #ffb347) !important;
+    border-radius: 0 !important;
+
+    font-size: 15px !important;
+    font-weight: 700 !important;
+    line-height: 1.5 !important;
+
+    text-align: left !important;
+    text-decoration: none !important;
+
+    box-shadow: none !important;
+
+    cursor: pointer !important;
+    overflow-wrap: anywhere !important;
+}
+
+/* Question Text */
+
+#sf-faq-accordion :is(
+    .accordion-button,
+    .faq-question,
+    .acdn-title,
+    .panel-title a
+) :is(span, strong, h3, h4) {
+    color: inherit !important;
+}
+
+/* =========================================
+   AUTOMATIC QUESTION NUMBERING
+========================================= */
+
+#sf-faq-accordion {
+    counter-reset: ysc-faq-counter;
+}
+
+#sf-faq-accordion :is(.accordion-item, .faq-item, .panel) {
+    counter-increment: ysc-faq-counter;
+}
+
+#sf-faq-accordion :is(
+    .accordion-button,
+    .faq-question,
+    .acdn-title,
+    .panel-title a
+)::before {
+    content: counter(ysc-faq-counter, decimal-leading-zero) !important;
+
+    position: relative !important;
+    inset: auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 34px !important;
+
+    width: 34px !important;
+    height: 34px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: var(--faq-accent, #ffb347) !important;
+    color: var(--faq-icon-text, #482014) !important;
+
+    border: none !important;
+    border-radius: 8px !important;
+
+    font-family: inherit !important;
+    font-size: 14px !important;
+    font-weight: 900 !important;
+
+    transform: none !important;
+
+    box-shadow: 0 3px 9px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* =========================================
+   BOOTSTRAP PLUS / MINUS ICON
+========================================= */
+
+#sf-faq-accordion .accordion-button::after {
+    content: "+" !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 29px !important;
+
+    width: 29px !important;
+    height: 29px !important;
+
+    margin-left: auto !important;
+
+    background: var(--faq-accent, #ffb347) !important;
+    background-image: none !important;
+
+    color: var(--faq-icon-text, #482014) !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+
+    font-family: Arial, sans-serif !important;
+    font-size: 21px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+
+    transform: none !important;
+
+    transition: background 0.3s ease !important;
+}
+
+#sf-faq-accordion .accordion-button:not(.collapsed)::after,
+#sf-faq-accordion .accordion-button[aria-expanded="true"]::after {
+    content: "−" !important;
+
+    background: #ffffff !important;
+    color: #482014 !important;
+
+    transform: none !important;
+}
+
+/* =========================================
+   CUSTOM FAQ EXISTING ICON
+========================================= */
+
+#sf-faq-accordion :is(
+    .faq-icon,
+    .faq-toggle-icon,
+    .acdn-icon
+) {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 29px !important;
+
+    width: 29px !important;
+    height: 29px !important;
+
+    background: var(--faq-accent, #ffb347) !important;
+    color: var(--faq-icon-text, #482014) !important;
+
+    border-radius: 50% !important;
+
+    font-size: 15px !important;
+}
+
+/* =========================================
+   FAQ ANSWER CONTENT
+========================================= */
+
+#sf-faq-accordion :is(
+    .accordion-body,
+    .faq-answer,
+    .acdn-content,
+    .panel-body
+) {
+    position: relative !important;
+
+    padding: 19px 20px !important;
+
+    background: linear-gradient(
+        135deg,
+        #ffffff,
+        #fff5e9
+    ) !important;
+
+    color: #68412d !important;
+
+    border: none !important;
+    border-left: 5px solid #f7941d !important;
+
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: 1.85 !important;
+
+    text-align: left !important;
+
+    overflow-wrap: anywhere !important;
+}
+
+#sf-faq-accordion :is(
+    .accordion-body,
+    .faq-answer,
+    .acdn-content,
+    .panel-body
+) p {
+    color: #68412d !important;
+
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    line-height: 1.85 !important;
+
+    margin: 0 0 10px !important;
+}
+
+#sf-faq-accordion :is(
+    .accordion-body,
+    .faq-answer,
+    .acdn-content,
+    .panel-body
+) p:last-child {
+    margin-bottom: 0 !important;
+}
+
+#sf-faq-accordion :is(
+    .accordion-body,
+    .faq-answer,
+    .panel-body
+) strong {
+    color: #482014 !important;
+    font-weight: 800 !important;
+}
+
+#sf-faq-accordion :is(
+    .accordion-body,
+    .faq-answer,
+    .panel-body
+) a {
+    color: #a94e06 !important;
+    font-weight: 700 !important;
+    text-decoration: underline !important;
+}
+
+/* =========================================
+   ACTIVE QUESTION AND HOVER EFFECT
+========================================= */
+
+#sf-faq-accordion :is(
+    .accordion-item,
+    .faq-item,
+    .panel
+):hover {
+    box-shadow: 0 7px 20px rgba(72, 32, 20, 0.17) !important;
+}
+
+#sf-faq-accordion :is(
+    .accordion-button,
+    .faq-question,
+    .acdn-title
+):hover {
+    filter: brightness(1.05);
+}
+
+#sf-faq-accordion :is(
+    .accordion-button,
+    .faq-question
+):focus-visible {
+    outline: 3px solid #ffb347 !important;
+    outline-offset: -4px !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .twm-faq-section-1 .twm-faq-info-wrap {
+        padding: 20px 15px !important;
+    }
+
+    #sf-faq-accordion :is(
+        .accordion-button,
+        .faq-question,
+        .acdn-title,
+        .panel-title a
+    ) {
+        font-size: 14px !important;
+        padding: 15px 13px !important;
+    }
+
+    #sf-faq-accordion :is(
+        .accordion-body,
+        .faq-answer,
+        .panel-body
+    ) {
+        padding: 16px !important;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .twm-faq-section-1 .twm-faq-info-wrap {
+        padding: 18px 9px !important;
+        border-radius: 12px !important;
+    }
+
+    .twm-faq-section-1 .twm-large-title {
+        font-size: 22px !important;
+        line-height: 1.45 !important;
+    }
+
+    .twm-faq-section-1 .section-head {
+        margin-bottom: 20px !important;
+    }
+
+    #sf-faq-accordion :is(
+        .accordion-item,
+        .faq-item,
+        .panel
+    ) {
+        width: 100% !important;
+
+        margin-bottom: 10px !important;
+        border-radius: 9px !important;
+    }
+
+    #sf-faq-accordion :is(
+        .accordion-button,
+        .faq-question,
+        .acdn-title,
+        .panel-title a
+    ) {
+        min-height: 60px !important;
+
+        padding: 13px 10px !important;
+        gap: 9px !important;
+
+        border-left-width: 4px !important;
+
+        font-size: 13px !important;
+        line-height: 1.5 !important;
+    }
+
+    #sf-faq-accordion :is(
+        .accordion-button,
+        .faq-question,
+        .acdn-title,
+        .panel-title a
+    )::before {
+        flex-basis: 28px !important;
+
+        width: 28px !important;
+        height: 28px !important;
+
+        font-size: 12px !important;
+        border-radius: 6px !important;
+    }
+
+    #sf-faq-accordion .accordion-button::after,
+    #sf-faq-accordion :is(
+        .faq-icon,
+        .faq-toggle-icon,
+        .acdn-icon
+    ) {
+        flex-basis: 24px !important;
+
+        width: 24px !important;
+        height: 24px !important;
+
+        font-size: 17px !important;
+    }
+
+    #sf-faq-accordion :is(
+        .accordion-body,
+        .faq-answer,
+        .acdn-content,
+        .panel-body
+    ) {
+        padding: 14px 12px !important;
+
+        border-left-width: 4px !important;
+
+        font-size: 13px !important;
+        line-height: 1.75 !important;
+    }
+
+    #sf-faq-accordion :is(
+        .accordion-body,
+        .faq-answer,
+        .panel-body
+    ) p {
+        font-size: 13px !important;
+        line-height: 1.75 !important;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    #sf-faq-accordion * {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - ROUTE LIST
+========================================= */
+
+.routeList {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+
+    width: 100% !important;
+    padding: 12px !important;
+    margin: 0 !important;
+
+    background: linear-gradient(
+        145deg,
+        #fff3e5,
+        #ffffff,
+        #fff7ed
+    ) !important;
+
+    border: 1px solid #efd6bc !important;
+    border-radius: 14px !important;
+
+    box-sizing: border-box !important;
+}
+
+/* =========================================
+   SIX LOGO WISE COLOUR COMBINATIONS
+========================================= */
+
+.routeList .routeItem:nth-child(6n + 1) {
+    --route-bg: linear-gradient(135deg, #754129, #482014);
+    --route-text: #ffffff;
+    --route-accent: #ffb347;
+    --route-icon: #482014;
+}
+
+.routeList .routeItem:nth-child(6n + 2) {
+    --route-bg: linear-gradient(135deg, #ffc77e, #f7941d);
+    --route-text: #482014;
+    --route-accent: #482014;
+    --route-icon: #ffffff;
+}
+
+.routeList .routeItem:nth-child(6n + 3) {
+    --route-bg: linear-gradient(135deg, #205674, #092d46);
+    --route-text: #ffffff;
+    --route-accent: #ffb347;
+    --route-icon: #482014;
+}
+
+.routeList .routeItem:nth-child(6n + 4) {
+    --route-bg: linear-gradient(135deg, #fff3e5, #ffd9a5);
+    --route-text: #482014;
+    --route-accent: #482014;
+    --route-icon: #ffffff;
+}
+
+.routeList .routeItem:nth-child(6n + 5) {
+    --route-bg: linear-gradient(135deg, #925637, #60301e);
+    --route-text: #ffffff;
+    --route-accent: #ffb347;
+    --route-icon: #482014;
+}
+
+.routeList .routeItem:nth-child(6n + 6) {
+    --route-bg: linear-gradient(135deg, #ffe2ad, #ffb347);
+    --route-text: #482014;
+    --route-accent: #482014;
+    --route-icon: #ffffff;
+}
+
+/* =========================================
+   PREMIUM ROUTE CARD
+========================================= */
+
+.routeList .routeItem {
+    position: relative !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 13px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 100px !important;
+    height: auto !important;
+
+    padding: 10px !important;
+    margin: 0 !important;
+
+    background: var(--route-bg) !important;
+    color: var(--route-text) !important;
+
+    border: none !important;
+    border-bottom: 4px solid var(--route-accent) !important;
+    border-radius: 12px !important;
+
+    box-shadow: 0 5px 16px rgba(72, 32, 20, 0.15) !important;
+
+    text-decoration: none !important;
+    text-align: left !important;
+
+    overflow: hidden !important;
+    isolation: isolate;
+    box-sizing: border-box !important;
+
+    cursor: pointer !important;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND PATTERN
+========================================= */
+
+.routeList .routeItem::before {
+    content: "" !important;
+
+    position: absolute !important;
+    top: -45px !important;
+    right: -40px !important;
+
+    width: 140px !important;
+    height: 140px !important;
+
+    background: transparent !important;
+
+    border: 20px solid rgba(255, 255, 255, 0.10) !important;
+    border-radius: 50% !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+.routeList .routeItem::after {
+    display: none !important;
+}
+
+/* =========================================
+   DESTINATION IMAGE
+========================================= */
+
+.routeList .routeThumb {
+    position: relative !important;
+
+    display: block !important;
+
+    flex: 0 0 100px !important;
+
+    width: 100px !important;
+    height: 76px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: #ffffff !important;
+
+    border: 2px solid rgba(255, 255, 255, 0.75) !important;
+    border-radius: 9px !important;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+.routeList .routeThumb img {
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+
+    object-fit: cover !important;
+    object-position: center !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: none !important;
+    border-radius: 0 !important;
+
+    transition: transform 0.4s ease !important;
+}
+
+/* =========================================
+   ROUTE CONTENT
+========================================= */
+
+.routeList .routeMeta {
+    position: relative !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    justify-content: center !important;
+    gap: 9px !important;
+
+    flex: 1 !important;
+    min-width: 0 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    text-align: left !important;
+}
+
+.routeList .routeTitle {
+    display: block !important;
+
+    color: var(--route-text) !important;
+
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    line-height: 1.5 !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+
+    text-align: left !important;
+    text-decoration: none !important;
+
+    overflow: visible !important;
+    text-overflow: unset !important;
+
+    -webkit-line-clamp: unset !important;
+}
+
+/* =========================================
+   DOUBLE COLOUR UNDERLINE
+========================================= */
+
+.routeList .routeUnderline {
+    position: relative !important;
+
+    display: block !important;
+
+    width: 48px !important;
+    height: 3px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: linear-gradient(
+        90deg,
+        var(--route-accent) 70%,
+        transparent 70%,
+        transparent 80%,
+        var(--route-text) 80%
+    ) !important;
+
+    border: none !important;
+    border-radius: 20px !important;
+
+    transition: width 0.3s ease !important;
+}
+
+/* =========================================
+   PREMIUM NAVIGATION ARROW
+========================================= */
+
+.routeList .routeArrow {
+    position: relative !important;
+
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 32px !important;
+
+    width: 32px !important;
+    height: 32px !important;
+
+    padding: 0 0 3px !important;
+    margin: 0 !important;
+
+    background: var(--route-accent) !important;
+    color: var(--route-icon) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 8px !important;
+
+    font-size: 27px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.13);
+
+    transition:
+        transform 0.3s ease,
+        border-radius 0.3s ease !important;
+}
+
+/* =========================================
+   HOVER EFFECT
+========================================= */
+
+.routeList .routeItem:hover {
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 10px 24px rgba(72, 32, 20, 0.24) !important;
+
+    text-decoration: none !important;
+}
+
+.routeList .routeItem:hover .routeThumb img {
+    transform: scale(1.12) !important;
+}
+
+.routeList .routeItem:hover .routeUnderline {
+    width: 75px !important;
+}
+
+.routeList .routeItem:hover .routeArrow {
+    transform: translateX(3px) !important;
+    border-radius: 50% !important;
+}
+
+.routeList .routeItem:hover .routeTitle,
+.routeList .routeItem:visited .routeTitle {
+    color: var(--route-text) !important;
+}
+
+.routeList .routeItem:focus-visible {
+    outline: 3px solid #f7941d !important;
+    outline-offset: 3px !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .routeList {
+        padding: 10px !important;
+        gap: 10px !important;
+    }
+
+    .routeList .routeItem {
+        min-height: 90px !important;
+
+        padding: 9px !important;
+        gap: 10px !important;
+    }
+
+    .routeList .routeThumb {
+        flex-basis: 85px !important;
+
+        width: 85px !important;
+        height: 68px !important;
+    }
+
+    .routeList .routeTitle {
+        font-size: 14px !important;
+    }
+
+    .routeList .routeArrow {
+        flex-basis: 28px !important;
+
+        width: 28px !important;
+        height: 28px !important;
+
+        font-size: 24px !important;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .routeList {
+        display: flex !important;
+        flex-direction: column !important;
+
+        width: 100% !important;
+
+        padding: 8px !important;
+        gap: 10px !important;
+
+        border-radius: 10px !important;
+    }
+
+    .routeList .routeItem {
+        width: 100% !important;
+        min-height: 85px !important;
+
+        padding: 8px !important;
+        gap: 10px !important;
+
+        border-radius: 10px !important;
+        border-bottom-width: 3px !important;
+    }
+
+    .routeList .routeThumb {
+        flex-basis: 80px !important;
+
+        width: 80px !important;
+        height: 65px !important;
+
+        border-radius: 7px !important;
+    }
+
+    .routeList .routeMeta {
+        gap: 7px !important;
+    }
+
+    .routeList .routeTitle {
+        font-size: 13px !important;
+        line-height: 1.5 !important;
+    }
+
+    .routeList .routeUnderline {
+        width: 35px !important;
+        height: 3px !important;
+    }
+
+    .routeList .routeArrow {
+        flex-basis: 25px !important;
+
+        width: 25px !important;
+        height: 25px !important;
+
+        font-size: 22px !important;
+        border-radius: 6px !important;
+    }
+
+    .routeList .routeItem:hover {
+        transform: none !important;
+    }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .routeList .routeItem {
+        gap: 8px !important;
+    }
+
+    .routeList .routeThumb {
+        flex-basis: 65px !important;
+
+        width: 65px !important;
+        height: 58px !important;
+    }
+
+    .routeList .routeTitle {
+        font-size: 12px !important;
+    }
+
+    .routeList .routeArrow {
+        flex-basis: 22px !important;
+
+        width: 22px !important;
+        height: 22px !important;
+
+        font-size: 19px !important;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .routeList .routeItem,
+    .routeList .routeThumb img,
+    .routeList .routeUnderline,
+    .routeList .routeArrow {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - CONTACT INFORMATION
+========================================= */
+
+.pc-contact {
+    position: relative !important;
+
+    width: 100% !important;
+    padding: 18px !important;
+    margin: 20px 0 !important;
+
+    background: linear-gradient(
+        145deg,
+        #fff3e5,
+        #ffffff,
+        #fff7ed
+    ) !important;
+
+    border: 1px solid #efd6bc !important;
+    border-radius: 16px !important;
+
+    box-shadow: 0 5px 20px rgba(72, 32, 20, 0.08) !important;
+
+    box-sizing: border-box !important;
+}
+
+/* =========================================
+   CONTACT SECTION TITLE
+========================================= */
+
+.pc-contact .pc-title {
+    position: relative !important;
+
+    color: #482014 !important;
+
+    font-size: 23px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    text-align: center !important;
+
+    padding: 0 0 17px !important;
+    margin: 0 0 22px !important;
+}
+
+.pc-contact .pc-title::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: 0 !important;
+    left: 50% !important;
+
+    transform: translateX(-50%) !important;
+
+    width: 100px !important;
+    height: 4px !important;
+
+    background: linear-gradient(
+        90deg,
+        #482014 25%,
+        #f7941d 25%,
+        #f7941d 75%,
+        #092d46 75%
+    ) !important;
+
+    border-radius: 20px !important;
+}
+
+/* =========================================
+   ONE CARD PER ROW - ALL DEVICES
+========================================= */
+
+.pc-contact .pc-grid {
+    display: grid !important;
+
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: auto !important;
+    grid-template-areas: none !important;
+
+    gap: 15px !important;
+
+    width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* =========================================
+   PHONE CARD - CHOCOLATE BROWN
+========================================= */
+
+.pc-contact .pc-phone-tile {
+    --pc-bg: linear-gradient(135deg, #754129, #482014);
+    --pc-text: #ffffff;
+    --pc-accent: #ffb347;
+    --pc-icon-text: #482014;
+
+    order: 1 !important;
+}
+
+/* =========================================
+   EMAIL CARD - GOLDEN ORANGE
+========================================= */
+
+.pc-contact .pc-email-tile {
+    --pc-bg: linear-gradient(135deg, #ffc77e, #f7941d);
+    --pc-text: #482014;
+    --pc-accent: #482014;
+    --pc-icon-text: #ffffff;
+
+    order: 2 !important;
+}
+
+/* =========================================
+   ADDRESS CARD - NAVY BLUE
+========================================= */
+
+.pc-contact .pc-address-tile {
+    --pc-bg: linear-gradient(135deg, #205674, #092d46);
+    --pc-text: #ffffff;
+    --pc-accent: #ffb347;
+    --pc-icon-text: #482014;
+
+    order: 3 !important;
+}
+
+/* =========================================
+   PREMIUM CONTACT CARD
+========================================= */
+
+.pc-contact .pc-tile {
+    position: relative !important;
+
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    justify-content: flex-start !important;
+
+    grid-column: auto !important;
+    grid-row: auto !important;
+    grid-area: auto !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: unset !important;
+    height: auto !important;
+
+    padding: 20px 17px !important;
+    margin: 0 !important;
+
+    background: var(--pc-bg) !important;
+    color: var(--pc-text) !important;
+
+    border: none !important;
+    border-bottom: 4px solid var(--pc-accent) !important;
+    border-radius: 13px !important;
+
+    box-shadow: 0 5px 18px rgba(72, 32, 20, 0.15) !important;
+
+    overflow: hidden !important;
+    isolation: isolate;
+    box-sizing: border-box !important;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
+
+/* =========================================
+   DECORATIVE BACKGROUND
+========================================= */
+
+.pc-contact .pc-tile::before {
+    content: "" !important;
+
+    position: absolute !important;
+    top: -55px !important;
+    right: -45px !important;
+
+    width: 170px !important;
+    height: 170px !important;
+
+    background: transparent !important;
+
+    border: 24px solid rgba(255, 255, 255, 0.09) !important;
+    border-radius: 50% !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+.pc-contact .pc-tile::after {
+    content: "" !important;
+
+    position: absolute !important;
+    bottom: -65px !important;
+    right: 30px !important;
+
+    width: 130px !important;
+    height: 130px !important;
+
+    background: rgba(255, 255, 255, 0.06) !important;
+
+    border: none !important;
+    border-radius: 50% !important;
+
+    pointer-events: none !important;
+    z-index: -1;
+}
+
+/* =========================================
+   CARD HEADER
+========================================= */
+
+.pc-contact .pc-tile-head {
+    position: relative !important;
+
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 12px !important;
+
+    width: 100% !important;
+
+    background: transparent !important;
+
+    padding: 0 0 14px !important;
+    margin: 0 0 15px !important;
+
+    border: none !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22) !important;
+}
+
+.pc-contact .pc-tile-head span {
+    color: var(--pc-text) !important;
+
+    font-size: 17px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    text-align: left !important;
+}
+
+/* =========================================
+   HEADER ICONS
+========================================= */
+
+.pc-contact .pc-tile-head i {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 44px !important;
+
+    width: 44px !important;
+    height: 44px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    background: var(--pc-accent) !important;
+    color: var(--pc-icon-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 10px !important;
+
+    font-size: 19px !important;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.13) !important;
+
+    transition: transform 0.3s ease !important;
+}
+
+/* =========================================
+   PHONE NUMBER
+========================================= */
+
+.pc-contact .pc-list {
+    display: flex !important;
+    flex-direction: column !important;
+
+    width: 100% !important;
+
+    padding: 0 !important;
+    margin: 0 0 17px !important;
+
+    background: transparent !important;
+    border: none !important;
+}
+
+.pc-contact .pc-call {
+    display: block !important;
+
+    width: 100% !important;
+
+    color: #ffffff !important;
+    background: transparent !important;
+
+    font-size: clamp(20px, 3vw, 26px) !important;
+    font-weight: 800 !important;
+    line-height: 1.5 !important;
+
+    letter-spacing: 0.3px !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    border: none !important;
+
+    text-decoration: none !important;
+    overflow-wrap: anywhere !important;
+}
+
+.pc-contact .pc-call:hover {
+    color: #ffb347 !important;
+}
+
+/* =========================================
+   WHATSAPP AND CALL BUTTONS
+========================================= */
+
+.pc-contact .pc-cta {
+    display: grid !important;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+
+    width: 100% !important;
+
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+.pc-contact .pc-cta a {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 45px !important;
+
+    padding: 11px 8px !important;
+    margin: 0 !important;
+
+    border: none !important;
+    border-radius: 8px !important;
+
+    font-size: 13px !important;
+    font-weight: 800 !important;
+
+    text-align: center !important;
+    text-decoration: none !important;
+
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.14) !important;
+
+    box-sizing: border-box !important;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease !important;
+}
+
+.pc-contact .pc-whats {
+    background: linear-gradient(
+        135deg,
+        #128c4a,
+        #08733d
+    ) !important;
+
+    color: #ffffff !important;
+}
+
+.pc-contact .pc-primary {
+    background: linear-gradient(
+        135deg,
+        #ffdc9e,
+        #ffb347
+    ) !important;
+
+    color: #482014 !important;
+}
+
+.pc-contact .pc-cta a i {
+    color: inherit !important;
+    font-size: 16px !important;
+}
+
+.pc-contact .pc-whats:hover {
+    background: #086536 !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+.pc-contact .pc-primary:hover {
+    background: #ffffff !important;
+    color: #482014 !important;
+
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   EMAIL ADDRESS
+========================================= */
+
+.pc-contact .pc-email {
+    display: block !important;
+
+    width: 100% !important;
+
+    padding: 14px 12px !important;
+    margin: 0 !important;
+
+    background: #fff3e5 !important;
+    color: #482014 !important;
+
+    border: 1px solid rgba(72, 32, 20, 0.12) !important;
+    border-radius: 9px !important;
+
+    font-size: 14px !important;
+    font-weight: 800 !important;
+    line-height: 1.6 !important;
+
+    text-align: left !important;
+    text-decoration: none !important;
+
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+
+    box-sizing: border-box !important;
+
+    transition:
+        background 0.3s ease,
+        color 0.3s ease !important;
+}
+
+.pc-contact .pc-email:hover {
+    background: #482014 !important;
+    color: #ffffff !important;
+}
+
+/* =========================================
+   OFFICE ADDRESS
+========================================= */
+
+.pc-contact .pc-address {
+    display: block !important;
+
+    width: 100% !important;
+
+    padding: 15px !important;
+    margin: 0 !important;
+
+    background: rgba(255, 255, 255, 0.09) !important;
+    color: #ffffff !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    border-radius: 9px !important;
+
+    font-size: 14px !important;
+    font-weight: 500 !important;
+    font-style: normal !important;
+    line-height: 1.9 !important;
+
+    text-align: left !important;
+    overflow-wrap: anywhere !important;
+
+    box-sizing: border-box !important;
+}
+
+.pc-contact .pc-address strong {
+    display: inline-block !important;
+
+    color: #ffb347 !important;
+
+    font-size: 17px !important;
+    font-weight: 800 !important;
+
+    margin-bottom: 5px !important;
+}
+
+/* =========================================
+   PREMIUM HOVER EFFECT
+========================================= */
+
+.pc-contact .pc-tile:hover {
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 10px 24px rgba(72, 32, 20, 0.23) !important;
+}
+
+.pc-contact .pc-tile:hover .pc-tile-head i {
+    transform: rotate(-6deg) scale(1.05);
+}
+
+.pc-contact a:focus-visible {
+    outline: 3px solid #ffffff !important;
+    outline-offset: 3px !important;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .pc-contact {
+        padding: 14px !important;
+    }
+
+    .pc-contact .pc-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+
+        gap: 12px !important;
+    }
+
+    .pc-contact .pc-tile {
+        padding: 17px 14px !important;
+    }
+
+    .pc-contact .pc-title {
+        font-size: 21px !important;
+    }
+
+    .pc-contact .pc-tile-head span {
+        font-size: 16px !important;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .pc-contact {
+        width: 100% !important;
+
+        padding: 10px !important;
+        margin: 15px 0 !important;
+
+        border-radius: 12px !important;
+    }
+
+    .pc-contact .pc-title {
+        font-size: 20px !important;
+
+        margin-bottom: 18px !important;
+    }
+
+    .pc-contact .pc-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+
+        gap: 12px !important;
+    }
+
+    .pc-contact .pc-tile {
+        width: 100% !important;
+
+        padding: 15px 12px !important;
+
+        border-radius: 11px !important;
+    }
+
+    .pc-contact .pc-tile-head {
+        gap: 10px !important;
+
+        padding-bottom: 12px !important;
+        margin-bottom: 12px !important;
+    }
+
+    .pc-contact .pc-tile-head i {
+        flex-basis: 38px !important;
+
+        width: 38px !important;
+        height: 38px !important;
+
+        font-size: 16px !important;
+        border-radius: 8px !important;
+    }
+
+    .pc-contact .pc-tile-head span {
+        font-size: 15px !important;
+    }
+
+    .pc-contact .pc-call {
+        font-size: 23px !important;
+    }
+
+    .pc-contact .pc-cta {
+        gap: 8px !important;
+    }
+
+    .pc-contact .pc-cta a {
+        min-height: 44px !important;
+
+        font-size: 12px !important;
+        padding: 10px 6px !important;
+    }
+
+    .pc-contact .pc-email {
+        font-size: 13px !important;
+
+        padding: 12px 10px !important;
+    }
+
+    .pc-contact .pc-address {
+        font-size: 13px !important;
+
+        padding: 12px !important;
+        line-height: 1.8 !important;
+    }
+
+    .pc-contact .pc-address strong {
+        font-size: 16px !important;
+    }
+
+    .pc-contact .pc-tile:hover {
+        transform: none !important;
+    }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+
+    .pc-contact .pc-cta {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .pc-contact .pc-call {
+        font-size: 20px !important;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .pc-contact .pc-tile,
+    .pc-contact .pc-tile-head i,
+    .pc-contact .pc-cta a,
+    .pc-contact .pc-email {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   YATRA SETU CABS - ABOUT US SECTION
+========================================== */
+
+/* PAGE HEADER */
+
+
+/* ==========================================
+   MAIN ABOUT SECTION
+========================================== */
+
+.about-sec {
+    --about-brown: #482014;
+    --about-orange: #f7941d;
+    --about-gold: #ffb347;
+    --about-navy: #092d46;
+    --about-cream: #fff3e5;
+
+    position: relative;
+
+    padding: 75px 0 !important;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(247, 148, 29, 0.12),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff8ef,
+            #ffffff,
+            #fff3e5
+        ) !important;
+
+    overflow: hidden;
+}
+
+.about-sec * {
+    box-sizing: border-box;
+}
+
+.about-sec .row.align-items-center {
+    row-gap: 35px;
+}
+
+/* ==========================================
+   ABOUT IMAGE WRAPPER
+========================================== */
+
+.about-sec .about-img {
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+
+    margin: 0 !important;
+    padding: 12px 18px 18px 0 !important;
+}
+
+/* Decorative Orange Border */
+
+.about-sec .about-img::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 18px;
+
+    background: linear-gradient(
+        135deg,
+        #ffb347,
+        #f7941d
+    );
+
+    border-radius: 24px 8px 24px 8px;
+
+    z-index: -1;
+}
+
+/* Decorative Corner */
+
+.about-sec .about-img::after {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 110px;
+    height: 110px;
+
+    border-top: 5px solid #482014;
+    border-right: 5px solid #482014;
+
+    border-radius: 0 8px 0 0;
+
+    pointer-events: none;
+}
+
+/* ==========================================
+   ABOUT IMAGE
+========================================== */
+
+.about-sec .abt-img {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 5px solid #ffffff;
+    border-radius: 20px 6px 20px 6px !important;
+
+    overflow: hidden;
+
+    box-shadow: 0 12px 35px rgba(72, 32, 20, 0.16);
+}
+
+.about-sec .abt-img img {
+    display: block !important;
+
+    width: 100% !important;
+    height: auto !important;
+
+    max-width: 100% !important;
+
+    object-fit: contain !important;
+
+    border-radius: 15px 4px 15px 4px !important;
+
+    transition: transform 0.6s ease;
+}
+
+.about-sec .abt-img:hover img {
+    transform: scale(1.035);
+}
+
+/* ==========================================
+   EXPERIENCE BADGE
+========================================== */
+
+.about-sec .about-exp {
+    position: absolute !important;
+
+    top: auto !important;
+    right: auto !important;
+    bottom: 40px !important;
+    left: 20px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: auto !important;
+    max-width: calc(100% - 65px);
+
+    min-height: 65px;
+
+    padding: 15px 20px !important;
+
+    background: linear-gradient(
+        135deg,
+        #754129,
+        #482014
+    ) !important;
+
+    border: 2px solid #ffb347 !important;
+    border-left: 6px solid #f7941d !important;
+
+    border-radius: 12px 12px 12px 4px !important;
+
+    transform: none !important;
+
+    box-shadow: 0 7px 25px rgba(0, 0, 0, 0.25);
+
+    z-index: 3;
+}
+
+.about-sec .about-exp span {
+    display: block !important;
+
+    color: #ffffff !important;
+
+    font-size: 16px !important;
+    font-weight: 800 !important;
+    line-height: 1.5 !important;
+
+    text-align: center;
+
+    writing-mode: horizontal-tb !important;
+    transform: none !important;
+}
+
+.about-sec .about-exp::before,
+.about-sec .about-exp::after {
+    display: none !important;
+}
+
+/* ==========================================
+   ABOUT CONTENT
+========================================== */
+
+.about-sec .about-content {
+    position: relative;
+
+    width: 100%;
+
+    margin: 0 !important;
+    padding: 10px 0 10px 22px !important;
+}
+
+/* SUBTITLE */
+
+.about-sec .about-content h6 {
+    display: inline-flex !important;
+    align-items: center;
+
+    gap: 9px;
+
+    padding: 9px 15px !important;
+    margin: 0 0 18px !important;
+
+    background: #ffe8cc !important;
+    color: #934306 !important;
+
+    border: 1px solid #efc897;
+    border-radius: 6px 20px 20px 6px;
+
+    font-size: 12px !important;
+    font-weight: 800 !important;
+
+    letter-spacing: 1.1px;
+    line-height: 1.5 !important;
+}
+
+.about-sec .about-content h6::before {
+    content: "";
+
+    flex: 0 0 9px;
+
+    width: 9px;
+    height: 9px;
+
+    background: #f7941d;
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 0 4px rgba(247, 148, 29, 0.15);
+}
+
+/* MAIN HEADING */
+
+.about-sec .about-content h2 {
+    position: relative;
+
+    color: #482014 !important;
+
+    font-size: clamp(28px, 3vw, 40px) !important;
+    font-weight: 800 !important;
+    line-height: 1.35 !important;
+
+    letter-spacing: -0.5px;
+
+    margin: 0 0 22px !important;
+    padding-bottom: 19px;
+}
+
+/* Three Colour Heading Line */
+
+.about-sec .about-content h2::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 0;
+
+    width: 100px;
+    height: 4px;
+
+    background: linear-gradient(
+        90deg,
+        #482014 25%,
+        #f7941d 25%,
+        #f7941d 75%,
+        #092d46 75%
+    );
+
+    border-radius: 10px;
+}
+
+/* DESCRIPTION */
+
+.about-sec .about-content p {
+    color: #66564e !important;
+
+    font-size: 15px !important;
+    font-weight: 400 !important;
+    line-height: 1.9 !important;
+
+    text-align: left !important;
+
+    margin: 0 0 17px !important;
+}
+
+/* ==========================================
+   ABOUT FEATURES GRID
+========================================== */
+
+.about-sec .about-content > .row {
+    --bs-gutter-x: 12px;
+    --bs-gutter-y: 0;
+
+    margin-top: 24px !important;
+}
+
+.about-sec .about-content ul {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+
+    padding: 0 !important;
+    margin: 0 !important;
+
+    list-style: none !important;
+}
+
+/* ==========================================
+   FEATURE CARDS
+========================================== */
+
+.about-sec .about-content ul li {
+    position: relative;
+
+    display: flex !important;
+    align-items: center !important;
+
+    gap: 10px;
+
+    min-height: 75px;
+
+    padding: 13px 12px !important;
+    margin: 0 !important;
+
+    background: linear-gradient(
+        135deg,
+        #fff3e5,
+        #ffe8cc
+    ) !important;
+
+    color: #482014 !important;
+
+    border: 1px solid #efdbc3 !important;
+    border-left: 4px solid #f7941d !important;
+
+    border-radius: 6px 12px 12px 6px !important;
+
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1.6 !important;
+
+    list-style: none !important;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+/* SECOND FEATURE COLUMN */
+
+.about-sec .about-content .col-md-6:nth-child(2) ul li {
+    background: linear-gradient(
+        135deg,
+        #f2f7fa,
+        #e5eff5
+    ) !important;
+
+    color: #092d46 !important;
+
+    border-color: #d5e3ec !important;
+    border-left-color: #092d46 !important;
+}
+
+/* ==========================================
+   FEATURE CHECK ICON
+========================================== */
+
+.about-sec .about-content ul li::before {
+    content: "✓" !important;
+
+    position: static !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 30px;
+
+    width: 30px !important;
+    height: 30px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: linear-gradient(
+        135deg,
+        #ffb347,
+        #f7941d
+    ) !important;
+
+    color: #482014 !important;
+
+    border: none !important;
+    border-radius: 8px !important;
+
+    font-family: Arial, sans-serif !important;
+    font-size: 17px !important;
+    font-weight: 900 !important;
+
+    line-height: 1 !important;
+
+    transform: none !important;
+}
+
+.about-sec .about-content .col-md-6:nth-child(2) ul li::before {
+    background: linear-gradient(
+        135deg,
+        #205674,
+        #092d46
+    ) !important;
+
+    color: #ffffff !important;
+}
+
+.about-sec .about-content ul li::after {
+    display: none !important;
+}
+
+/* FEATURE HOVER */
+
+@media (hover: hover) {
+
+    .about-sec .about-content ul li:hover {
+        transform: translateY(-4px);
+
+        box-shadow: 0 7px 20px rgba(72, 32, 20, 0.12);
+
+        background: #ffffff !important;
+    }
+
+}
+
+/* ==========================================
+   SMALL DESKTOP
+========================================== */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+    .about-sec {
+        padding: 55px 0 !important;
+    }
+
+    .about-sec .about-content {
+        padding-left: 10px !important;
+    }
+
+    .about-sec .about-content h2 {
+        font-size: 30px !important;
+    }
+
+    .about-sec .about-content p {
+        font-size: 14px !important;
+    }
+
+    .about-sec .about-content ul li {
+        padding: 10px 8px !important;
+
+        font-size: 12px !important;
+        gap: 7px;
+    }
+
+    .about-sec .about-content ul li::before {
+        flex-basis: 25px;
+
+        width: 25px !important;
+        height: 25px !important;
+    }
+}
+
+/* ==========================================
+   TABLET VIEW
+========================================== */
+
+@media (max-width: 991px) {
+
+    .page-header {
+        min-height: 190px;
+        padding: 40px 0 !important;
+    }
+
+    .about-sec {
+        padding: 45px 0 !important;
+    }
+
+    .about-sec .about-img {
+        max-width: 650px;
+
+        margin: 0 auto !important;
+    }
+
+    .about-sec .about-content {
+        padding: 0 !important;
+    }
+
+    .about-sec .about-content h2 {
+        font-size: 32px !important;
+    }
+
+    .about-sec .about-content p {
+        font-size: 14px !important;
+    }
+
+    .about-sec .about-content ul li {
+        min-height: 65px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE VIEW
+========================================== */
+
+@media (max-width: 767px) {
+
+    .page-header {
+        min-height: 145px;
+
+        padding: 30px 0 !important;
+    }
+
+    .page-header .page-header__inner h3 {
+        font-size: 30px !important;
+    }
+
+    .page-header .page-header__inner h3::after {
+        width: 45px;
+        height: 3px;
+    }
+
+    .about-sec {
+        padding: 30px 0 !important;
+    }
+
+    .about-sec .row.align-items-center {
+        row-gap: 25px;
+    }
+
+    /* MOBILE IMAGE */
+
+    .about-sec .about-img {
+        padding: 8px 10px 10px 0 !important;
+    }
+
+    .about-sec .about-img::before {
+        left: 10px;
+
+        border-radius: 16px 6px 16px 6px;
+    }
+
+    .about-sec .about-img::after {
+        width: 65px;
+        height: 65px;
+
+        border-width: 3px;
+    }
+
+    .about-sec .abt-img {
+        border-width: 3px;
+
+        border-radius: 13px 5px 13px 5px !important;
+    }
+
+    .about-sec .abt-img img {
+        border-radius: 10px 4px 10px 4px !important;
+    }
+
+    /* MOBILE EXPERIENCE BADGE */
+
+    .about-sec .about-exp {
+        bottom: 22px !important;
+        left: 12px !important;
+
+        min-height: 45px;
+
+        padding: 10px 13px !important;
+
+        border-radius: 8px !important;
+    }
+
+    .about-sec .about-exp span {
+        font-size: 12px !important;
+    }
+
+    /* MOBILE CONTENT */
+
+    .about-sec .about-content h6 {
+        font-size: 10px !important;
+
+        letter-spacing: 0.7px;
+
+        padding: 8px 12px !important;
+        margin-bottom: 14px !important;
+    }
+
+    .about-sec .about-content h2 {
+        font-size: 27px !important;
+        line-height: 1.4 !important;
+
+        margin-bottom: 16px !important;
+        padding-bottom: 15px;
+    }
+
+    .about-sec .about-content h2::after {
+        width: 75px;
+        height: 3px;
+    }
+
+    .about-sec .about-content p {
+        font-size: 13px !important;
+        line-height: 1.85 !important;
+
+        margin-bottom: 14px !important;
+    }
+
+    /* MOBILE FEATURES */
+
+    .about-sec .about-content > .row {
+        margin-top: 18px !important;
+
+        row-gap: 10px;
+    }
+
+    .about-sec .about-content ul {
+        gap: 10px;
+    }
+
+    .about-sec .about-content ul li {
+        min-height: 58px;
+
+        padding: 11px 13px !important;
+
+        font-size: 13px !important;
+    }
+
+    .about-sec .about-content ul li::before {
+        flex-basis: 28px;
+
+        width: 28px !important;
+        height: 28px !important;
+
+        font-size: 15px !important;
+    }
+}
+
+/* ==========================================
+   EXTRA SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .about-sec .about-content h2 {
+        font-size: 24px !important;
+    }
+
+    .about-sec .about-content p {
+        font-size: 12px !important;
+    }
+
+    .about-sec .about-exp {
+        padding: 8px 10px !important;
+    }
+
+    .about-sec .about-exp span {
+        font-size: 11px !important;
+    }
+}
+
+/* ==========================================
+   ACCESSIBILITY
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-sec *,
+    .about-sec *::before,
+    .about-sec *::after {
+        transition: none !important;
+        animation: none !important;
     }
 }

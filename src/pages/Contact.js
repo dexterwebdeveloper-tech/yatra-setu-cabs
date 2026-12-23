@@ -9,6 +9,26 @@ const Contact = () => {
     "Yatra Setu Cabs, Kalptaru Apartment, Dhankawdi, Pune, Maharashtra, India";
 
   return (
+
+    <>
+
+       <section className="page-header">
+        <div
+          className="page-header__bg"
+          style={{
+            backgroundImage:
+              "url(/images/page-header-bg.jpg)",
+          }}
+        ></div>
+
+        <div className="container">
+          <div className="page-header__inner">
+           <h3>Contact us</h3>
+          </div>
+        </div>
+      </section>
+
+    
     <section className="ysc-contact-section">
       <div className="container">
 
@@ -263,6 +283,7 @@ const Contact = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };
 

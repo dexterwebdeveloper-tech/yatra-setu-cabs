@@ -10,67 +10,115 @@ import "./Gallery.css";
 const galleryData = [
   {
     id: 1,
+    image: "/images/gallery/1.jpeg",
+  },
+  {
+    id: 2,
+    image: "/images/gallery/2.jpeg",
+  },
+  {
+    id: 3,
+    image: "/images/gallery/3.jpeg",
+  },
+  {
+    id: 4,
+    image: "/images/gallery/4.jpeg",
+  },
+  {
+    id: 5,
+    image: "/images/gallery/5.jpeg",
+  },
+  {
+    id: 6,
+    image: "/images/gallery/6.jpeg",
+  },
+  {
+    id: 7,
+    image: "/images/gallery/7.jpeg",
+  },
+  {
+    id: 8,
+    image: "/images/gallery/8.jpeg",
+  },
+  {
+    id: 9,
+    image: "/images/gallery/9.jpeg",
+  },
+  // {
+  //   id: 10,
+  //   image: "/images/gallery/10.jpeg",
+  // },
+  {
+    id: 11,
+    image: "/images/gallery/11.jpeg",
+  },
+  // {
+  //   id: 12,
+  //   image: "/images/gallery/12.jpeg",
+  // },
+  {
+    id: 1,
     title: "Swift Dzire",
     category: "Sedan",
     image: "/images/fleet/Swift-Dzire.jpg",
-    description: "Comfortable sedan for everyday journeys."
+    description: "Comfortable 4-seater sedan for local and outstation journeys."
   },
   {
     id: 2,
     title: "Maruti Ertiga",
     category: "SUV & MPV",
     image: "/images/fleet/Maruti-Ertiga.jpg",
-    description: "Spacious travel for families and small groups."
+    description: "Spacious 6-seater MPV for family trips and outstation travel."
   },
   {
     id: 3,
     title: "Toyota Rumion",
     category: "SUV & MPV",
     image: "/images/fleet/Toyota-Rumion.jpg",
-    description: "Convenient and comfortable outstation travel."
+    description: "Comfortable 6-seater vehicle for convenient long-distance journeys."
   },
   {
     id: 4,
     title: "Kia Carens",
     category: "SUV & MPV",
-    image: "/images/fleet/kia.jpg",
-    description: "Modern comfort for memorable road trips."
+    image: "/images/fleet/Kia-Carens.jpg",
+    description: "Premium 6-seater vehicle with modern comfort for family and corporate travel."
   },
   {
     id: 5,
     title: "Toyota Innova",
     category: "SUV & MPV",
-    image: "/images/fleet/innova.jpg",
-    description: "Relaxed journeys for families and groups."
+    image: "/images/fleet/Innova.jpg",
+    description: "Spacious 6 to 7-seater vehicle for comfortable family and group journeys."
   },
   {
     id: 6,
     title: "Innova Crysta",
     category: "Premium",
     image: "/images/fleet/Innova-Crysta.jpg",
-    description: "Premium comfort for long-distance journeys."
+    description: "Premium 6 to 7-seater vehicle for airport transfers and outstation trips."
   },
   {
     id: 7,
-    title: "Innova Hycross",
-    category: "Premium",
-    image: "/images/fleet/Innova-Hycross.jpg",
-    description: "Modern luxury for business and leisure travel."
+    title: "Force Urbania",
+    category: "Group Travel",
+    image: "/images/fleet/Urbania.jpg",
+    description: "Luxury 10 to 17-seater traveller for corporate outings and premium group tours."
   },
   {
     id: 8,
     title: "Tempo Traveller",
     category: "Group Travel",
     image: "/images/fleet/Tempo-Traveller.jpg",
-    description: "Spacious transportation for group tours."
+    description: "Spacious 9 to 26-seater traveller for family tours, picnics and group journeys."
   },
-  {
-    id: 9,
-    title: "Mini Bus",
-    category: "Group Travel",
-    image: "/images/fleet/Mini-Bus.jpg",
-    description: "Convenient travel for larger groups."
-  }
+  // {
+  //   id: 9,
+  //   title: "Mini Bus",
+  //   category: "Group Travel",
+  //   image: "/images/fleet/Mini-Bus.jpg",
+  //   description: "Comfortable 20 to 32-seater mini bus for large groups and corporate trips."
+  // }
 ];
 
 const categories = [
@@ -255,15 +303,24 @@ export default function Gallery() {
 
   return (
     <>
-     <div className="breadcrumb-bar">
-      <div className="container">
-        <div className="row align-items-center text-center">
-          <div className="col-md-12 col-12">
-            <h2 className="breadcrumb-title">Gallery</h2>
+
+      <section className="page-header">
+        <div
+          className="page-header__bg"
+          style={{
+            backgroundImage:
+              "url(/images/page-header-bg.jpg)",
+          }}
+        ></div>
+
+        <div className="container">
+          <div className="page-header__inner">
+           <h3>Gallery</h3>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+
+   
 
     
     

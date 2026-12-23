@@ -4,14 +4,14 @@ import "./Career.css";
 const WHATSAPP_NUMBER = "917414947373";
 
 const contact = {
-  name: "National Travels",
+  name: "Yatra Setu Cabs",
   phone: "+91 7414947373",
   phoneLink: "tel:+917414947373",
   email: "booking@yatrasetucabs.com",
-  website: "https://www.nationaltoursandtravels.com/",
-  websiteName: "www.nationaltoursandtravels.com",
+  website: "https://www.yatrasetucabs.com/",
+  websiteName: "www.yatrasetucabs.com",
   address:
-    "Sr. No. 68/1/1, Sai Vishnu Park, Sapt Sange Colony Road, Tapkir Nagar, Kalewadi, Pimpri-Chinchwad, Pune, Maharashtra, India - 411017.",
+    "Sr. No. 24, Kalptaru Apartment, Dhankawdi, Pune, Maharashtra, India.",
 };
 
 const initialFormData = {
@@ -55,7 +55,7 @@ const openings = [
     title: "Vehicle & Fleet Partners",
     position: "Fleet Partner",
     description:
-      "Vehicle owners, independent cab operators and transportation companies can connect with National Travels for potential fleet partnerships across Maharashtra.",
+      "Vehicle owners, independent cab operators and transportation companies can connect with Yatra Setu Cabs for potential fleet partnerships across Maharashtra.",
     category: "BUSINESS PARTNERSHIPS",
   },
   {
@@ -217,7 +217,7 @@ export default function Career() {
 
     const message = [
       "🚘 *NEW CAREER APPLICATION*",
-      "*NATIONAL TRAVELS*",
+      "*YATRA SETU CABS*",
       "",
       "👤 *APPLICANT INFORMATION*",
       `Full Name: ${formData.fullname.trim()}`,
@@ -237,7 +237,7 @@ export default function Career() {
       "📝 *SKILLS & ADDITIONAL INFORMATION*",
       formData.message.trim() || "Not Provided",
       "",
-      "I am interested in career or business partnership opportunities with National Travels.",
+      "I am interested in career or business partnership opportunities with Yatra Setu Cabs.",
       "",
       "Please review my application and contact me if a suitable opportunity is available.",
       "",
@@ -292,7 +292,7 @@ export default function Career() {
 
               <p>
                 Take the next step in your professional
-                journey with National Travels. Explore
+                journey with Yatra Setu Cabs. Explore
                 career and business partnership opportunities
                 in passenger transportation, travel operations,
                 customer service and fleet management.
@@ -302,7 +302,7 @@ export default function Career() {
 
                 <button
                   type="button"
-                  onClick={() => handleApply("")}
+                  onClick={() => document.getElementById("pc-career-openings")?.scrollIntoView({ behavior: "smooth" })}
                   className="pc-career-primary-btn"
                 >
                   Explore Career Opportunities
@@ -327,14 +327,14 @@ export default function Career() {
 
                 <img
                   src="/images/logo.jpg"
-                  alt="National Travels Logo"
+                  alt="Yatra Setu Cabs Logo"
                 />
 
               </div>
 
               <div className="pc-career-brand-line"></div>
 
-              <span>GROW WITH NATIONAL TRAVELS</span>
+              <span>GROW WITH YATRA SETU CABS</span>
 
               <h3>
                 Connecting People.
@@ -376,7 +376,7 @@ export default function Career() {
             <p>
               Choose the category that matches your skills,
               experience and professional interests. Share
-              your profile with National Travels for
+              your profile with Yatra Setu Cabs for
               consideration.
             </p>
 
@@ -508,7 +508,7 @@ export default function Career() {
             <div className="pc-career-info">
 
               <span className="pc-career-info-label">
-                JOIN THE NATIONAL TRAVELS NETWORK
+                JOIN THE YATRA SETU CABS NETWORK
               </span>
 
               <h2>
@@ -520,8 +520,7 @@ export default function Career() {
                 Whether you are an experienced cab driver,
                 travel operations professional, customer
                 support executive, digital marketing
-                professional or vehicle owner, National
-                Travels welcomes your career and business
+                professional or vehicle owner, Yatra Setu Cabs welcomes your career and business
                 partnership enquiries.
               </p>
 
@@ -559,7 +558,7 @@ export default function Career() {
 
               <div className="pc-career-contact-box">
 
-                <span>CONTACT NATIONAL TRAVELS</span>
+                <span>CONTACT YATRA SETU CABS</span>
 
                 <a href={contact.phoneLink}>
 
@@ -794,7 +793,7 @@ export default function Career() {
                         id="pc-location"
                         type="text"
                         name="location"
-                        placeholder="e.g. Kalewadi, Pune"
+                        placeholder="e.g. Dhankawdi, Pune"
                         value={formData.location}
                         onChange={handleChange}
                         maxLength={150}
@@ -908,7 +907,7 @@ export default function Career() {
                       WhatsApp will open with your application
                       details. Review the message and press
                       Send to submit your application to
-                      National Travels.
+                      Yatra Setu Cabs.
 
                     </p>
 
@@ -940,7 +939,7 @@ export default function Career() {
 
               <span>LET'S GROW TOGETHER</span>
 
-              <h2>Start Your Journey With National Travels</h2>
+              <h2>Start Your Journey With Yatra Setu Cabs</h2>
 
               <p>
                 Connect with our team for career enquiries,

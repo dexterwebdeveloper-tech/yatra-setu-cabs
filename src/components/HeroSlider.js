@@ -9,21 +9,22 @@ import FAQSection from '../pages/FAQSection';
 import BikeListingBanner from '../pages/BikeListingBanner';
 import Testimonials from '../pages/Testimonials';
 import BlogSection from '../pages/BlogSection';
+import VideoSlider from './VideoSlider';
 
 const HeroSection = () => {
   
   return (
 
     <div className="th-hero-wrapper hero-1" id="hero">
-              <Carousel/>
-              {/* <VideoSlider/> */}
+              {/* <Carousel/> */}
+              <VideoSlider/>
               <FeaturedBikes/>
 <ChooseUs/>
 <WorkSection/>
 <PopularBikes/>
 <FeaturedDestinations/>
 <FAQSection/>
-<BikeListingBanner/>
+{/* <BikeListingBanner/> */}
 <Testimonials/>
 <BlogSection></BlogSection>
     </div>

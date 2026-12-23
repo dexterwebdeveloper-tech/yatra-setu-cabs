@@ -2,70 +2,66 @@ import React from "react";
 import "./Services.css";
 
 const servicesData = [
-   {
-    id: 7,
-    title: "Pune to Goa Cab Service",
-    image: "/images/Services/Pune-goa-Cab-Service.jpg",
-    icon: "fas fa-umbrella-beach",
-    description:
-      "Experience a comfortable road journey from Pune to Goa with chauffeur-driven cabs. Arrange one-way transfers, round-trip packages, family holidays and customized Goa sightseeing tours.",
-  },
-   {
+  {
     id: 1,
     title: "24/7 Available Cab Service",
-    image: "/images/Services/24-7-Available-Cab-Service.jpg",
+    image: "/images/Sevices/24-7-Available-Cab-Service.jpg",
     icon: "fas fa-clock",
+    category: "ROUND THE CLOCK",
     description:
-      "Enjoy convenient cab services for early morning departures, late-night journeys, airport transfers and emergency travel requirements. National Travels offers round-the-clock booking assistance for your travel needs.",
+      "Plan your journey at any hour with Yatra Setu Cabs. Our round-the-clock cab booking assistance is ideal for early morning departures, late-night journeys, airport transfers and emergency travel requirements.",
   },
   {
     id: 2,
-    title: "Cab Hire for Events",
-    image: "/images/Services/Cab-Hire-For-Event.jpg",
-    icon: "fas fa-calendar-check",
+    title: "Corporate Employee Cab Service",
+    image: "/images/Sevices/Corporate-Employee-cab.jpg",
+    icon: "fas fa-building",
+    category: "BUSINESS TRAVEL",
     description:
-      "Arrange comfortable transportation for weddings, corporate events, business meetings, conferences, family functions and special occasions with customized cab rental solutions.",
+      "Simplify your business transportation with customized corporate cab services for employee pickup and drop, office commuting, business meetings, corporate events and monthly vehicle rental requirements.",
   },
   {
     id: 3,
-    title: "Corporate Employee Cab Service",
-    image: "/images/Services/Corporate-Employee-cab.jpg",
-    icon: "fas fa-building",
+    title: "Mumbai Airport Cab Service",
+    image: "/images/Sevices/mumbai-airport-cab.jpg",
+    icon: "fas fa-plane-departure",
+    category: "AIRPORT TRANSFERS",
     description:
-      "Simplify employee transportation with professional corporate cab services, daily office pickup and drop facilities, monthly car rentals and customized business travel solutions.",
+      "Enjoy convenient Mumbai Airport pickup and drop services with Yatra Setu Cabs. Choose suitable cab options for domestic and international airport transfers from Pune and surrounding locations.",
   },
   {
     id: 4,
-    title: "Online Cab Booking Service",
-    image: "/images/Services/online-cab-service.jpg",
-    icon: "fas fa-mobile-alt",
+    title: "Mumbai Cab Service",
+    image: "/images/Sevices/mumbai-service-cab.jpg",
+    icon: "fas fa-city",
+    category: "CITY TRANSPORTATION",
     description:
-      "Book your preferred cab conveniently for local journeys, airport transfers and outstation trips. Choose suitable vehicles and request customized travel quotations with National Travels.",
+      "Explore Mumbai with comfortable cab services for business appointments, family outings, sightseeing, shopping and personal travel. Plan your Mumbai journey according to your preferred schedule and destination.",
   },
   {
     id: 5,
-    title: "Outstation Cab Service",
-    image: "/images/Services/Outstation-cab.jpg",
-    icon: "fas fa-route",
+    title: "Online Cab Booking Service",
+    image: "/images/Sevices/Online-Cab-Booking-Service.jpg",
+    icon: "fas fa-mobile-alt",
+    category: "EASY CAB BOOKING",
     description:
-      "Explore Maharashtra and nearby states with comfortable outstation cab services. Plan family vacations, weekend getaways, pilgrimage tours, one-way journeys and round-trip travel packages.",
+      "Book your preferred cab conveniently with Yatra Setu Cabs. Share your pickup location, destination, travel date and vehicle requirements online to receive personalized booking assistance and travel quotations.",
   },
-  // {
-  //   id: 6,
-  //   title: "Pan India Cab Service",
-  //   image: "/images/Services/Pan-India-cab.jpg",
-  //   icon: "fas fa-map-marked-alt",
-  //   description:
-  //     "Discover destinations across India with customized long-distance cab rental services. Plan interstate journeys, religious tours, sightseeing holidays and multi-city travel with National Travels.",
-  // },
-
+  {
+    id: 6,
+    title: "Outstation Cab Service",
+    image: "/images/Sevices/Outstation-Cab-Service.jpg",
+    icon: "fas fa-route",
+    category: "EXPLORE NEW DESTINATIONS",
+    description:
+      "Discover beautiful destinations across Maharashtra, Goa and India with our outstation cab services. Plan one-way trips, round-trip journeys, family vacations, pilgrimage tours and weekend getaways with suitable vehicle options.",
+  },
 ];
 
-const Services = () => {
+export default function Services() {
   return (
-   <>
-   
-     <section className="page-header">
+    <>
+  <section className="page-header">
         <div
           className="page-header__bg"
           style={{
@@ -76,96 +72,168 @@ const Services = () => {
 
         <div className="container">
           <div className="page-header__inner">
-           <h3> Services</h3>
+           <h3>Services</h3>
           </div>
         </div>
       </section>
 
-    <section className="nt-services-section">
+
+   
+
+    <section className="ysc-services-section">
       <div className="container">
 
-        <div className="nt-services-heading">
+        <div className="ysc-services-heading">
 
-          <span className="nt-services-label">
-            <i className="fas fa-car-side" aria-hidden="true"></i>
-            NATIONAL TRAVELS
+          <span className="ysc-services-eyebrow">
+            <i className="fas fa-car-side" />
+            EXPLORE OUR TRAVEL SOLUTIONS
           </span>
 
           <h2>
-            Explore Our <span>Travel Services</span>
+            Our Premium <span>Cab Services</span>
           </h2>
 
-          <div className="nt-services-divider"></div>
+          <div className="ysc-services-heading-line">
+            <span />
+            <span />
+            <span />
+          </div>
 
-          {/* <p>
-            Discover comfortable, convenient and professional cab
-            rental services for local travel, corporate transportation,
-            outstation journeys and customized tours across India
-            with National Travels.
-          </p> */}
+          <p>
+            Yatra Setu Cabs brings you convenient and
+            comfortable transportation solutions for
+            local travel, Mumbai airport transfers,
+            corporate transportation, online cab
+            booking and outstation journeys. Discover
+            the right travel service for every destination.
+          </p>
 
         </div>
 
-        <div className="row g-4 justify-content-center">
+        <div className="row g-4">
 
           {servicesData.map((service, index) => (
+
             <div
               className="col-12 col-md-6 col-lg-4"
               key={service.id}
+              data-aos="fade-up"
+              data-aos-delay={(index % 3) * 100}
             >
-              <article className="nt-service-card">
 
-                <div className="nt-service-image">
+              <article
+                className={`ysc-service-card ysc-service-theme-${
+                  (index % 3) + 1
+                }`}
+              >
+
+                <div className="ysc-service-image">
 
                   <img
                     src={service.image}
-                    alt={service.title}
+                    alt={`${service.title} - Yatra Setu Cabs`}
                     loading="lazy"
-                    width="350"
-                    height="250"
+                    width="750"
+                    height="450"
                   />
 
-                  <span className="nt-service-number">
-                    {String(index + 1).padStart(2, "0")}
+                  <span className="ysc-service-number">
+                    {String(service.id).padStart(2, "0")}
                   </span>
 
-                  <div className="nt-service-image-overlay"></div>
+                  <div className="ysc-service-image-overlay" />
+
+                  <span className="ysc-service-category">
+                    {service.category}
+                  </span>
 
                 </div>
 
-                <div className="nt-service-body">
+                <div className="ysc-service-content">
 
-                  <div className="nt-service-icon">
+                  <div className="ysc-service-icon">
                     <i
                       className={service.icon}
                       aria-hidden="true"
-                    ></i>
+                    />
                   </div>
 
                   <h3>{service.title}</h3>
 
-                  <div className="nt-service-line"></div>
+                  <div className="ysc-service-divider">
+                    <span />
+                    <span />
+                  </div>
 
                   <p>{service.description}</p>
 
-                </div>
+                  <div className="ysc-service-brand">
 
-                <div className="nt-service-bottom">
-                  <span></span>
-                  <span></span>
-                  <span></span>
+                    <i className="fas fa-check-circle" />
+
+                    <span>Yatra Setu Cabs</span>
+
+                  </div>
+
                 </div>
 
               </article>
+
             </div>
+
           ))}
+
+        </div>
+
+        <div className="ysc-services-bottom">
+
+          <div className="ysc-services-bottom-icon">
+            <i className="fas fa-headset" />
+          </div>
+
+          <div className="ysc-services-bottom-content">
+
+            <span>YOUR JOURNEY, OUR PRIORITY</span>
+
+            <h3>
+              Looking for the Right Cab Service?
+            </h3>
+
+            <p>
+              Connect with Yatra Setu Cabs for vehicle
+              availability, customized travel plans
+              and cab booking quotations.
+            </p>
+
+          </div>
+
+          <div className="ysc-services-bottom-actions">
+
+            <a
+              href="tel:+917414947373"
+              className="ysc-services-call"
+            >
+              <i className="fas fa-phone-alt" />
+              +91 7414947373
+            </a>
+
+            <a
+              href="https://wa.me/917414947373?text=Hello%20Yatra%20Setu%20Cabs%2C%20I%20would%20like%20to%20enquire%20about%20your%20cab%20services."
+              className="ysc-services-whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i className="fab fa-whatsapp" />
+              WhatsApp Enquiry
+            </a>
+
+          </div>
 
         </div>
 
       </div>
     </section>
-   </>
+    </>
   );
-};
-
-export default Services;
+}

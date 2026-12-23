@@ -2,14 +2,14 @@ import React from "react";
 import "./Contact.css";
 
 const contact = {
-  name: "National Travels",
+  name: "Yatra Setu Cabs",
   phone: "+91 7414947373",
   phoneLink: "tel:+917414947373",
   whatsapp: "917414947373",
   email: "booking@yatrasetucabs.com",
   website: "https://www.nationaltoursandtravels.com/",
   address:
-    "Sr. No. 68/1/1, Sai Vishnu Park, Sapt Sange Colony Road, Tapkir Nagar, Kalewadi, Pimpri-Chinchwad, Pune, Maharashtra, India - 411017.",
+    "Sr.No.24 Office No:103 Kalptaru Apartment Dhankawdi, Pune, Maharashtra,India-  41104.",
 };
 
 const mapQuery = encodeURIComponent(
@@ -21,7 +21,7 @@ const mapUrl = `https://maps.google.com/maps?q=${mapQuery}&t=&z=16&ie=UTF8&iwloc
 const directionUrl = `https://www.google.com/maps/dir/?api=1&destination=${mapQuery}`;
 
 const whatsappMessage = encodeURIComponent(
-  "Hello National Travels Team, I would like to enquire about your cab booking and car rental services. Please share the vehicle availability and fare details. Thank you!"
+  "Hello Yatra Setu Cabs Team, I would like to enquire about your cab booking and car rental services. Please share the vehicle availability and fare details. Thank you!"
 );
 
 const whatsappUrl = `https://wa.me/${contact.whatsapp}?text=${whatsappMessage}`;
@@ -40,7 +40,7 @@ const Contact = () => {
 
             <span className="ntcontact-eyebrow">
               <i className="fas fa-headset" />
-              NATIONAL TRAVELS
+              Yatra Setu Cabs
             </span>
 
             <h1>
@@ -49,7 +49,7 @@ const Contact = () => {
 
             <p>
               Your Journey Begins With a Conversation.
-              Connect with National Travels for cab bookings,
+              Connect with Yatra Setu Cabs for cab bookings,
               airport transfers, Pune-Mumbai taxi services,
               corporate transportation and outstation travel
               across India.
@@ -85,7 +85,7 @@ const Contact = () => {
             <span>WE ARE HERE TO HELP YOU</span>
 
             <h2>
-              Get in Touch With <em>National Travels</em>
+              Get in Touch With <em>Yatra Setu Cabs</em>
             </h2>
 
             <div className="ntcontact-heading-line" />
@@ -206,7 +206,7 @@ const Contact = () => {
 
                   <a
                     href={`mailto:${contact.email}?subject=${encodeURIComponent(
-                      "Cab Booking Enquiry - National Travels"
+                      "Cab Booking Enquiry - Yatra Setu Cabs"
                     )}`}
                     className="ntcontact-btn"
                   >
@@ -254,7 +254,7 @@ const Contact = () => {
                 <h3>Visit Our Office</h3>
 
                 <p className="ntcontact-card-desc">
-                  Connect with National Travels at our
+                  Connect with Yatra Setu Cabs at our
                   office in Pimpri-Chinchwad, Pune.
                 </p>
 
@@ -264,12 +264,11 @@ const Contact = () => {
 
                   <address>
 
-                    <strong>National Travels</strong>
+                    <strong>Yatra Setu Cabs</strong>
 
-                    Sr. No. 68/1/1, Sai Vishnu Park,
-                    Sapt Sange Colony Road, Tapkir Nagar,
-                    Kalewadi, Pimpri-Chinchwad, Pune,
-                    Maharashtra, India - 411017.
+                    Sr.No.24 Office No:103
+                   Kalptaru Apartment Dhankawdi,
+                   Pune, Maharashtra,India-  41104
 
                   </address>
 
@@ -324,7 +323,7 @@ const Contact = () => {
 
                   <span>OUR LOCATION</span>
 
-                  <h2>Find National Travels</h2>
+                  <h2>Find Yatra Setu Cabs</h2>
 
                   <p>
                     Kalewadi, Pimpri-Chinchwad, Pune,
@@ -350,7 +349,7 @@ const Contact = () => {
             <div className="ntcontact-map-frame">
 
               <iframe
-                title="National Travels Office Location in Kalewadi Pune"
+                title="Yatra Setu Cabs Office Location in Kalewadi Pune"
                 src={mapUrl}
                 width="100%"
                 height="450"
@@ -370,7 +369,7 @@ const Contact = () => {
 
                 <div>
 
-                  <strong>National Travels</strong>
+                  <strong>Yatra Setu Cabs</strong>
 
                   <p>{contact.address}</p>
 
@@ -463,7 +462,7 @@ const Contact = () => {
               </h2>
 
               <p>
-                Book comfortable cabs with National Travels
+                Book comfortable cabs with Yatra Setu Cabs
                 for Pune, Mumbai, airport transfers,
                 outstation journeys and Pan India travel.
               </p>

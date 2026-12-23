@@ -1,392 +1,476 @@
-
-import React, { useState } from "react";
+import React, { useState, useRef } from "react";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation, Pagination } from "swiper/modules";
+import { Autoplay, Pagination, A11y } from "swiper/modules";
 
 import "swiper/css";
-import "swiper/css/navigation";
 import "swiper/css/pagination";
+import "./FeaturedBikes.css";
 
-const bikes = [
+const cars = [
   {
-    name: "Harley Davidson",
-    images: ["01", "02", "03", "04"],
-    avatar: "avatar-04.jpg",
-    reviews: 138,
-    distance: "3.6m",
-    brake: "Drum",
-    mileage: "35 Km/hr",
-    fuel: "Diesel",
-    tire: "Tubeless",
-    price: 160,
-    badge: "Featured",
-    badgeClass: "bg-danger",
-    rating: 4,
+    id: 1,
+    name: "Swift Dzire",
+    image: "/images/fleet/Swift-Dzire.jpg",
+    category: "Economy Sedan",
+    seats: "4 + 1",
+    luggage: "2-3 Bags",
+    price: 12,
+    description: "Ideal for airport transfers, business travel and affordable outstation journeys.",
+    theme: "brown",
   },
   {
-    name: "KTM RC 390",
-    images: ["01", "02", "03", "04"],
-    avatar: "avatar-07.jpg",
-    reviews: 150,
-    distance: "4.0m",
-    brake: "Disc",
-    mileage: "30 Km/L",
-    fuel: "Diesel",
-    tire: "Tubeless",
-    price: 180,
-    badge: "Top Rated",
-    badgeClass: "bg-warning",
-    rating: 4,
+    id: 2,
+    name: "Maruti Ertiga",
+    image: "/images/fleet/Maruti-Ertiga.jpg",
+    category: "Family MPV",
+    seats: "6 + 1",
+    luggage: "3-4 Bags",
+    price: 15,
+    description: "A comfortable choice for family holidays, weekend trips and long-distance travel.",
+    theme: "orange",
   },
   {
-    name: "Ducati Hypermotard",
-    images: ["01", "02", "03", "04"],
-    avatar: "avatar-14.jpg",
-    reviews: 110,
-    distance: "3.8m",
-    brake: "Drum",
-    mileage: "19 Km/L",
-    fuel: "Diesel",
-    tire: "Tubeless",
-    price: 190,
-    badge: "Featured",
-    badgeClass: "bg-danger",
-    rating: 4,
+    id: 3,
+    name: "Toyota Rumion",
+    image: "/images/fleet/Toyota-Rumion.jpg",
+    category: "Comfort MPV",
+    seats: "6 + 1",
+    luggage: "3-4 Bags",
+    price: 15,
+    description: "Enjoy spacious seating and convenient transportation for family and outstation trips.",
+    theme: "navy",
   },
   {
-    name: "TVS Apache RR BS6",
-    images: ["01", "02", "03", "04"],
-    avatar: "avatar-11.jpg",
-    reviews: 180,
-    distance: "3.6m",
-    brake: "Disc",
-    mileage: "41 Km/L",
-    fuel: "Diesel",
-    tire: "Tubeless",
-    price: 120,
-    badge: "Top Rated",
-    badgeClass: "bg-warning",
-    rating: 5,
+    id: 4,
+    name: "Kia Carens",
+    image: "/images/fleet/Kia-Carens.jpg",
+    category: "Premium MPV",
+    seats: "6 + 1",
+    luggage: "3-4 Bags",
+    price: 18,
+    description: "Modern interiors and comfortable seating for corporate travel and premium family journeys.",
+    theme: "brown",
   },
   {
-    name: "Harley X220",
-    images: ["01", "02", "03", "04"],
-    avatar: "avatar-07.jpg",
-    reviews: 100,
-    distance: "3.6m",
-    brake: "Drum",
-    mileage: "10 KM / L",
-    fuel: "Diesel",
-    tire: "Tubeless",
-    price: 77,
-    rating: 4,
+    id: 5,
+    name: "Toyota Innova",
+    image: "/images/fleet/Innova.jpg",
+    category: "Comfort MUV",
+    seats: "6-7 + 1",
+    luggage: "4-5 Bags",
+    price: null,
+    description: "A spacious travel companion for family tours, pilgrimage trips and interstate journeys.",
+    theme: "orange",
   },
-];
-
-const bikeIcons = [
-  "bike-icon-01.svg",
-  "bike-icon-02.svg",
-  "bike-icon-03.svg",
-  "bike-icon-04.svg",
+  {
+    id: 6,
+    name: "Innova Crysta",
+    image: "/images/fleet/Innova-Crysta.jpg",
+    category: "Premium MUV",
+    seats: "6-7 + 1",
+    luggage: "4-5 Bags",
+    price: 20,
+    description: "Premium comfort for executive transportation, airport transfers and long-distance tours.",
+    theme: "navy",
+  },
+  {
+    id: 7,
+    name: "Force Urbania",
+    image: "/images/fleet/Urbania.jpg",
+    category: "Luxury Traveller",
+    seats: "10-17 + 1",
+    luggage: "Group Luggage",
+    price: 38,
+    description: "Premium group transportation for corporate events, destination weddings and family tours.",
+    theme: "brown",
+  },
+  {
+    id: 8,
+    name: "Tempo Traveller",
+    image: "/images/fleet/Tempo-Traveller.jpg",
+    category: "Group Travel",
+    seats: "9-26 + 1",
+    luggage: "Group Luggage",
+    price: null,
+    description: "Suitable for group holidays, religious tours, corporate outings and weekend picnics.",
+    theme: "orange",
+  },
+  {
+    id: 9,
+    name: "Mini Bus",
+    image: "/images/fleet/Mini-Bus.jpg",
+    category: "Large Group Travel",
+    seats: "20-32 + 1",
+    luggage: "Group Luggage",
+    price: null,
+    description: "Convenient transportation for large families, wedding guests, corporate groups and tours.",
+    theme: "navy",
+  },
 ];
 
 const FeaturedBikes = () => {
   const [favorites, setFavorites] = useState([]);
+  const swiperRef = useRef(null);
 
-  const toggleFavorite = (name) => {
-    setFavorites((prev) =>
-      prev.includes(name)
-        ? prev.filter((item) => item !== name)
-        : [...prev, name]
+  const toggleFavorite = (id) => {
+    setFavorites((previous) =>
+      previous.includes(id)
+        ? previous.filter((item) => item !== id)
+        : [...previous, id]
     );
   };
 
+  const getWhatsAppLink = (car) => {
+    const message = [
+      "Hello Yatra Setu Cabs Team,",
+      "",
+      "I would like to book a vehicle for my upcoming trip.",
+      "",
+      `Vehicle: ${car.name}`,
+      `Category: ${car.category}`,
+      `Seating Capacity: ${car.seats}`,
+      `Rate: ${car.price ? `₹${car.price}/km` : "On Request"}`,
+      "",
+      "Please share vehicle availability, original photos, complete rate card and booking details.",
+      "",
+      "Thank You!",
+    ].join("\n");
+
+    return `https://wa.me/917414947373?text=${encodeURIComponent(
+      message
+    )}`;
+  };
+
   return (
-    <section className="section features-section">
+    <section className="ysc-featured-fleet">
+
       <div className="container">
-        <div className="row">
-          <div className="col-md-12">
 
-            {/* Section Heading */}
-            <div
-              className="section-heading heading-three mx-auto"
-              data-aos="fade-down"
-            >
-              <h2>
-                Featured & <span>Top Rated Bikes</span>
-              </h2>
+        <div
+          className="ysc-ff-heading"
+          data-aos="fade-down"
+        >
 
-              <p>
-                Here's a list of some of the most popular Bikes globally,
-                based on sales and customer preferences
-              </p>
-            </div>
+          <span className="ysc-ff-eyebrow">
+            <i className="fa-solid fa-car-side"></i>
+            CHOOSE YOUR PERFECT RIDE
+          </span>
 
-            {/* Bike Slider */}
-            <div className="position-relative nav-center">
+          <h2>
+            Explore Our <span>Premium Fleet</span>
+          </h2>
 
-              <Swiper
-                modules={[Navigation, Pagination]}
-                spaceBetween={24}
-                slidesPerView={3}
-                loop={true}
-                navigation={{
-                  prevEl: ".bike-prev",
-                  nextEl: ".bike-next",
-                }}
-                pagination={{
-                  clickable: true,
-                }}
-                breakpoints={{
-                  0: {
-                    slidesPerView: 1,
-                  },
-                  768: {
-                    slidesPerView: 2,
-                  },
-                  1200: {
-                    slidesPerView: 3,
-                  },
-                }}
-                className="bike-feature-slider"
-              >
+          <div className="ysc-ff-heading-line">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
 
-                {bikes.map((bike, index) => {
-                  const bikeNumber = index < 4 ? index + 1 : 1;
+          <p>
+            Discover a wide range of comfortable vehicles with
+            Yatra Setu Cabs for local travel, airport transfers,
+            corporate journeys, family holidays and outstation trips.
+          </p>
 
-                  return (
-                    <SwiperSlide key={bike.name}>
-                      <div className="item">
-                        <div className="listing-item bike-list">
+        </div>
 
-                          {/* Bike Images */}
-                          <div className="listing-img">
+        <div className="ysc-ff-slider-wrapper">
 
-                            <Swiper
-                              modules={[Navigation, Pagination]}
-                              spaceBetween={0}
-                              slidesPerView={1}
-                              loop={true}
-                              navigation={{
-                                prevEl: `.bike-image-prev-${index}`,
-                                nextEl: `.bike-image-next-${index}`,
-                              }}
-                              pagination={{
-                                clickable: true,
-                                el: `.bike-pagination-${index}`,
-                              }}
-                              className="image-slider"
-                            >
-                              {bike.images.map((image) => (
-                                <SwiperSlide key={image}>
-                                  <div className="slide-images">
-                                    <a href="listing-details.html">
-                                      <img
-                                        src={`assets/img/bike/bike${bikeNumber}-slide-${image}.png`}
-                                        className="img-fluid"
-                                        alt={bike.name}
-                                      />
-                                    </a>
-                                  </div>
-                                </SwiperSlide>
-                              ))}
-                            </Swiper>
+          <Swiper
+            modules={[Autoplay, Pagination, A11y]}
+            onSwiper={(swiper) => {
+              swiperRef.current = swiper;
+            }}
+            spaceBetween={22}
+            slidesPerView={1}
+            loop={true}
+            speed={750}
+            autoplay={{
+              delay: 3500,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            }}
+            pagination={{
+              clickable: true,
+              dynamicBullets: false,
+            }}
+            breakpoints={{
+              0: {
+                slidesPerView: 1,
+                spaceBetween: 12,
+              },
+              768: {
+                slidesPerView: 2,
+                spaceBetween: 18,
+              },
+              1200: {
+                slidesPerView: 3,
+                spaceBetween: 22,
+              },
+            }}
+            className="ysc-ff-slider"
+          >
 
-                            {/* Image Navigation */}
-                            <div className="slider-nav">
-                              <button
-                                type="button"
-                                className={`slider-prev bike-image-prev-${index}`}
-                              >
-                                <i className="fa-solid fa-chevron-left"></i>
-                              </button>
+            {cars.map((car, index) => {
+              const isFavorite = favorites.includes(car.id);
 
-                              <button
-                                type="button"
-                                className={`slider-next bike-image-next-${index}`}
-                              >
-                                <i className="fa-solid fa-chevron-right"></i>
-                              </button>
-                            </div>
+              const details = [
+                {
+                  icon: "fa-solid fa-users",
+                  label: "Seating",
+                  value: car.seats,
+                },
+                {
+                  icon: "fa-solid fa-snowflake",
+                  label: "Comfort",
+                  value: "AC Cab",
+                },
+                {
+                  icon: "fa-solid fa-suitcase-rolling",
+                  label: "Luggage",
+                  value: car.luggage,
+                },
+                {
+                  icon: "fa-solid fa-user-tie",
+                  label: "Service",
+                  value: "With Driver",
+                },
+              ];
 
-                            <div className={`slider-pagination bike-pagination-${index}`}></div>
+              return (
+                <SwiperSlide key={car.id}>
 
-                            {/* Author */}
-                            <div className="fav-item justify-content-end">
-                              <span className="img-count">
-                                <i className="feather-image"></i>04
-                              </span>
+                  <article
+                    className={`ysc-ff-card ysc-ff-theme-${car.theme}`}
+                  >
 
-                              <a href="#" className="author-img">
-                                <img
-                                  src={`assets/img/profiles/${bike.avatar}`}
-                                  alt="author"
-                                />
-                              </a>
-                            </div>
-                          </div>
+                    <div className="ysc-ff-card-header">
 
-                          {/* Bike Content */}
-                          <div className="listing-content">
+                      <span className="ysc-ff-category">
+                        <i className="fa-solid fa-car-side"></i>
+                        {car.category}
+                      </span>
 
-                            <div className="listing-features d-flex align-items-center justify-content-between">
+                      <span className="ysc-ff-number">
+                        {String(index + 1).padStart(2, "0")}
+                      </span>
 
-                              <div className="list-rating">
+                    </div>
 
-                                {/* Rating */}
-                                <div className="list-ratings">
-                                  {[1, 2, 3, 4, 5].map((star) => (
-                                    <i
-                                      key={star}
-                                      className={`fas fa-star ${
-                                        star <= bike.rating ? "filled" : ""
-                                      }`}
-                                    ></i>
-                                  ))}
+                    <div className="ysc-ff-image">
 
-                                  <span>{bike.reviews} Reviews</span>
-                                </div>
+                      <img
+                        src={car.image}
+                        alt={`${car.name} on rent with Yatra Setu Cabs`}
+                        loading="lazy"
+                        decoding="async"
+                      />
 
-                                {/* Bike Name */}
-                                <h3 className="listing-title">
-                                  <a href="listing-details.html">
-                                    {bike.name}
-                                  </a>
-                                </h3>
-                              </div>
+                      <button
+                        type="button"
+                        className={`ysc-ff-favorite ${
+                          isFavorite ? "active" : ""
+                        }`}
+                        onClick={() => toggleFavorite(car.id)}
+                        aria-label={`Favorite ${car.name}`}
+                        aria-pressed={isFavorite}
+                      >
+                        <i
+                          className={
+                            isFavorite
+                              ? "fa-solid fa-heart"
+                              : "fa-regular fa-heart"
+                          }
+                        ></i>
+                      </button>
 
-                              {/* Distance */}
-                              <div className="list-km">
-                                <span className="km-count">
-                                  <img
-                                    src="assets/img/icons/map-pin.svg"
-                                    alt="location"
-                                  />
-                                  {bike.distance}
-                                </span>
-                              </div>
+                      <span className="ysc-ff-image-label">
+                        <i className="fa-solid fa-snowflake"></i>
+                        AC Vehicle
+                      </span>
 
-                            </div>
+                    </div>
 
-                            {/* Bike Details */}
-                            <div className="listing-details-group">
-                              <ul>
-                                {[bike.brake, bike.mileage, bike.fuel, bike.tire].map(
-                                  (detail, i) => (
-                                    <li key={i}>
-                                      <span>
-                                        <img
-                                          src={`assets/img/icons/${bikeIcons[i]}`}
-                                          alt="bike detail"
-                                        />
-                                      </span>
-                                      <p>{detail}</p>
-                                    </li>
-                                  )
-                                )}
-                              </ul>
-                            </div>
+                    <div className="ysc-ff-content">
 
-                            {/* Price & Actions */}
-                            <div className="listing-button">
+                      <div className="ysc-ff-title-row">
 
-                              <div className="listing-price">
-                                <h6>
-                                  ${bike.price} <span>/ Day</span>
-                                </h6>
-                              </div>
+                        <div className="ysc-ff-title-info">
 
-                              <div className="d-flex align-items-center">
+                          <h3>{car.name}</h3>
 
-                                <button
-                                  type="button"
-                                  className={`fav-icon ${
-                                    favorites.includes(bike.name)
-                                      ? "active"
-                                      : ""
-                                  }`}
-                                  onClick={() => toggleFavorite(bike.name)}
-                                  aria-label="Toggle favorite"
-                                >
-                                  <i
-                                    className={
-                                      favorites.includes(bike.name)
-                                        ? "feather-heart filled"
-                                        : "feather-heart"
-                                    }
-                                  ></i>
-                                </button>
+                          <span>
+                            <i className="fa-solid fa-location-dot"></i>
+                            Pune, Maharashtra
+                          </span>
 
-                                <a
-                                  href="listing-details.html"
-                                  className="btn btn-order"
-                                >
-                                  Book Now
-                                </a>
-
-                              </div>
-                            </div>
-
-                            {/* Badge */}
-                            {bike.badge && (
-                              <div className="feature-text">
-                                <span className={bike.badgeClass}>
-                                  {bike.badge}
-                                </span>
-                              </div>
-                            )}
-
-                          </div>
                         </div>
+
+                        <div className="ysc-ff-title-icon">
+                          <i className="fa-solid fa-car-side"></i>
+                        </div>
+
                       </div>
-                    </SwiperSlide>
-                  );
-                })}
 
-              </Swiper>
+                      <div className="ysc-ff-description">
+                        <p>{car.description}</p>
+                      </div>
 
-              {/* Main Slider Navigation */}
-              <div className="slider-nav">
-                <button type="button" className="slider-prev bike-prev">
-                  <i className="bx bx-chevron-left"></i>
-                </button>
+                      <div className="ysc-ff-details">
 
-                <button type="button" className="slider-next bike-next">
-                  <i className="bx bx-chevron-right"></i>
-                </button>
-              </div>
+                        {details.map((detail, detailIndex) => (
+                          <div
+                            className="ysc-ff-detail"
+                            key={detailIndex}
+                          >
 
-            </div>
+                            <div className="ysc-ff-detail-icon">
+                              <i className={detail.icon}></i>
+                            </div>
 
-            {/* View All */}
-            <div
-              className="view-all-btn text-center aos"
-              data-aos="fade-down"
+                            <div className="ysc-ff-detail-text">
+                              <span>{detail.label}</span>
+                              <strong>{detail.value}</strong>
+                            </div>
+
+                          </div>
+                        ))}
+
+                      </div>
+
+                      <div className="ysc-ff-service-tags">
+
+                        <span>
+                          <i className="fa-solid fa-check"></i>
+                          Outstation
+                        </span>
+
+                        <span>
+                          <i className="fa-solid fa-check"></i>
+                          Round Trip
+                        </span>
+
+                        <span>
+                          <i className="fa-solid fa-check"></i>
+                          Cab Rental
+                        </span>
+
+                      </div>
+
+                      <div className="ysc-ff-card-footer">
+
+                        <div className="ysc-ff-price">
+
+                          <span className="ysc-ff-price-label">
+                            {car.price
+                              ? "Starting From"
+                              : "Rental Charges"}
+                          </span>
+
+                          <h4>
+                            {car.price ? (
+                              <>
+                                ₹{car.price}
+                                <small> / km</small>
+                              </>
+                            ) : (
+                              <span className="ysc-ff-on-request">
+                                On Request
+                              </span>
+                            )}
+                          </h4>
+
+                        </div>
+
+                        <a
+                          href={getWhatsAppLink(car)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="ysc-ff-book-btn"
+                        >
+                          <i className="fa-brands fa-whatsapp"></i>
+                          Book Now
+                        </a>
+
+                      </div>
+
+                    </div>
+
+                    <div className="ysc-ff-brand-footer">
+
+                      <span>
+                        <i className="fa-solid fa-route"></i>
+                        Yatra Setu Cabs
+                      </span>
+
+                      <a href="tel:+917414947373">
+                        <i className="fa-solid fa-phone"></i>
+                        Call Us
+                      </a>
+
+                    </div>
+
+                  </article>
+
+                </SwiperSlide>
+              );
+            })}
+
+          </Swiper>
+
+          <div className="ysc-ff-navigation">
+
+            <button
+              type="button"
+              className="ysc-ff-prev"
+              aria-label="Previous vehicle"
+              onClick={() => swiperRef.current?.slidePrev()}
             >
-              <a href="listing-grid.html" className="btn btn-secondary">
-                View all Bikes
-              </a>
-            </div>
+              <i className="fa-solid fa-chevron-left"></i>
+            </button>
+
+            <button
+              type="button"
+              className="ysc-ff-next"
+              aria-label="Next vehicle"
+              onClick={() => swiperRef.current?.slideNext()}
+            >
+              <i className="fa-solid fa-chevron-right"></i>
+            </button>
 
           </div>
+
         </div>
+
+        <div className="ysc-ff-rate-note">
+
+          <i className="fa-solid fa-circle-info"></i>
+
+          <p>
+            Vehicle availability, seating configurations and luggage
+            capacity may vary. Outstation rates are indicative.
+            Minimum kilometre requirements, tolls, parking and
+            applicable driver charges may be additional.
+          </p>
+
+        </div>
+
+        <div className="ysc-ff-bottom">
+
+          <a
+            href="/our-fleet"
+            className="ysc-ff-view-all"
+          >
+            <i className="fa-solid fa-car-side"></i>
+            Explore All Vehicles
+            <i className="fa-solid fa-arrow-right"></i>
+          </a>
+
+        </div>
+
       </div>
 
-      {/* Background Images */}
-      <div className="feature-bg">
-        <img
-          src="assets/img/bg/destination-bg-01.png"
-          className="img-fluid shape-01"
-          alt="background"
-        />
-
-        <img
-          src="assets/img/bg/feature-bg.png"
-          className="img-fluid shape-02"
-          alt="background"
-        />
-      </div>
     </section>
   );
 };

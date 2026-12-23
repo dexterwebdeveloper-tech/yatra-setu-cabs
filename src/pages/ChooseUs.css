@@ -1,0 +1,782 @@
+/* ==========================================
+   YATRA SETU CABS - WHY CHOOSE US
+========================================== */
+
+.ysc-choose-section {
+    --ys-brown: #482014;
+    --ys-orange: #f7941d;
+    --ys-navy: #092d46;
+    --ys-gold: #ffb347;
+    --ys-cream: #fff3e5;
+
+    position: relative;
+    padding: 5px 0 !important;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(247, 148, 29, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff3e5,
+            #ffffff,
+            #fff8ef
+        ) !important;
+}
+
+.ysc-choose-section * {
+    box-sizing: border-box;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.ysc-choose-section .ysc-choose-heading {
+    text-align: left !important;
+    margin-bottom: 28px !important;
+}
+
+.ysc-choose-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 9px 15px;
+    margin-bottom: 15px;
+
+    background: #ffe5c4;
+    color: #934306;
+
+    border: 1px solid #efc897;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ysc-choose-section .ysc-choose-heading h2 {
+    color: #482014 !important;
+
+    font-size: clamp(28px, 3.5vw, 42px) !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+
+    margin: 0 0 15px !important;
+}
+
+.ysc-choose-section .ysc-choose-heading h2 span {
+    color: #b65c09 !important;
+}
+
+.ysc-choose-section .ysc-choose-heading p {
+    color: #795b49 !important;
+
+    font-size: 14px !important;
+    line-height: 1.85 !important;
+
+    margin: 0 !important;
+}
+
+.ysc-choose-heading-line {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    margin-bottom: 16px;
+}
+
+.ysc-choose-heading-line span {
+    height: 4px;
+    border-radius: 10px;
+}
+
+.ysc-choose-heading-line span:nth-child(1) {
+    width: 25px;
+    background: #482014;
+}
+
+.ysc-choose-heading-line span:nth-child(2) {
+    width: 50px;
+    background: #f7941d;
+}
+
+.ysc-choose-heading-line span:nth-child(3) {
+    width: 25px;
+    background: #092d46;
+}
+
+/* ==========================================
+   FEATURE COLOUR THEMES
+========================================== */
+
+.ysc-choose-brown {
+    --choose-color: #482014;
+    --choose-gradient: linear-gradient(
+        135deg,
+        #754129,
+        #482014
+    );
+    --choose-light: #f8ede5;
+    --choose-icon-color: #ffffff;
+    --choose-accent: #482014;
+}
+
+.ysc-choose-orange {
+    --choose-color: #934306;
+    --choose-gradient: linear-gradient(
+        135deg,
+        #ffb347,
+        #f7941d
+    );
+    --choose-light: #fff0dc;
+    --choose-icon-color: #482014;
+    --choose-accent: #f7941d;
+}
+
+.ysc-choose-navy {
+    --choose-color: #092d46;
+    --choose-gradient: linear-gradient(
+        135deg,
+        #205674,
+        #092d46
+    );
+    --choose-light: #eaf2f7;
+    --choose-icon-color: #ffffff;
+    --choose-accent: #092d46;
+}
+
+/* ==========================================
+   FEATURE CARDS
+========================================== */
+
+.ysc-choose-section .ysc-choose-card {
+    position: relative;
+    isolation: isolate;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    width: 100% !important;
+    min-width: 0;
+    height: 100%;
+
+    padding: 19px !important;
+
+    background: #ffffff !important;
+
+    border: 1px solid #ead8c5 !important;
+    border-left: 4px solid var(--choose-accent) !important;
+    border-radius: 7px 16px 16px 7px !important;
+
+    box-shadow: 0 5px 18px rgba(72, 32, 20, 0.07);
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        background 0.3s ease;
+}
+
+.ysc-choose-card::before {
+    content: "";
+
+    position: absolute;
+    right: -35px;
+    top: -35px;
+
+    width: 120px;
+    height: 120px;
+
+    background: var(--choose-light);
+
+    border-radius: 50%;
+
+    z-index: -1;
+    pointer-events: none;
+}
+
+.ysc-choose-section .ysc-choose-card:hover {
+    background: var(--choose-light) !important;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 12px 25px rgba(72, 32, 20, 0.13);
+}
+
+/* CARD TOP */
+
+.ysc-choose-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+/* FONT AWESOME ICON */
+
+.ysc-choose-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 55px;
+    height: 55px;
+
+    background: var(--choose-gradient);
+    color: var(--choose-icon-color);
+
+    border-radius: 13px 13px 13px 4px;
+
+    box-shadow: 0 4px 12px rgba(72, 32, 20, 0.12);
+
+    transition: transform 0.3s ease;
+}
+
+.ysc-choose-icon i {
+    color: inherit !important;
+    font-size: 24px !important;
+    line-height: 1 !important;
+}
+
+.ysc-choose-card:hover .ysc-choose-icon {
+    transform: rotate(-7deg) scale(1.07);
+}
+
+/* FEATURE NUMBER */
+
+.ysc-choose-number {
+    color: var(--choose-color);
+
+    font-size: 29px;
+    font-weight: 900;
+
+    opacity: 0.25;
+}
+
+/* FEATURE CONTENT */
+
+.ysc-choose-section .ysc-choose-card h3 {
+    color: var(--choose-color) !important;
+
+    font-size: 18px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    margin: 0 0 10px !important;
+}
+
+.ysc-choose-card-line {
+    width: 35px;
+    height: 3px;
+
+    margin-bottom: 11px;
+
+    background: var(--choose-gradient);
+
+    border-radius: 10px;
+
+    transition: width 0.3s ease;
+}
+
+.ysc-choose-card:hover .ysc-choose-card-line {
+    width: 65px;
+}
+
+.ysc-choose-section .ysc-choose-card p {
+    color: #795b49 !important;
+
+    font-size: 13px !important;
+    font-weight: 400 !important;
+    line-height: 1.8 !important;
+
+    margin: 0 !important;
+}
+
+/* ==========================================
+   RIGHT SIDE IMAGE CARD
+========================================== */
+
+.ysc-choose-image-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+    height: 100%;
+
+    background: linear-gradient(
+        145deg,
+        #754129,
+        #482014 55%,
+        #35160d
+    );
+
+    border: 1px solid #754129;
+    border-top: 5px solid #f7941d;
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(72, 32, 20, 0.18);
+
+    overflow: hidden;
+}
+
+/* IMAGE CARD HEADING */
+
+.ysc-choose-image-heading {
+    padding: 28px 25px 20px;
+}
+
+.ysc-choose-image-heading > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #ffb347;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 13px;
+}
+
+.ysc-choose-section .ysc-choose-image-heading h3 {
+    color: #ffffff !important;
+
+    font-size: clamp(25px, 3vw, 36px) !important;
+    font-weight: 800 !important;
+    line-height: 1.3 !important;
+
+    margin: 0 0 12px !important;
+}
+
+.ysc-choose-image-heading h3 strong {
+    display: block;
+    color: #ffb347 !important;
+}
+
+.ysc-choose-section .ysc-choose-image-heading p {
+    color: #ffe1bd !important;
+
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+
+    margin: 0 !important;
+}
+
+/* ==========================================
+   SINGLE VEHICLE IMAGE
+========================================== */
+
+.ysc-choose-image-wrap {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 1;
+
+    min-height: 280px;
+
+    padding: 12px;
+
+    background: radial-gradient(
+        ellipse at center,
+        rgba(255, 179, 71, 0.20),
+        transparent 70%
+    );
+
+    overflow: hidden;
+}
+
+.ysc-choose-section .ysc-choose-image-wrap img {
+    display: block !important;
+
+    width: 100% !important;
+    height: auto !important;
+    max-height: 480px !important;
+
+    object-fit: contain !important;
+
+    transition: transform 0.45s ease;
+}
+
+.ysc-choose-image-card:hover .ysc-choose-image-wrap img {
+    transform: scale(1.035);
+}
+
+/* ==========================================
+   IMAGE TRAVEL HIGHLIGHTS
+========================================== */
+
+.ysc-choose-image-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 9px;
+
+    padding: 15px 20px 20px;
+}
+
+.ysc-choose-image-highlights > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 85px;
+
+    padding: 12px 7px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 10px;
+
+    text-align: center;
+}
+
+.ysc-choose-image-highlights i {
+    color: #ffb347 !important;
+    font-size: 23px !important;
+}
+
+.ysc-choose-image-highlights span {
+    color: #ffffff;
+
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* ==========================================
+   BOOKING FOOTER
+========================================== */
+
+.ysc-choose-image-footer {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+
+    padding: 22px;
+
+    background: linear-gradient(
+        135deg,
+        #ffb347,
+        #f7941d
+    );
+
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ysc-choose-support {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.ysc-choose-support-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 48px;
+
+    width: 48px;
+    height: 48px;
+
+    background: #482014;
+    color: #ffffff;
+
+    border-radius: 12px;
+
+    font-size: 21px;
+}
+
+.ysc-choose-support small {
+    display: block;
+
+    color: #482014;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    margin-bottom: 3px;
+}
+
+.ysc-choose-section .ysc-choose-support a {
+    display: block;
+
+    color: #482014 !important;
+
+    font-size: clamp(20px, 2.5vw, 27px) !important;
+    font-weight: 900 !important;
+    line-height: 1.4 !important;
+
+    text-decoration: none !important;
+}
+
+/* WHATSAPP BUTTON */
+
+.ysc-choose-section .ysc-choose-whatsapp {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    gap: 10px;
+
+    width: 100% !important;
+    min-height: 48px;
+
+    padding: 13px 16px !important;
+
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border: none !important;
+    border-radius: 10px !important;
+
+    font-size: 14px !important;
+    font-weight: 800 !important;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.ysc-choose-whatsapp .fa-whatsapp {
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.ysc-choose-whatsapp .fa-arrow-right-long {
+    margin-left: auto;
+    color: #ffb347;
+    font-size: 14px;
+}
+
+.ysc-choose-section .ysc-choose-whatsapp:hover {
+    background: #128c4a !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   TABLET VIEW
+========================================== */
+
+@media (max-width: 991px) {
+
+    .ysc-choose-section {
+        padding: 45px 0 !important;
+    }
+
+    .ysc-choose-section .ysc-choose-heading {
+        text-align: center !important;
+    }
+
+    .ysc-choose-heading-line {
+        justify-content: center;
+    }
+
+    .ysc-choose-section .ysc-choose-card {
+        padding: 18px !important;
+    }
+
+    .ysc-choose-image-heading {
+        text-align: center;
+    }
+
+    .ysc-choose-image-heading h3 strong {
+        display: inline;
+    }
+
+    .ysc-choose-image-wrap {
+        min-height: 250px;
+    }
+
+    .ysc-choose-section .ysc-choose-image-wrap img {
+        max-height: 350px !important;
+    }
+
+    .ysc-choose-image-footer {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .ysc-choose-section .ysc-choose-whatsapp {
+        width: auto !important;
+    }
+
+}
+
+/* ==========================================
+   MOBILE VIEW
+========================================== */
+
+@media (max-width: 767px) {
+
+    .ysc-choose-section {
+        padding: 30px 0 !important;
+    }
+
+    .ysc-choose-section .ysc-choose-heading {
+        margin-bottom: 23px !important;
+    }
+
+    .ysc-choose-section .ysc-choose-heading h2 {
+        font-size: 28px !important;
+    }
+
+    .ysc-choose-section .ysc-choose-heading p {
+        font-size: 13px !important;
+        line-height: 1.8 !important;
+    }
+
+    .ysc-choose-subtitle {
+        font-size: 10px;
+        padding: 8px 12px;
+    }
+
+    .ysc-choose-section .ysc-choose-card {
+        padding: 16px !important;
+        border-radius: 7px 12px 12px 7px !important;
+    }
+
+    .ysc-choose-card-top {
+        margin-bottom: 12px;
+    }
+
+    .ysc-choose-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 10px;
+    }
+
+    .ysc-choose-icon i {
+        font-size: 21px !important;
+    }
+
+    .ysc-choose-number {
+        font-size: 25px;
+    }
+
+    .ysc-choose-section .ysc-choose-card h3 {
+        font-size: 18px !important;
+    }
+
+    .ysc-choose-section .ysc-choose-card p {
+        font-size: 13px !important;
+    }
+
+    .ysc-choose-image-card {
+        border-radius: 14px;
+    }
+
+    .ysc-choose-image-heading {
+        padding: 22px 16px 15px;
+    }
+
+    .ysc-choose-section .ysc-choose-image-heading h3 {
+        font-size: 27px !important;
+    }
+
+    .ysc-choose-image-wrap {
+        min-height: 210px;
+        padding: 10px;
+    }
+
+    .ysc-choose-section .ysc-choose-image-wrap img {
+        max-height: 320px !important;
+    }
+
+    .ysc-choose-image-highlights {
+        gap: 7px;
+        padding: 12px;
+    }
+
+    .ysc-choose-image-highlights > div {
+        min-height: 80px;
+        padding: 10px 5px;
+    }
+
+    .ysc-choose-image-highlights i {
+        font-size: 20px !important;
+    }
+
+    .ysc-choose-image-highlights span {
+        font-size: 10px;
+    }
+
+    .ysc-choose-image-footer {
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 17px;
+        gap: 14px;
+    }
+
+    .ysc-choose-section .ysc-choose-whatsapp {
+        width: 100% !important;
+    }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 360px) {
+
+    .ysc-choose-section .ysc-choose-heading h2 {
+        font-size: 25px !important;
+    }
+
+    .ysc-choose-image-highlights {
+        gap: 5px;
+        padding: 9px;
+    }
+
+    .ysc-choose-image-highlights span {
+        font-size: 9px;
+    }
+
+    .ysc-choose-section .ysc-choose-support a {
+        font-size: 20px !important;
+    }
+
+}
+
+/* ACCESSIBILITY */
+
+.ysc-choose-section a:focus-visible {
+    outline: 3px solid #092d46 !important;
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ysc-choose-section *,
+    .ysc-choose-section *::before,
+    .ysc-choose-section *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}

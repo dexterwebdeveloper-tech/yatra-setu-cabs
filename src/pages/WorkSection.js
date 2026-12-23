@@ -1,203 +1,346 @@
-
 import React from "react";
 
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay } from "swiper/modules";
+import { Autoplay, Pagination } from "swiper/modules";
 
 import "swiper/css";
+import "swiper/css/pagination";
+import "./WorkSection.css";
+
+const workSteps = [
+  {
+    number: "01",
+    icon: "fa-solid fa-map-location-dot",
+    title: "Plan Your Journey",
+    description:
+      "Select your pickup location, destination, travel date and time. Plan your local ride, airport transfer, outstation trip or family vacation according to your requirements.",
+    theme: "brown",
+  },
+  {
+    number: "02",
+    icon: "fa-solid fa-calendar-check",
+    title: "Reserve Your Cab",
+    description:
+      "Choose your preferred sedan, SUV or premium cab. Connect with Yatra Setu Cabs to check vehicle availability, receive a quotation and confirm your booking.",
+    theme: "orange",
+  },
+  {
+    number: "03",
+    icon: "fa-solid fa-car-side",
+    title: "Enjoy Your Ride",
+    description:
+      "Get ready for a comfortable journey with a professional driver. Relax and enjoy your travel experience while we take care of your transportation requirements.",
+    theme: "navy",
+  },
+];
+
+const travelServices = [
+  {
+    id: 1,
+    icon: "fa-solid fa-plane-departure",
+    title: "Airport Transfers",
+    subtitle: "Pickup & Drop",
+    theme: "brown",
+  },
+  {
+    id: 2,
+    icon: "fa-solid fa-route",
+    title: "Outstation Cabs",
+    subtitle: "Explore New Cities",
+    theme: "orange",
+  },
+  {
+    id: 3,
+    icon: "fa-solid fa-briefcase",
+    title: "Corporate Travel",
+    subtitle: "Business Journeys",
+    theme: "navy",
+  },
+  {
+    id: 4,
+    icon: "fa-solid fa-people-group",
+    title: "Family Tours",
+    subtitle: "Memorable Holidays",
+    theme: "brown",
+  },
+  {
+    id: 5,
+    icon: "fa-solid fa-place-of-worship",
+    title: "Darshan Trips",
+    subtitle: "Spiritual Journeys",
+    theme: "orange",
+  },
+  {
+    id: 6,
+    icon: "fa-solid fa-right-left",
+    title: "One Way Cabs",
+    subtitle: "Convenient Transfers",
+    theme: "navy",
+  },
+  {
+    id: 7,
+    icon: "fa-solid fa-arrows-rotate",
+    title: "Round Trip Cabs",
+    subtitle: "Flexible Travel",
+    theme: "brown",
+  },
+  {
+    id: 8,
+    icon: "fa-solid fa-map-location-dot",
+    title: "Pan India Travel",
+    subtitle: "Connected Destinations",
+    theme: "orange",
+  },
+];
 
 const WorkSection = () => {
-  // How it works data
-  const workSteps = [
-    {
-      number: "01",
-      icon: "bx bxs-been-here",
-      title: "Select Pickup/ Delivery Date & Location",
-      description:
-        "Determine the date & location for your Bike rental. Consider factors such as your travel itinerary, pickup/drop-off locations.",
-      iconClass: "",
-    },
-    {
-      number: "02",
-      icon: "bx bx-current-location",
-      title: "Reserve your Bike",
-      description:
-        "Check the availability of your desired vehicle type for your chosen dates and location. Ensure that the rental rates.",
-      iconClass: "bg-secondary1",
-    },
-    {
-      number: "03",
-      icon: "bx bx-like",
-      title: "Enjoy Your Ride",
-      description:
-        "Check the availability of your desired vehicle type for your chosen dates and location. Ensure that the rental rates.",
-      iconClass: "",
-    },
-  ];
-
-  // Brand images
-  const brands = [
-    "brand-01.svg",
-    "brand-02.svg",
-    "brand-03.svg",
-    "brand-04.svg",
-    "brand-05.svg",
-    "brand-06.svg",
-    "brand-07.svg",
-    "brand-04.svg",
-  ];
-
   return (
-    <section className="section work-section">
-
-      {/* Background Images */}
-      <div className="work-bg">
-        <img
-          src="assets/img/bg/ban-bg-01.png"
-          className="shape-01 img-fluid"
-          alt="background"
-        />
-
-        <img
-          src="assets/img/bg/ban-bg-03.png"
-          className="shape-02 img-fluid"
-          alt="background"
-        />
-      </div>
+    <section className="section ysc-work-section">
 
       <div className="container">
 
         {/* Section Heading */}
-        <div className="row">
-          <div className="col-lg-12">
+        <div
+          className="ysc-process-heading"
+          data-aos="fade-down"
+        >
 
-            <div
-              className="section-heading heading-three"
-              data-aos="fade-down"
-            >
-              <h2>
-                How Dreams rent <span>Works</span>
-              </h2>
+          <span className="ysc-process-eyebrow">
+            <i className="fa-solid fa-route"></i>
+            SIMPLE · CONVENIENT · COMFORTABLE
+          </span>
 
-              <p>
-                Here's a basic outline of how our bike rental typically Works
-              </p>
-            </div>
+          <h2>
+            How <span>Yatra Setu Cabs</span> Works
+          </h2>
 
+          <div className="ysc-process-heading-line">
+            <span></span>
+            <span></span>
+            <span></span>
           </div>
+
+          <p>
+            Booking a cab with Yatra Setu Cabs is simple
+            and convenient. Follow these three easy steps
+            to plan your journey, reserve your preferred
+            vehicle and enjoy a comfortable travel experience.
+          </p>
+
         </div>
 
-        {/* Work Steps */}
-        <div className="work-wrapper">
-          <div className="row justify-content-center">
+        {/* Booking Process */}
+        <div className="row g-4 justify-content-center">
 
-            {workSteps.map((step, index) => (
-              <div
-                className="col-lg-4 col-md-6 col-12 d-flex"
-                data-aos="fade-down"
-                key={index}
+          {workSteps.map((step, index) => (
+            <div
+              className="col-12 col-md-6 col-lg-4 d-flex"
+              data-aos="fade-up"
+              data-aos-delay={index * 100}
+              key={step.number}
+            >
+
+              <article
+                className={`ysc-process-card ysc-process-${step.theme}`}
               >
-                <div className="work-card flex-fill">
 
-                  <div className="work-head">
+                {/* Coloured Card Header */}
+                <div className="ysc-process-card-header">
 
-                    <span className="num-icon">
-                      {step.number}
-                    </span>
+                  <span className="ysc-process-step">
+                    STEP {step.number}
+                  </span>
 
-                    <div className={`work-icon ${step.iconClass}`}>
-                      <i className={step.icon}></i>
-                    </div>
+                  <span className="ysc-process-large-number">
+                    {step.number}
+                  </span>
 
-                  </div>
+                  <div className="ysc-process-icon">
 
-                  <div className="work-content">
-
-                    <h5>{step.title}</h5>
-
-                    <p>{step.description}</p>
+                    <i
+                      className={step.icon}
+                      aria-hidden="true"
+                    ></i>
 
                   </div>
 
                 </div>
-              </div>
-            ))}
 
-          </div>
-        </div>
+                {/* Card Content */}
+                <div className="ysc-process-card-content">
 
-        {/* Brand Slider */}
-        <div className="row">
-          <div className="col-md-12">
+                  <h3>{step.title}</h3>
 
-            <div className="brand-sec">
+                  <div className="ysc-process-card-line"></div>
 
-              <div
-                className="section-heading heading-three"
-                data-aos="fade-down"
-              >
-                <p>
-                  Bikes from popular Brands around the world
-                </p>
-              </div>
+                  <p>{step.description}</p>
 
-              <Swiper
-                modules={[Autoplay]}
-                spaceBetween={30}
-                slidesPerView={6}
-                loop={true}
-                autoplay={{
-                  delay: 2000,
-                  disableOnInteraction: false,
-                  pauseOnMouseEnter: true,
-                }}
-                speed={800}
-                breakpoints={{
-                  0: {
-                    slidesPerView: 2,
-                    spaceBetween: 15,
-                  },
-                  576: {
-                    slidesPerView: 3,
-                    spaceBetween: 20,
-                  },
-                  768: {
-                    slidesPerView: 4,
-                    spaceBetween: 25,
-                  },
-                  992: {
-                    slidesPerView: 5,
-                    spaceBetween: 30,
-                  },
-                  1200: {
-                    slidesPerView: 6,
-                    spaceBetween: 30,
-                  },
-                }}
-                className="brand-slider"
-              >
+                </div>
 
-                {brands.map((brand, index) => (
-                  <SwiperSlide key={index}>
-                    <div className="brand-item">
-                      <img
-                        src={`assets/img/brand/${brand}`}
-                        className="img-fluid"
-                        alt={`Brand ${index + 1}`}
-                      />
-                    </div>
-                  </SwiperSlide>
-                ))}
+                {/* Card Footer */}
+                <div className="ysc-process-card-footer">
 
-              </Swiper>
+                  <i className="fa-solid fa-circle-check"></i>
+
+                  <span>Yatra Setu Cabs</span>
+
+                  <i className="fa-solid fa-arrow-right-long"></i>
+
+                </div>
+
+              </article>
 
             </div>
-          </div>
+          ))}
+
         </div>
 
-        {/* End Brand Slider */}
+        {/* Travel Services Slider */}
+        <div className="ysc-process-services">
+
+          <div
+            className="ysc-process-services-heading"
+            data-aos="fade-down"
+          >
+
+            <span>
+              <i className="fa-solid fa-car-side"></i>
+              EXPLORE OUR TRAVEL SERVICES
+            </span>
+
+            <h3>
+              Travel Solutions for Every Journey
+            </h3>
+
+            <p>
+              From local rides to long-distance journeys,
+              discover convenient travel options with
+              Yatra Setu Cabs.
+            </p>
+
+          </div>
+
+          <Swiper
+            modules={[Autoplay, Pagination]}
+            spaceBetween={20}
+            slidesPerView={6}
+            loop={true}
+            speed={800}
+            autoplay={{
+              delay: 2500,
+              disableOnInteraction: false,
+              pauseOnMouseEnter: true,
+            }}
+            pagination={{
+              clickable: true,
+            }}
+            breakpoints={{
+              0: {
+                slidesPerView: 2,
+                spaceBetween: 10,
+              },
+              576: {
+                slidesPerView: 3,
+                spaceBetween: 15,
+              },
+              768: {
+                slidesPerView: 4,
+                spaceBetween: 18,
+              },
+              992: {
+                slidesPerView: 5,
+                spaceBetween: 20,
+              },
+              1200: {
+                slidesPerView: 6,
+                spaceBetween: 20,
+              },
+            }}
+            className="ysc-process-slider"
+          >
+
+            {travelServices.map((service) => (
+              <SwiperSlide key={service.id}>
+
+                <div
+                  className={`ysc-process-service-card ysc-process-${service.theme}`}
+                >
+
+                  <div className="ysc-process-service-icon">
+
+                    <i
+                      className={service.icon}
+                      aria-hidden="true"
+                    ></i>
+
+                  </div>
+
+                  <h4>{service.title}</h4>
+
+                  <p>{service.subtitle}</p>
+
+                  <div className="ysc-process-service-line"></div>
+
+                </div>
+
+              </SwiperSlide>
+            ))}
+
+          </Swiper>
+
+        </div>
+
+        {/* Bottom Booking Banner */}
+        <div
+          className="ysc-process-bottom"
+          data-aos="fade-up"
+        >
+
+          <div className="ysc-process-bottom-info">
+
+            <div className="ysc-process-bottom-icon">
+              <i className="fa-solid fa-headset"></i>
+            </div>
+
+            <div>
+
+              <h3>Ready for Your Next Journey?</h3>
+
+              <p>
+                Connect with Yatra Setu Cabs and plan
+                your upcoming trip.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div className="ysc-process-actions">
+
+            <a
+              href="tel:+917414947373"
+              className="ysc-process-call"
+            >
+              <i className="fa-solid fa-phone-volume"></i>
+              Call Now
+            </a>
+
+            <a
+              href="https://wa.me/917414947373?text=Hello%20Yatra%20Setu%20Cabs%20Team%2C%20I%20want%20to%20book%20a%20cab%20for%20my%20upcoming%20journey."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="ysc-process-whatsapp"
+            >
+              <i className="fa-brands fa-whatsapp"></i>
+              Book Now
+            </a>
+
+          </div>
+
+        </div>
 
       </div>
+
     </section>
   );
 };

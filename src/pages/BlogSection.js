@@ -1,207 +1,198 @@
-
 import React from "react";
-
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, Navigation } from "swiper/modules";
-
-import "swiper/css";
-import "swiper/css/navigation";
+import { Link } from "react-router-dom";
+import "./BlogSection.css";
 
 const blogPosts = [
   {
     id: 1,
-    image: "assets/img/blog/blog-bike-01.jpg",
-    title: "Explore India with Yatra Setu Cabs",
+    image: "/images/keyword/129.jpg",
+    title: "Pune to Mumbai Cabs",
+    category: "Intercity Travel",
+    location: "Mumbai, Maharashtra",
+    icon: "fa-solid fa-city",
+    travelType: "One Way & Round Trip",
     description:
-      "Discover beautiful destinations across India with comfortable rides, experienced drivers and affordable cab services.",
-    date: "Apr 21, 2026",
-    link: "blog-details.html",
+      "Travel from Pune to Mumbai with Yatra Setu Cabs for business meetings, airport transfers, family visits and weekend trips. Enjoy convenient pickup, comfortable vehicles and flexible travel options.",
+    link: "/pune-to-mumbai-cabs",
   },
   {
     id: 2,
-    image: "assets/img/blog/blog-bike-02.jpg",
-    title: "Tips for a Comfortable Outstation Journey",
+    image: "/images/keyword/45.jpg",
+    title: " Pune to Matheran Cabs",
+    category: "Hill Station Escape",
+    location: "Matheran, Maharashtra",
+    icon: "fa-solid fa-mountain-sun",
+    travelType: "Family & Holiday Trips",
     description:
-      "Planning an outstation trip? Here are some useful tips to make your journey safe, comfortable and memorable.",
-    date: "Apr 27, 2026",
-    link: "blog-details.html",
+      "Discover the peaceful hills, scenic viewpoints and natural beauty of Matheran with Yatra Setu Cabs. Plan a refreshing outstation journey with convenient transfers to the permitted vehicle access point.",
+    link: "/pune-to-matheran-cabs",
   },
   {
     id: 3,
-    image: "assets/img/blog/blog-bike-03.jpg",
-    title: "Why Choose Yatra Setu Cabs for Your Travel?",
+    image: "/images/keyword/44.jpg",
+    title: " Pune to Lonavala Cab",
+    category: "Weekend Getaway",
+    location: "Lonavala, Maharashtra",
+    icon: "fa-solid fa-tree",
+    travelType: "Outstation & Sightseeing",
     description:
-      "Enjoy reliable cab booking, professional drivers and comfortable vehicles for your family and business trips.",
-    date: "May 02, 2026",
-    link: "blog-details.html",
-  },
-  {
-    id: 4,
-    image: "assets/img/blog/blog-bike-04.jpg",
-    title: "Top Tourist Places to Visit in Madhya Pradesh",
-    description:
-      "Explore Indore, Ujjain, Omkareshwar, Maheshwar and other beautiful destinations with Yatra Setu Cabs.",
-    date: "May 16, 2026",
-    link: "blog-details.html",
-  },
-  {
-    id: 5,
-    image: "assets/img/blog/blog-bike-05.jpg",
-    title: "Make Your Family Trip Special with Yatra Setu",
-    description:
-      "Travel together and create unforgettable memories with spacious vehicles and convenient cab booking.",
-    date: "May 25, 2026",
-    link: "blog-details.html",
+      "Enjoy a memorable journey from Pune to Lonavala with Yatra Setu Cabs. Explore beautiful waterfalls, green valleys, scenic viewpoints and popular attractions with comfortable outstation cab services.",
+    link: "/pune-to-lonavala-cab",
   },
 ];
 
 const BlogSection = () => {
   return (
-    <section className="blog-section bike-news">
+    <section className="ysc-blog-section">
       <div className="container">
 
-        {/* Section Heading */}
         <div
-          className="section-heading heading-three mx-auto"
+          className="ysc-blog-heading"
           data-aos="fade-down"
         >
+          <span className="ysc-blog-eyebrow">
+            <i className="fa-solid fa-compass"></i>
+            Discover • Explore • Travel
+          </span>
+
           <h2>
-            Travel News and Insights{" "}
-            <span>for You</span>
+            Travel Stories &{" "}
+            <span>Popular Destinations</span>
           </h2>
 
+          <div className="ysc-blog-heading-line">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
           <p>
-            Explore travel guides, useful tips and destination
-            insights with Yatra Setu Cabs.
+            Discover exciting destinations, scenic road trips
+            and memorable travel experiences with Yatra Setu Cabs.
+            Find inspiration for your next journey.
           </p>
         </div>
 
-        {/* Blog Slider */}
-        <div className="row">
-          <div className="col-lg-12">
+        <div className="row g-4 ysc-blog-grid">
 
-            <div className="position-relative nav-center">
+          {blogPosts.map((post, index) => (
+            <div
+              className="col-12 col-md-6 col-lg-4"
+              key={post.id}
+              data-aos="fade-up"
+              data-aos-delay={index * 100}
+            >
 
-              <Swiper
-                modules={[Autoplay, Navigation]}
-                spaceBetween={24}
-                slidesPerView={3}
-                loop={true}
-                speed={800}
-                autoplay={{
-                  delay: 3000,
-                  disableOnInteraction: false,
-                  pauseOnMouseEnter: true,
-                }}
-                navigation={{
-                  prevEl: ".blog-prev",
-                  nextEl: ".blog-next",
-                }}
-                breakpoints={{
-                  320: {
-                    slidesPerView: 1,
-                  },
-                  576: {
-                    slidesPerView: 2,
-                  },
-                  992: {
-                    slidesPerView: 3,
-                  },
-                }}
-                className="blog-slider"
+              <article
+                className={`ysc-blog-card ysc-blog-theme-${index + 1}`}
               >
 
-                {blogPosts.map((post) => (
-                  <SwiperSlide key={post.id}>
+                <div className="ysc-blog-image">
 
-                    <div className="blog grid-blog">
+                  <Link
+                    to={post.link}
+                    aria-label={post.title}
+                  >
+                    <img
+                      src={post.image}
+                      alt={post.title}
+                      loading="lazy"
+                    />
+                  </Link>
 
-                      {/* Blog Image */}
-                      <div className="blog-image">
-                        <a href={post.link}>
-                          <img
-                            className="img-fluid"
-                            src={post.image}
-                            alt={post.title}
-                          />
-                        </a>
-                      </div>
+                  <div className="ysc-blog-overlay"></div>
 
-                      {/* Blog Content */}
-                      <div className="blog-content">
+                  <span className="ysc-blog-category">
+                    <i className={post.icon}></i>
+                    {post.category}
+                  </span>
 
-                        <h3 className="blog-title">
-                          <a href={post.link}>
-                            {post.title}
-                          </a>
-                        </h3>
+                  <span className="ysc-blog-number">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
 
-                        <p className="blog-description">
-                          {post.description}
-                        </p>
+                  <div className="ysc-blog-image-caption">
+                    <i className="fa-solid fa-location-dot"></i>
+                    {post.location}
+                  </div>
 
-                        {/* Blog Footer */}
-                        <div className="blog-footer">
+                </div>
 
-                          <p>
-                            <i className="bx bx-calendar"></i>
-                            {post.date}
-                          </p>
+                <div className="ysc-blog-content">
 
-                          <a
-                            href={post.link}
-                            className="read-more"
-                          >
-                            Read More
-                            <i className="bx bx-right-arrow-alt"></i>
-                          </a>
+                  <div className="ysc-blog-travel-type">
+                    <i className="fa-solid fa-route"></i>
+                    <span>{post.travelType}</span>
+                  </div>
 
-                        </div>
+                  <h3 className="ysc-blog-title">
+                    <Link to={post.link}>
+                      {post.title}
+                    </Link>
+                  </h3>
 
-                      </div>
+                  <div className="ysc-blog-title-line">
+                    <span></span>
+                    <span></span>
+                  </div>
+
+                  <p className="ysc-blog-description">
+                    {post.description}
+                  </p>
+
+                  <div className="ysc-blog-footer">
+
+                    <div className="ysc-blog-brand">
+                      <i className="fa-solid fa-car-side"></i>
+                      <span>Yatra Setu Cabs</span>
                     </div>
 
-                  </SwiperSlide>
-                ))}
+                    <Link
+                      to={post.link}
+                      className="ysc-blog-read-more"
+                      aria-label={`Read more about ${post.title}`}
+                    >
+                      <span>Read More</span>
 
-              </Swiper>
+                      <span className="ysc-blog-arrow">
+                        <i className="fa-solid fa-arrow-right"></i>
+                      </span>
+                    </Link>
 
-              {/* Slider Navigation */}
-              <div className="slider-nav">
+                  </div>
 
-                <button
-                  type="button"
-                  className="slider-prev blog-prev"
-                  aria-label="Previous blogs"
-                >
-                  <i className="fa-solid fa-chevron-left"></i>
-                </button>
+                </div>
 
-                <button
-                  type="button"
-                  className="slider-next blog-next"
-                  aria-label="Next blogs"
-                >
-                  <i className="fa-solid fa-chevron-right"></i>
-                </button>
-
-              </div>
+              </article>
 
             </div>
-          </div>
+          ))}
+
         </div>
 
-        {/* View All Button */}
-        <div
-          className="view-all-btn text-center"
-          data-aos="fade-down"
-        >
-          <a
-            href="blog-details.html"
-            className="btn btn-secondary"
+        <div className="ysc-blog-bottom">
+
+          <div className="ysc-blog-bottom-icon">
+            <i className="fa-solid fa-map-location-dot"></i>
+          </div>
+
+          <div className="ysc-blog-bottom-content">
+            <h4>Your Next Adventure Awaits!</h4>
+
+            <p>
+              Explore more destinations and plan your next
+              journey with Yatra Setu Cabs.
+            </p>
+          </div>
+
+          <Link
+            to="/OurNetwork"
+            className="ysc-blog-explore-btn"
           >
-            View All Blogs
-          </a>
+            Explore More Destinations
+            <i className="fa-solid fa-arrow-right"></i>
+          </Link>
+
         </div>
 
       </div>

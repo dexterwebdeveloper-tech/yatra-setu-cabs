@@ -1,323 +1,3 @@
-// import React, { useState, useEffect } from "react";
-// import { Navbar, Nav, NavDropdown, Container } from "react-bootstrap";
-// import { Link, useLocation } from "react-router-dom";
-
-// const Header = () => {
-//   const [isNavOpen, setIsNavOpen] = useState(false);
-//   const [isSearchOpen] = useState(false);
-
-//   const location = useLocation();
-
-//   // Close mobile menu whenever route changes
-//   useEffect(() => {
-//     setIsNavOpen(false);
-//   }, [location]);
-
-//   const closeMenu = () => {
-//     setIsNavOpen(false);
-//   };
-
-//   return (
-//     <header>
-//       {/* Header Top */}
-//       <div className="header-top bgg-darkk pt-md-2">
-//         <div className="container">
-//           <div className="row justify-content-center justify-content-xl-between align-items-center">
-//             <div className="col-auto">
-//               <div className="header-top-contact">
-//                 <ul className="anchor d-md-flex align-items-center">
-                 
-
-//                    <li className="px-md-5 fw-bold">
-//                     <a
-//                       className="text-white"
-//                       href="tel:+917414947373"
-//                     >
-//                       <i className="fas fa-phone-volume text-white"></i>{" "}
-//                       +91 7414947373
-
-//                     </a>
-//                   </li>
-                  
-
-//                    {/* <li className="px-md-5 fw-bold">
-//                     <a
-//                       className="text-white"
-//                       href="tel:+918169411406"
-//                     >
-//                       <i className="fas fa-phone-volume text-white"></i>{" "}
-//                       +91 8169411406
-
-//                     </a>
-//                   </li> */}
-
-//                   <li className="px-md-5">
-//                     <a
-//                       className="text-white"
-//                       href="mailto:booking@yatrasetucabs.com"
-//                     >
-//                       <i className="far fa-envelope text-white"></i>
-//                       <span className="text-white fw-bold">
-//                         {" "}
-//                         booking@yatrasetucabs.com
-//                       </span>
-//                     </a>
-//                   </li>
-
-//                   <li className="d-flex gap-3">
-//                     <a
-//                       href="https://www.instagram.com/"
-//                       target="_blank"
-//                       rel="noreferrer"
-//                     >
-//                       <i className="fab fa-instagram text-white"></i>
-//                     </a>
-
-//                     <a
-//                       href="https://www.facebook.com/"
-//                       target="_blank"
-//                       rel="noreferrer"
-//                     >
-//                       <i className="fab fa-facebook-f text-white"></i>
-//                     </a>
-
-//                     <a
-//                       href="https://x.com/"
-//                       target="_blank"
-//                       rel="noreferrer"
-//                     >
-//                       <i className="fab fa-twitter text-white"></i>
-//                     </a>
-
-                   
-
-// <a
-//   href="https://www.pinterest.com/"
-//   target="_blank"
-//   rel="noreferrer"
-// >
-//    <i className="fab fa-pinterest-p text-white"></i>
-// </a>
-
-//                     <a
-//   href="https://www.youtube.com/"
-//   target="_blank"
-//   rel="noreferrer"
-// >
-//   <i className="fab fa-youtube text-white"></i>
-// </a>
-//                   </li>
-//                 </ul>
-//               </div>
-//             </div>
-//           </div>
-//         </div>
-//       </div>
-
-//       {/* Main Navigation */}
-//       <div className="main-navigation">
-//         <Navbar
-//           expand="lg"
-//           expanded={isNavOpen}
-//           onToggle={(expanded) => setIsNavOpen(expanded)}
-//         >
-//           <Container>
-//             <Link to="/" onClick={closeMenu}>
-//               <img
-//                 src="/images/logo.jpg"
-//                 className="logoo"
-//                 alt="logo"
-//               />
-//             </Link>
-
-          
-
-//             <Navbar.Toggle aria-controls="main_nav">
-//               <i className="fas fa-bars darkcolorr"></i>
-//             </Navbar.Toggle>
-
-//             <Navbar.Collapse id="main_nav">
-//               <Nav className="mx-auto">
-
-//                 <Nav.Link
-//                   as={Link}
-//                   to="/"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                   Home
-//                 </Nav.Link>
-
-//                 <NavDropdown
-//                   title="About Us"
-//                   id="about-us-dropdown"
-//                   className="fw-bold"
-//                 >
-//                   <NavDropdown.Item
-//                     as={Link}
-//                     to="/about-us"
-//                     onClick={closeMenu}
-//                   >
-//                     About Us
-//                   </NavDropdown.Item>
-
-//                   <NavDropdown.Item
-//                     as={Link}
-//                     to="/term-condition"
-//                     onClick={closeMenu}
-//                   >
-//                     Term & Condition
-//                   </NavDropdown.Item>
-
-//                   <NavDropdown.Item
-//                     as={Link}
-//                     to="/privacy-policy"
-//                     onClick={closeMenu}
-//                   >
-//                     Privacy Policy
-//                   </NavDropdown.Item>
-//                 </NavDropdown>
-
-//                 <Nav.Link
-//                   as={Link}
-//                   to="/services"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                   Services
-//                 </Nav.Link>
-
-//                 <Nav.Link
-//                   as={Link}
-//                   to="/our-fleet"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                   Our Fleet
-//                 </Nav.Link>
-
-//                 <Nav.Link
-//                   as={Link}
-//                   to="/packages"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                   Packages
-//                 </Nav.Link>
-
-
-
-//  <Nav.Link
-//                   as={Link}
-//                   to="/OurNetwork"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                   Our Network
-//                 </Nav.Link>
-   
-
-//                 <Nav.Link
-//                   as={Link}
-//                   to="/Online-Payment"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                  Online Payment
-//                 </Nav.Link>
-
-
-//                 <Nav.Link
-//                   as={Link}
-//                   to="/gallery"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                   Gallery
-//                 </Nav.Link>
-
-//                 <Nav.Link
-//                   as={Link}
-//                   to="/career"
-//                   className="fw-bold nav-item"
-//                   onClick={closeMenu}
-//                 >
-//                   Career
-//                 </Nav.Link>
-
-//                 <NavDropdown
-//                   title="Contact Us"
-//                   id="contact-dropdown"
-//                   className="fw-bold "
-//                 >
-//                   <NavDropdown.Item
-//                     as={Link}
-//                     to="/contact-us"
-//                     onClick={closeMenu}
-//                   >
-//                     Contact Us
-//                   </NavDropdown.Item>
-
-//  {/* <NavDropdown.Item
-//                     as={Link}
-//                     to="/career"
-//                     onClick={closeMenu}
-//                   >
-//                     Career
-//                   </NavDropdown.Item> */}
-//                   <NavDropdown.Item
-//                     as={Link}
-//                     to="/enquiry"
-//                     onClick={closeMenu}
-//                   >
-//                     Enquiry
-//                   </NavDropdown.Item>
-//                 </NavDropdown>
-
-//               </Nav>
-//             </Navbar.Collapse>
-//           </Container>
-//         </Navbar>
-//       </div>
-
-//       {/* Search Area */}
-//       {isSearchOpen && (
-//         <div className="search-area">
-//           <form action="#">
-//             <div className="form-group">
-//               <input
-//                 type="text"
-//                 className="form-control"
-//                 placeholder="Type Keyword..."
-//               />
-
-//               <button
-//                 type="submit"
-//                 className="search-icon-btn"
-//               >
-//                 <i className="far fa-search"></i>
-//               </button>
-//             </div>
-//           </form>
-//         </div>
-//       )}
-//     </header>
-//   );
-// };
-
-// export default Header;
-
-
-
-
-
-
-
-
-
-
-
-
 import React, { useState, useEffect } from "react";
 import {
   Navbar,
@@ -334,7 +14,7 @@ const PHONE = "+917414947373";
 const EMAIL = "booking@yatrasetucabs.com";
 
 const WHATSAPP_URL = `https://wa.me/917414947373?text=${encodeURIComponent(
-  "Hello National Travels Team,\n\nI am interested in booking a cab. Could you please share the available vehicles, seating capacity, rental pricing, and booking details?\n\nThank you!"
+  "Hello Yatra Setu Cabs Team,\n\nI am interested in booking a cab. Could you please share the available vehicles, seating capacity, rental pricing, and booking details?\n\nThank you!"
 )}`;
 
 const menuItems = [
@@ -381,10 +61,19 @@ const menuItems = [
     path: "/OurNetwork",
     icon: "fa-map-location-dot",
   },
-  {
-    title: "Online Payment",
-    path: "/Online-Payment",
-    icon: "fa-wallet",
+ {
+    title: " Airport Cabs ",
+    icon: "fa-headset",
+    children: [
+      {
+        title: "Mumbai Airport Cabs",
+        path: "/pune-to-mumbai-airport-cab",
+      },
+      {
+        title: "Navi Mumbai Airport Cab",
+        path: "/pune-to-navi-mumbai-airport-cab",
+      },
+    ],
   },
   {
     title: "Gallery",
@@ -505,17 +194,52 @@ const Header = () => {
                       </a>
                     </li>
 
-                    <li>
-                      <a
-                        href={WHATSAPP_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-white fw-bold"
-                      >
-                        <i className="fab fa-whatsapp me-2"></i>
-                        WhatsApp Booking
-                      </a>
-                    </li>
+                    <li className="d-flex gap-3 ysc-social-icons">
+  <a
+    href="https://www.instagram.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Instagram"
+  >
+    <i className="fab fa-instagram"></i>
+  </a>
+
+  <a
+    href="https://www.facebook.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Facebook"
+  >
+    <i className="fab fa-facebook-f"></i>
+  </a>
+
+  <a
+    href="https://x.com"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Twitter"
+  >
+    <i className="fab fa-twitter"></i>
+  </a>
+
+  <a
+    href="https://in.pinterest.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Pinterest"
+  >
+    <i className="fab fa-pinterest-p"></i>
+  </a>
+
+  <a
+    href="https://www.youtube.com/"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="YouTube"
+  >
+    <i className="fab fa-youtube"></i>
+  </a>
+</li>
 
                   </ul>
 
@@ -537,7 +261,7 @@ const Header = () => {
                 <img
                   src="/images/logo.jpg"
                   className="logoo"
-                  alt="National Travels"
+                  alt="Yatra Setu Cabs"
                 />
               </Link>
 
@@ -629,7 +353,7 @@ const Header = () => {
           >
             <img
               src="/images/logo.jpg"
-              alt="National Travels"
+              alt="Yatra Setu Cabs"
             />
           </Link>
 
@@ -638,7 +362,7 @@ const Header = () => {
             <a
               href={`tel:${PHONE}`}
               className="nt-mobile-call-icon"
-              aria-label="Call National Travels"
+              aria-label="Call Yatra Setu Cabs"
             >
               <i className="fa-solid fa-phone-volume"></i>
             </a>
@@ -690,7 +414,7 @@ const Header = () => {
           >
             <img
               src="/images/logo.jpg"
-              alt="National Travels"
+              alt="Yatra Setu Cabs"
             />
           </Link>
 
@@ -716,7 +440,7 @@ const Header = () => {
           <div className="nt-drawer-welcome">
 
             <span className="nt-drawer-welcome-subtitle">
-              WELCOME TO NATIONAL TRAVELS
+              WELCOME TO Yatra Setu Cabs
             </span>
 
             <h3 id="nt-mobile-drawer-title">
@@ -910,7 +634,7 @@ const Header = () => {
 
           <div className="nt-drawer-contact">
 
-            <h4>Connect With National Travels</h4>
+            <h4>Connect With Yatra Setu Cabs</h4>
 
             <a href={`tel:${PHONE}`}>
 

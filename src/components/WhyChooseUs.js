@@ -28,7 +28,7 @@ export default function WhyChooseUs() {
                 data-aos-delay="100"
               >
                 <p className="text-white">
-                  At National Travels, we are committed to providing
+                  At Yatra Setu Cabs, we are committed to providing
                   reliable and comfortable transportation services
                   for every journey. Whether you need local travel,
                   outstation trips, airport transfers, family
@@ -188,7 +188,7 @@ export default function WhyChooseUs() {
                   <figure>
                     <img
                       src="/images/car-image-1.png"
-                      alt="National Travels vehicle fleet"
+                      alt="Yatra Setu Cabs vehicle fleet"
                     />
                   </figure>
                 </div> */}
@@ -214,7 +214,7 @@ export default function WhyChooseUs() {
                 <figure>
                   <img
                     src="/images/users3.png"
-                    alt="National Travels customers"
+                    alt="Yatra Setu Cabs customers"
                   />
                 </figure>
               </div>

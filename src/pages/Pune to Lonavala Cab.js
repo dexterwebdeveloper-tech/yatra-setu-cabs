@@ -878,7 +878,7 @@ const productSchema = {
         <div className="container-fluid p-0" >
           <div className="row container-fluid px-md-2">
             <div className="col-12 col-md-7 bg-foootr">
-              <img src='/images/keyword/.jpg' alt='img' className='img-fluid' />
+              <img src='/images/keyword/44.jpg' alt='img' className='img-fluid' />
               <h3 className="py-1"
                 style={{
                   color: '#183765', // Red color for the title 

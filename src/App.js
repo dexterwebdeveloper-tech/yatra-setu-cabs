@@ -187,12 +187,20 @@ import AboutSection from './pages/AboutSection';
 import TermsConditions from './components/TermsConditions';
 import PrivacyPolicy from './components/PrivacyPolicy';
 import Gallery from './components/Gallery';
+import Career from './components/Career';
+import Enquiry from './components/Enquiry';
+import Services from './components/Services';
+import OurFleet from './pages/OurFleet';
+import Packages from './pages/Packages';
+import OurNetwork from './components/OurNetwork';
+import FloatingContact from './components/FloatingContact';
 
 function App() {
   return (
     <Router>
       {/* <ContactButtons /> */}
       <ScrollToTop />
+      <FloatingContact />
 <Header />
       <Routes>
         <Route path="/" element={<HeroSection />} />
@@ -201,6 +209,12 @@ function App() {
         <Route path="/term-condition" element={<TermsConditions />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="/gallery" element={<Gallery />} />
+        <Route path="/our-fleet" element={<OurFleet />} />
+        <Route path="/packages" element={<Packages />} />
+        <Route path="/OurNetwork" element={<OurNetwork />} />
+        <Route path="/career" element={<Career />} />
+        <Route path="/enquiry" element={<Enquiry />} />
+        <Route path="/services" element={<Services/>} />
         <Route path="/innova-crysta-cab-in-pune" element={<Innovacrystacabinpune />} />
         <Route path="/innova-crysta-on-rent-in-pune" element={<Innovacrystaonrentinpune />} />
 <Route path="/taxi-booking-in-pune" element={<Taxibookinginpune />} />

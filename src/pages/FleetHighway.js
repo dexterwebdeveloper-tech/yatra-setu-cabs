@@ -5,9 +5,9 @@ import "../css/FleetHighway.css";
 const cars = [
   "/images/fleet/innova.jpg",
   "/images/fleet/Innova-Crysta.jpg",
-  "/images/fleet/Innova-Hycross.jpg",
+  "/images/fleet/Toyota-Rumion.jpg",
   "/images/fleet/Maruti-Ertiga.jpg",
-  "/images/fleet/Innova-Hycross.jpg",
+  "/images/fleet/Tempo-Traveller.jpg",
 ];
 
 const FleetHighway = () => {
@@ -24,7 +24,7 @@ const FleetHighway = () => {
           {lane.map((src, i) => (
             <figure className="car-card" key={`t-${i}`}>
               <img src={src} alt={`Fleet ${i + 1}`} />
-              <figcaption>National Travels</figcaption>
+              <figcaption>Yatra Setu Cabs</figcaption>
             </figure>
           ))}
         </div>
@@ -36,7 +36,7 @@ const FleetHighway = () => {
           {lane.map((src, i) => (
             <figure className="car-card" key={`b-${i}`}>
               <img src={src} alt={`Fleet ${i + 1}`} />
-              <figcaption>National Travels</figcaption>
+              <figcaption>Yatra Setu Cabs</figcaption>
             </figure>
           ))}
         </div>

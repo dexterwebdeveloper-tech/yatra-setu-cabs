@@ -15,7 +15,7 @@ export default function About() {
                 <img
                   src="/images/about-left-image.png"
                   className="w-100"
-                  alt="National Travels premium cab rental service in Pune"
+                  alt="Yatra Setu Cabs premium cab rental service in Pune"
                 />
               </figure>
 
@@ -30,7 +30,7 @@ export default function About() {
                   <figure>
                     <img
                       src="/images/user-image.png"
-                      alt="National Travels customers"
+                      alt="Yatra Setu Cabs customers"
                     />
                   </figure>
                 </div> */}
@@ -62,7 +62,7 @@ export default function About() {
             <div className="sisf-sis-section-title sis-section-title">
 
               <span className="sisf-m-subtitle sis-text-anime-style-3">
-                ABOUT NATIONAL TRAVELS
+                ABOUT Yatra Setu Cabs
               </span>
 
               <h2 className="sisf-m-title sis-text-anime-style-3">
@@ -75,7 +75,7 @@ export default function About() {
                 data-aos-delay="100"
               >
                 <p>
-                  National Travels is a Pune-based cab rental and
+                  Yatra Setu Cabs is a Pune-based cab rental and
                   transportation service provider offering personalized
                   travel solutions for local journeys, outstation trips,
                   airport transfers, corporate transportation, family
@@ -94,7 +94,7 @@ export default function About() {
                 <p className="mt-3">
                   Whether you are planning a Pune to Mumbai airport
                   transfer, a relaxing Goa vacation, a religious tour,
-                  or an important business journey, National Travels
+                  or an important business journey, Yatra Setu Cabs
                   focuses on passenger comfort, transparent pricing,
                   professional chauffeur services, and convenient
                   travel arrangements. We aim to make every journey
@@ -122,7 +122,7 @@ export default function About() {
                       <figure>
                         <img
                           src="/images/about-icon1.svg"
-                          alt="Convenient online cab booking with National Travels"
+                          alt="Convenient online cab booking with Yatra Setu Cabs"
                         />
                       </figure>
                     </div>
@@ -221,7 +221,7 @@ export default function About() {
                   <div className="sisf-icon">
                     <a
                       href="tel:+917414947373"
-                      aria-label="Call National Travels"
+                      aria-label="Call Yatra Setu Cabs"
                     >
                       <i className="fa-solid fa-phone-volume"></i>
                     </a>

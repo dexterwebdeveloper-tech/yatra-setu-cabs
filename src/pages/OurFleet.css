@@ -1,0 +1,925 @@
+/* =========================================
+   YATRA SETU CABS - OUR FLEET
+========================================= */
+
+.ysc-fleet-section {
+    --fleet-brown: #482014;
+    --fleet-orange: #f7941d;
+    --fleet-navy: #092d46;
+    --fleet-gold: #ffb347;
+    --fleet-cream: #fff3e5;
+
+    position: relative;
+    padding: 10px 0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(247, 148, 29, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff3e5,
+            #ffffff 50%,
+            #fff7ed
+        ) !important;
+
+    overflow: hidden;
+}
+
+.ysc-fleet-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ysc-fleet-heading {
+    max-width: 850px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.ysc-fleet-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 9px 18px;
+
+    background: #ffe5c4 !important;
+    color: #914608 !important;
+
+    border: 1px solid #efc18b;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ysc-fleet-heading h2 {
+    color: #482014 !important;
+
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800;
+    line-height: 1.3;
+
+    margin: 16px 0;
+}
+
+.ysc-fleet-heading h2 span {
+    color: #c56508 !important;
+}
+
+.ysc-fleet-heading p {
+    color: #725345 !important;
+
+    font-size: 15px;
+    line-height: 1.85;
+
+    margin: 18px 0 0;
+}
+
+.ysc-fleet-heading-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.ysc-fleet-heading-line span {
+    width: 30px;
+    height: 4px;
+
+    background: #482014;
+    border-radius: 10px;
+}
+
+.ysc-fleet-heading-line span:nth-child(2) {
+    width: 55px;
+    background: #f7941d;
+}
+
+.ysc-fleet-heading-line span:nth-child(3) {
+    background: #092d46;
+}
+
+/* =========================================
+   CARD COLOR THEMES
+========================================= */
+
+.ysc-fleet-theme-1 {
+    --card-gradient: linear-gradient(
+        135deg,
+        #482014,
+        #82482d
+    );
+
+    --card-primary: #482014;
+    --card-accent: #f7941d;
+    --card-header-text: #ffffff;
+    --card-soft: #fff0e3;
+    --card-icon-text: #482014;
+}
+
+.ysc-fleet-theme-2 {
+    --card-gradient: linear-gradient(
+        135deg,
+        #ffb347,
+        #f7941d
+    );
+
+    --card-primary: #482014;
+    --card-accent: #482014;
+    --card-header-text: #482014;
+    --card-soft: #fff3df;
+    --card-icon-text: #ffffff;
+}
+
+.ysc-fleet-theme-3 {
+    --card-gradient: linear-gradient(
+        135deg,
+        #092d46,
+        #245b7c
+    );
+
+    --card-primary: #092d46;
+    --card-accent: #ffb347;
+    --card-header-text: #ffffff;
+    --card-soft: #eaf3f8;
+    --card-icon-text: #092d46;
+}
+
+/* =========================================
+   FLEET CARD
+========================================= */
+
+.ysc-fleet-card {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: 100%;
+
+    background: #ffffff !important;
+
+    border: 1px solid rgba(72, 32, 20, 0.12);
+    border-bottom: 4px solid var(--card-accent);
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(72, 32, 20, 0.10);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.ysc-fleet-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow:
+        0 18px 35px rgba(72, 32, 20, 0.19);
+}
+
+/* =========================================
+   CARD HEADER
+========================================= */
+
+.ysc-fleet-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    min-height: 55px;
+    padding: 11px 16px;
+
+    background: var(--card-gradient) !important;
+    color: var(--card-header-text) !important;
+}
+
+.ysc-fleet-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    color: var(--card-header-text) !important;
+
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.ysc-fleet-category i {
+    font-size: 17px;
+}
+
+.ysc-fleet-number {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 32px;
+
+    width: 32px;
+    height: 32px;
+
+    background: rgba(255, 255, 255, 0.18);
+    color: var(--card-header-text) !important;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+
+    font-size: 12px;
+    font-weight: 900;
+}
+
+/* =========================================
+   VEHICLE IMAGE - NO CROPPING
+========================================= */
+
+.ysc-fleet-image {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 235px;
+
+    padding: 14px 12px 28px;
+
+    background: #ffffff !important;
+
+    overflow: hidden;
+}
+
+.ysc-fleet-image img {
+    display: block;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: contain !important;
+    object-position: center;
+
+    transition: transform 0.55s ease;
+}
+
+.ysc-fleet-card:hover .ysc-fleet-image img {
+    transform: scale(1.045);
+}
+
+.ysc-fleet-image-label {
+    position: absolute;
+    bottom: 8px;
+    right: 12px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 10px;
+
+    background: var(--card-soft) !important;
+    color: var(--card-primary) !important;
+
+    border: 1px solid rgba(72, 32, 20, 0.10);
+    border-radius: 5px;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* =========================================
+   VEHICLE CONTENT
+========================================= */
+
+.ysc-fleet-content {
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 19px 18px;
+
+    background: #ffffff !important;
+
+    border-top: 1px solid #f0e6dd;
+}
+
+.ysc-fleet-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    margin-bottom: 10px;
+}
+
+.ysc-fleet-title h3 {
+    color: var(--card-primary) !important;
+
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.3;
+
+    margin: 0;
+}
+
+.ysc-fleet-title-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 42px;
+
+    width: 42px;
+    height: 42px;
+
+    background: var(--card-gradient) !important;
+    color: var(--card-header-text) !important;
+
+    border-radius: 10px;
+
+    font-size: 19px;
+}
+
+.ysc-fleet-divider {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    margin-bottom: 16px;
+}
+
+.ysc-fleet-divider span:first-child {
+    width: 40px;
+    height: 3px;
+
+    background: var(--card-primary);
+    border-radius: 5px;
+}
+
+.ysc-fleet-divider span:last-child {
+    width: 15px;
+    height: 3px;
+
+    background: #f7941d;
+    border-radius: 5px;
+}
+
+/* =========================================
+   SEATING & LUGGAGE SPECIFICATIONS
+========================================= */
+
+.ysc-fleet-specifications {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+
+    margin-bottom: 15px;
+}
+
+.ysc-fleet-spec {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-width: 0;
+    min-height: 65px;
+
+    padding: 10px 8px;
+
+    background: var(--card-soft) !important;
+
+    border: 1px solid rgba(72, 32, 20, 0.09);
+    border-radius: 9px;
+}
+
+.ysc-fleet-spec-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 34px;
+
+    width: 34px;
+    height: 34px;
+
+    background: var(--card-accent) !important;
+    color: var(--card-icon-text) !important;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+}
+
+.ysc-fleet-spec > div:last-child {
+    min-width: 0;
+}
+
+.ysc-fleet-spec small {
+    display: block;
+
+    color: #725345 !important;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+
+    margin-bottom: 3px;
+}
+
+.ysc-fleet-spec strong {
+    display: block;
+
+    color: var(--card-primary) !important;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    overflow-wrap: anywhere;
+}
+
+/* =========================================
+   VEHICLE DESCRIPTION
+========================================= */
+
+.ysc-fleet-content > p {
+    flex: 1;
+
+    color: #65554c !important;
+
+    font-size: 13px;
+    line-height: 1.85;
+
+    margin: 0 0 17px;
+}
+
+/* =========================================
+   VEHICLE FEATURES
+========================================= */
+
+.ysc-fleet-features {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+
+    margin-top: auto;
+}
+
+.ysc-fleet-features span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 6px 8px;
+
+    background: var(--card-soft) !important;
+    color: var(--card-primary) !important;
+
+    border-radius: 5px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.ysc-fleet-features span i {
+    color: #b65c09 !important;
+    font-size: 11px;
+}
+
+/* =========================================
+   CARD FOOTER
+========================================= */
+
+.ysc-fleet-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 18px;
+
+    background: var(--card-gradient) !important;
+    color: var(--card-header-text) !important;
+}
+
+.ysc-fleet-card-footer span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--card-header-text) !important;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+}
+
+.ysc-fleet-card-footer > i {
+    font-size: 17px;
+    opacity: 0.8;
+}
+
+/* =========================================
+   FLEET INFORMATION NOTE
+========================================= */
+
+.ysc-fleet-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+
+    padding: 14px 17px;
+    margin-top: 25px;
+
+    background: #fff3e5 !important;
+    color: #482014 !important;
+
+    border-left: 4px solid #f7941d;
+    border-radius: 8px;
+}
+
+.ysc-fleet-note i {
+    margin-top: 4px;
+    color: #b65c09 !important;
+}
+
+.ysc-fleet-note p {
+    color: #725345 !important;
+
+    font-size: 12px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+/* =========================================
+   BOTTOM BOOKING BANNER
+========================================= */
+
+.ysc-fleet-bottom {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    margin-top: 25px;
+    padding: 27px;
+
+    background: linear-gradient(
+        120deg,
+        #092d46,
+        #174965,
+        #092d46
+    ) !important;
+
+    border-left: 6px solid #f7941d;
+    border-radius: 15px;
+
+    box-shadow: 0 8px 25px rgba(9, 45, 70, 0.16);
+
+    overflow: hidden;
+}
+
+.ysc-fleet-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 70px;
+
+    width: 70px;
+    height: 70px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 15px;
+
+    font-size: 30px;
+}
+
+.ysc-fleet-bottom-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-fleet-bottom-content > span {
+    color: #ffb347 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ysc-fleet-bottom-content h3 {
+    color: #ffffff !important;
+
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 7px 0;
+}
+
+.ysc-fleet-bottom-content p {
+    color: #e3edf4 !important;
+
+    font-size: 13px;
+    line-height: 1.75;
+
+    margin: 0;
+}
+
+.ysc-fleet-bottom-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    flex-shrink: 0;
+}
+
+.ysc-fleet-call,
+.ysc-fleet-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 45px;
+    padding: 12px 19px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+.ysc-fleet-call {
+    background: #f7941d !important;
+    color: #482014 !important;
+}
+
+.ysc-fleet-whatsapp {
+    background: #ffffff !important;
+    color: #482014 !important;
+}
+
+.ysc-fleet-whatsapp i {
+    color: #168346 !important;
+    font-size: 19px;
+}
+
+.ysc-fleet-call:hover,
+.ysc-fleet-whatsapp:hover {
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+.ysc-fleet-whatsapp:hover i {
+    color: #ffb347 !important;
+}
+
+.ysc-fleet-bottom-actions a:focus-visible {
+    outline: 3px solid #ffb347;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .ysc-fleet-image {
+        height: 205px;
+    }
+
+    .ysc-fleet-content {
+        padding: 16px 14px;
+    }
+
+    .ysc-fleet-title h3 {
+        font-size: 22px;
+    }
+
+    .ysc-fleet-spec {
+        gap: 6px;
+        padding: 8px 6px;
+    }
+
+    .ysc-fleet-spec-icon {
+        flex-basis: 29px;
+
+        width: 29px;
+        height: 29px;
+
+        font-size: 13px;
+    }
+
+    .ysc-fleet-spec strong {
+        font-size: 12px;
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .ysc-fleet-section {
+        padding: 40px 0;
+    }
+
+    .ysc-fleet-image {
+        height: 230px;
+    }
+
+    .ysc-fleet-bottom {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .ysc-fleet-bottom-actions {
+        flex-direction: row;
+
+        width: 100%;
+        padding-left: 86px;
+    }
+
+    .ysc-fleet-bottom-actions a {
+        flex: 1;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .ysc-fleet-section {
+        padding: 28px 0;
+    }
+
+    .ysc-fleet-heading {
+        margin-bottom: 25px;
+    }
+
+    .ysc-fleet-eyebrow {
+        padding: 8px 12px;
+
+        font-size: 9px;
+        letter-spacing: 0.5px;
+    }
+
+    .ysc-fleet-heading h2 {
+        font-size: 29px;
+        margin: 13px 0;
+    }
+
+    .ysc-fleet-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ysc-fleet-card {
+        border-radius: 12px;
+    }
+
+    .ysc-fleet-card:hover {
+        transform: none;
+    }
+
+    .ysc-fleet-card-header {
+        min-height: 49px;
+        padding: 9px 13px;
+    }
+
+    .ysc-fleet-image {
+        height: 220px;
+        padding: 10px 12px 25px;
+    }
+
+    .ysc-fleet-content {
+        padding: 15px;
+    }
+
+    .ysc-fleet-title h3 {
+        font-size: 23px;
+    }
+
+    .ysc-fleet-specifications {
+        gap: 8px;
+    }
+
+    .ysc-fleet-spec {
+        padding: 10px 8px;
+    }
+
+    .ysc-fleet-spec strong {
+        font-size: 13px;
+    }
+
+    .ysc-fleet-content > p {
+        font-size: 13px;
+    }
+
+    .ysc-fleet-card-footer {
+        padding: 11px 15px;
+    }
+
+    .ysc-fleet-bottom {
+        padding: 18px 14px;
+        gap: 12px;
+    }
+
+    .ysc-fleet-bottom-icon {
+        flex-basis: 45px;
+
+        width: 45px;
+        height: 45px;
+
+        font-size: 21px;
+        border-radius: 10px;
+    }
+
+    .ysc-fleet-bottom-content > span {
+        font-size: 8px;
+        letter-spacing: 0.4px;
+    }
+
+    .ysc-fleet-bottom-content h3 {
+        font-size: 18px;
+    }
+
+    .ysc-fleet-bottom-content p {
+        font-size: 11px;
+    }
+
+    .ysc-fleet-bottom-actions {
+        flex-direction: column;
+
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .ysc-fleet-bottom-actions a {
+        width: 100%;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .ysc-fleet-image {
+        height: 190px;
+    }
+
+    .ysc-fleet-spec strong {
+        font-size: 11px;
+    }
+
+    .ysc-fleet-features span {
+        font-size: 9px;
+        padding: 5px 6px;
+    }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ysc-fleet-section * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .ysc-fleet-card:hover,
+    .ysc-fleet-card:hover img {
+        transform: none !important;
+    }
+}

@@ -1,206 +1,334 @@
+import React, { useState, useId } from "react";
+import "./FAQSection.css";
 
-import React, { useState } from "react";
+const faqs = [
+  {
+    question: "How can I book a cab with Yatra Setu Cabs?",
+    answer:
+      "You can book a cab with Yatra Setu Cabs by calling +91 7414947373, contacting us through WhatsApp or submitting an online enquiry on our website. Share your pickup location, destination, travel date and preferred vehicle to receive booking assistance.",
+  },
+  {
+    question: "Do you provide Pune to Mumbai cab services?",
+    answer:
+      "Yatra Setu Cabs offers Pune to Mumbai and Mumbai to Pune cab services for one-way journeys, round trips, business travel and airport transfers. Contact our team for vehicle availability and customized fare details.",
+  },
+  {
+    question: "Which vehicles are available for cab booking?",
+    answer:
+      "Our vehicle options include Swift Dzire, Maruti Ertiga, Toyota Rumion, Kia Carens, Toyota Innova, Innova Crysta, Force Urbania, Tempo Traveller and Mini Bus, subject to availability and passenger requirements.",
+  },
+  {
+    question: "Do you offer Mumbai Airport pickup and drop services?",
+    answer:
+      "Yes, you can enquire about Mumbai Airport pickup and drop services from Pune and surrounding locations. Share your flight details, pickup time and luggage requirements for suitable travel arrangements.",
+  },
+  {
+    question: "How are outstation cab charges calculated?",
+    answer:
+      "Outstation cab fares depend on the selected vehicle, travel distance, trip duration and applicable minimum kilometre requirements. Toll charges, parking, driver allowances and other expenses may apply according to your booking quotation.",
+  },
+  {
+    question: "Can I book a cab for a one-way or round trip?",
+    answer:
+      "Yes, Yatra Setu Cabs provides booking options for both one-way and round-trip journeys. You can choose a suitable travel plan based on your destination, schedule and return journey requirements.",
+  },
+  {
+    question: "Do you provide cabs for family tours and temple darshan?",
+    answer:
+      "You can plan family holidays, weekend trips and religious tours to destinations such as Shirdi, Trimbakeshwar, Bhimashankar, Ashtavinayak, Mahabaleshwar, Lonavala and other popular destinations with Yatra Setu Cabs.",
+  },
+  {
+    question: "Can I book a cab for corporate and business travel?",
+    answer:
+      "Yatra Setu Cabs accepts enquiries for corporate transportation, business meetings, airport transfers, employee travel and customized car rental requirements. Contact our team to discuss your corporate travel plans.",
+  },
+  {
+    question: "Do you provide outstation cab services across India?",
+    answer:
+      "Yatra Setu Cabs accepts interstate and long-distance travel enquiries from Pune, Mumbai and surrounding locations for destinations across India. Route availability and travel charges can be confirmed with our booking team.",
+  },
+  {
+    question: "How can I get the latest cab rates and vehicle photos?",
+    answer:
+      "Contact Yatra Setu Cabs on +91 7414947373 or WhatsApp to request the latest cab rate card, available vehicle photos, travel packages and a detailed quotation for your upcoming journey.",
+  },
+];
+
+const travelHighlights = [
+  {
+    id: 1,
+    icon: "fa-solid fa-clock",
+    title: "24/7",
+    subtitle: "Booking Enquiries",
+    theme: "brown",
+  },
+  {
+    id: 2,
+    icon: "fa-solid fa-car-side",
+    title: "Multiple",
+    subtitle: "Vehicle Options",
+    theme: "orange",
+  },
+  {
+    id: 3,
+    icon: "fa-solid fa-map-location-dot",
+    title: "Pan India",
+    subtitle: "Outstation Travel",
+    theme: "navy",
+  },
+  {
+    id: 4,
+    icon: "fa-solid fa-route",
+    title: "Flexible",
+    subtitle: "Customized Travel Plans",
+    theme: "gold",
+  },
+];
 
 const FAQSection = () => {
   const [activeFAQ, setActiveFAQ] = useState(0);
+  const faqId = useId();
 
-  // FAQ Data
-  const faqs = [
-    {
-      question: "How old do I need to be to rent a Bike?",
-      answer:
-        "We offer a diverse fleet of vehicles to suit every need, including compact bikes, sports bikes, and luxury bikes. You can browse our selection online or contact us for assistance in choosing the right bike for you.",
-    },
-    {
-      question: "What documents do I need to rent a Bike?",
-      answer:
-        "You generally need a valid driving license, a government-issued identity proof, and any additional documents required by our rental policy.",
-    },
-    {
-      question: "What types of vehicles are available for rent?",
-      answer:
-        "We offer a diverse fleet of bikes to suit every need, including commuter bikes, sports bikes, adventure bikes, and premium motorcycles.",
-    },
-    {
-      question: "Can I rent a Bike with a debit card?",
-      answer:
-        "Yes, debit card payments may be accepted depending on the rental plan and payment policy. Please contact our support team for more information.",
-    },
-  ];
-
-  // Statistics Data
-  const statistics = [
-    {
-      id: 1,
-      icon: "count-01.svg",
-      count: "625",
-      suffix: "+",
-      title: "Locations to Pickup",
-    },
-    {
-      id: 2,
-      icon: "count-02.svg",
-      count: "2547",
-      suffix: "+",
-      title: "Count of Bikes",
-    },
-    {
-      id: 3,
-      icon: "count-03.svg",
-      count: "15000",
-      suffix: "",
-      title: "Total Kilometers",
-    },
-    {
-      id: 4,
-      icon: "count-04.svg",
-      count: "16",
-      suffix: "+",
-      title: "Happy Customers",
-    },
-  ];
-
-  // Toggle FAQ
   const toggleFAQ = (index) => {
-    setActiveFAQ((prev) => (prev === index ? null : index));
+    setActiveFAQ((previous) =>
+      previous === index ? null : index
+    );
   };
 
+  const whatsappMessage = encodeURIComponent(
+    "Hello Yatra Setu Cabs Team, I would like to enquire about cab booking for my upcoming journey. Please share the available vehicles, rate card and booking details. Thank you!"
+  );
+
   return (
-    <section className="section faq-section-three">
+    <section className="ysc-faq-section">
       <div className="container">
-        <div className="row align-items-center">
 
-          {/* FAQ Left Section */}
-          <div className="col-lg-6">
+        <div
+          className="ysc-faq-heading"
+          data-aos="fade-down"
+        >
 
-            {/* Heading */}
-            <div
-              className="section-heading heading-three"
-              data-aos="fade-down"
-            >
-              <h2>Frequently Asked Questions</h2>
+          <span className="ysc-faq-eyebrow">
+            <i className="fa-solid fa-circle-question"></i>
+            YOUR QUESTIONS, OUR ANSWERS
+          </span>
 
-              <p>
-                Feel free to customize them further to align with your
-                specific policies
-              </p>
-            </div>
+          <h2>
+            Frequently Asked <span>Questions</span>
+          </h2>
 
-            {/* FAQ Accordion */}
-            <div className="faq-info">
-
-              {faqs.map((faq, index) => (
-                <div
-                  className="faq-card"
-                  data-aos="fade-down"
-                  key={index}
-                >
-
-                  <h4 className="faq-title">
-                    <button
-                      type="button"
-                      className={
-                        activeFAQ === index ? "collapseds" : "collapsed"
-                      }
-                      onClick={() => toggleFAQ(index)}
-                      aria-expanded={activeFAQ === index}
-                      aria-controls={`faq-${index}`}
-                    >
-                      {faq.question}
-                    </button>
-                  </h4>
-
-                  <div
-                    id={`faq-${index}`}
-                    className={`card-collapse collapse ${
-                      activeFAQ === index ? "show" : ""
-                    }`}
-                  >
-                    <p>{faq.answer}</p>
-                  </div>
-
-                </div>
-              ))}
-
-            </div>
+          <div className="ysc-faq-heading-line">
+            <span></span>
+            <span></span>
+            <span></span>
           </div>
 
-          {/* Right Section */}
-          <div className="col-lg-6">
+          <p>
+            Everything you need to know about cab booking,
+            airport transfers, outstation journeys and
+            travel services with Yatra Setu Cabs.
+          </p>
 
-            <div className="customer-content">
+        </div>
 
-              <p>
-                Overall, bike rental counters serve as the primary point
-                of contact for customers to pick up their rental bikes
-                and complete the necessary paperwork before embarking
-                on their journey. The rental agents are there to assist
-                customers every step of the way and ensure a smooth and
-                seamless rental experience.
-              </p>
+        <div className="row g-4 align-items-start">
 
-              {/* Statistics */}
-              <div className="row">
+          <div className="col-12 col-lg-7">
 
-                {statistics.map((item) => (
-                  <div className="col-md-6" key={item.id}>
+            <div className="ysc-faq-accordion">
 
-                    <div className="count-box">
+              {faqs.map((faq, index) => {
+                const isActive = activeFAQ === index;
 
-                      <span className="counts-icon">
-                        <img
-                          src={`assets/img/icons/${item.icon}`}
-                          className="img-fluid"
-                          alt={item.title}
-                        />
-                      </span>
+                return (
+                  <article
+                    className={`ysc-faq-card ${
+                      isActive ? "ysc-faq-active" : ""
+                    }`}
+                    key={index}
+                  >
 
-                      <div className="count-info">
+                    <h3 className="ysc-faq-question">
 
-                        <h3>
-                          <span className="counterUp">
-                            {item.count}
-                          </span>
-                          {item.suffix}
-                        </h3>
+                      <button
+                        type="button"
+                        id={`${faqId}-question-${index}`}
+                        className="ysc-faq-button"
+                        onClick={() => toggleFAQ(index)}
+                        aria-expanded={isActive}
+                        aria-controls={`${faqId}-answer-${index}`}
+                      >
 
-                        <p>{item.title}</p>
+                        <span className="ysc-faq-number">
+                          {String(index + 1).padStart(2, "0")}
+                        </span>
+
+                        <span className="ysc-faq-question-text">
+                          {faq.question}
+                        </span>
+
+                        <span className="ysc-faq-toggle-icon">
+                          <i
+                            className={
+                              isActive
+                                ? "fa-solid fa-minus"
+                                : "fa-solid fa-plus"
+                            }
+                            aria-hidden="true"
+                          ></i>
+                        </span>
+
+                      </button>
+
+                    </h3>
+
+                    <div
+                      id={`${faqId}-answer-${index}`}
+                      className="ysc-faq-answer-wrapper"
+                      role="region"
+                      aria-labelledby={`${faqId}-question-${index}`}
+                      hidden={!isActive}
+                    >
+
+                      <div className="ysc-faq-answer">
+
+                        <span className="ysc-faq-answer-icon">
+                          <i className="fa-solid fa-comment-dots"></i>
+                        </span>
+
+                        <p>{faq.answer}</p>
 
                       </div>
 
                     </div>
+
+                  </article>
+                );
+              })}
+
+            </div>
+
+          </div>
+
+          <div className="col-12 col-lg-5">
+
+            <div className="ysc-faq-sidebar">
+
+              <div className="ysc-faq-intro">
+
+                <div className="ysc-faq-intro-icon">
+                  <i className="fa-solid fa-headset"></i>
+                </div>
+
+                <span className="ysc-faq-intro-label">
+                  TRAVEL WITH CONFIDENCE
+                </span>
+
+                <h3>
+                  Your Journey,{" "}
+                  <span>Our Responsibility</span>
+                </h3>
+
+                <p>
+                  Whether you are planning a Pune to Mumbai
+                  journey, an airport transfer, a family holiday
+                  or a long-distance outstation trip, Yatra Setu
+                  Cabs helps you choose suitable transportation
+                  for your travel requirements.
+                </p>
+
+                <div className="ysc-faq-intro-brand">
+                  <i className="fa-solid fa-car-side"></i>
+                  Yatra Setu Cabs
+                </div>
+
+              </div>
+
+              <div className="ysc-faq-highlight-grid">
+
+                {travelHighlights.map((item) => (
+                  <div
+                    className={`ysc-faq-highlight ysc-faq-theme-${item.theme}`}
+                    key={item.id}
+                  >
+
+                    <div className="ysc-faq-highlight-icon">
+                      <i className={item.icon}></i>
+                    </div>
+
+                    <h4>{item.title}</h4>
+
+                    <p>{item.subtitle}</p>
+
+                    <span className="ysc-faq-highlight-decoration"></span>
 
                   </div>
                 ))}
 
               </div>
 
+              <div className="ysc-faq-support">
+
+                <div className="ysc-faq-support-header">
+
+                  <div className="ysc-faq-support-icon">
+                    <i className="fa-solid fa-phone-volume"></i>
+                  </div>
+
+                  <div>
+
+                    <h4>Still Have Questions?</h4>
+
+                    <p>Connect with our booking team.</p>
+
+                  </div>
+
+                </div>
+
+                <a
+                  href="tel:+917414947373"
+                  className="ysc-faq-phone"
+                >
+                  +91 7414947373
+                </a>
+
+                <a
+                  href="mailto:booking@yatrasetucabs.com"
+                  className="ysc-faq-email"
+                >
+                  <i className="fa-solid fa-envelope"></i>
+                  booking@yatrasetucabs.com
+                </a>
+
+                <div className="ysc-faq-actions">
+
+                  <a
+                    href="tel:+917414947373"
+                    className="ysc-faq-call-btn"
+                  >
+                    <i className="fa-solid fa-phone"></i>
+                    Call Now
+                  </a>
+
+                  <a
+                    href={`https://wa.me/917414947373?text=${whatsappMessage}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="ysc-faq-whatsapp-btn"
+                  >
+                    <i className="fa-brands fa-whatsapp"></i>
+                    WhatsApp
+                  </a>
+
+                </div>
+
+              </div>
+
             </div>
+
           </div>
 
         </div>
-      </div>
-
-      {/* Background Images */}
-      <div className="faq-bg">
-
-        <img
-          src="assets/img/bg/ban-bg-01.png"
-          className="img-fluid shape-01"
-          alt="background"
-        />
-
-        <img
-          src="assets/img/bg/faq-bg-01.png"
-          className="img-fluid shape-02"
-          alt="background"
-        />
-
-        <img
-          src="assets/img/bg/faq-bg-02.png"
-          className="img-fluid shape-03"
-          alt="background"
-        />
 
       </div>
     </section>

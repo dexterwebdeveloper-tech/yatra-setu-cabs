@@ -7,16 +7,22 @@ const AboutSection = () => {
   return (
   <>
   
+   <section className="page-header">
+        <div
+          className="page-header__bg"
+          style={{
+            backgroundImage:
+              "url(/images/page-header-bg.jpg)",
+          }}
+        ></div>
 
- <div className="breadcrumb-bar">
-      <div className="container">
-        <div className="row align-items-center text-center">
-          <div className="col-md-12 col-12">
-            <h2 className="breadcrumb-title">About us</h2>
+        <div className="container">
+          <div className="page-header__inner">
+           <h3>About us</h3>
           </div>
         </div>
-      </div>
-    </div>
+      </section>
+
 
 
     <section className="section about-sec">
@@ -27,7 +33,7 @@ const AboutSection = () => {
           <div className="col-lg-6" data-aos="fade-down">
             <div className="about-img">
               <div className="about-exp">
-                <span>12+ years of experiences</span>
+                {/* <span>12+ years of experiences</span> */}
               </div>
 
               <div className="abt-img">

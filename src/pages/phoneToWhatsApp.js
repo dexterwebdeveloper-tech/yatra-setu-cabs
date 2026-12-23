@@ -43,7 +43,7 @@ export default function ContactShowcase({
   const heading =
     keyword && keyword.trim() !== ""
       ? `${keyword} Contact Number`
-      : "National Travels Contact Number";
+      : "Yatra Setu Cabs Contact Number";
 
   return (
     <section className="contactWrap">

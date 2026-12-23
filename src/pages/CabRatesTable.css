@@ -1,11 +1,11 @@
 
 /* ==========================================
-   National Travels - PROFESSIONAL RATE CARD
+   Yatra Setu Cabs - PROFESSIONAL RATE CARD
    LOGO COLORS: NAVY BLUE + ORANGE + WHITE
 ========================================== */
 
 .pc-rates-section {
-  --pc-navy: #102d4b;
+  --pc-navy: #431B10;
   --pc-dark: #091e34;
   --pc-orange: #f36b21;
   --pc-orange-light: #fff0e5;
@@ -150,7 +150,7 @@
 }
 
 .pc-rate-highlight:nth-child(2) {
-  border-left: 4px solid #102d4b;
+  border-left: 4px solid #431B10;
   background: linear-gradient(110deg, #eaf1f8, #ffffff);
 }
 
@@ -173,7 +173,7 @@
 }
 
 .pc-rate-highlight:nth-child(2) .pc-highlight-icon {
-  background: #102d4b;
+  background: #431B10;
 }
 
 .pc-rate-highlight > div:last-child {
@@ -191,7 +191,7 @@
 
 .pc-rate-highlight strong {
   display: block;
-  color: #102d4b;
+  color: #431B10;
   font-size: 13.5px;
   font-weight: 800;
   line-height: 1.5;
@@ -224,7 +224,7 @@
   align-items: center;
   gap: 10px;
   margin: 0 0 6px;
-  color: #102d4b;
+  color: #431B10;
   font-size: 19px;
   font-weight: 800;
 }
@@ -269,7 +269,7 @@
 }
 
 .pc-rates-table thead {
-  background: #102d4b;
+  background: #431B10;
 }
 
 .pc-rates-table thead th {
@@ -343,7 +343,7 @@
 
 .pc-rates-table tbody tr:nth-child(even) .pc-vehicle-icon {
   background: #e7eff7;
-  color: #102d4b;
+  color: #431B10;
 }
 
 .pc-vehicle-text {
@@ -352,7 +352,7 @@
 
 .pc-vehicle-text strong {
   display: block;
-  color: #102d4b;
+  color: #431B10;
   font-size: 13px;
   font-weight: 800;
   line-height: 1.4;
@@ -373,7 +373,7 @@
   display: inline-flex;
   align-items: center;
   gap: 7px;
-  color: #102d4b;
+  color: #431B10;
   font-size: 12px;
   font-weight: 700;
   white-space: nowrap;
@@ -418,7 +418,7 @@
   padding: 7px 10px;
   border-radius: 7px;
   background: #eaf1f8;
-  color: #102d4b;
+  color: #431B10;
   font-size: 11px;
   font-weight: 800;
   white-space: nowrap;
@@ -486,7 +486,7 @@
 }
 
 .pc-rate-book-btn:hover {
-  background: #102d4b;
+  background: #431B10;
   color: #ffffff;
   transform: translateY(-2px);
 }
@@ -534,7 +534,7 @@
 }
 
 .pc-rates-table-footer a:hover {
-  color: #102d4b;
+  color: #431B10;
 }
 
 /* ==========================================
@@ -574,7 +574,7 @@
 }
 
 .pc-rates-bottom-note strong {
-  color: #102d4b;
+  color: #431B10;
   font-weight: 800;
 }
 
@@ -671,7 +671,7 @@
   }
 
   .pc-rates-table tbody tr:nth-child(even) {
-    border-top-color: #102d4b;
+    border-top-color: #431B10;
   }
 
   .pc-rates-table tbody td {

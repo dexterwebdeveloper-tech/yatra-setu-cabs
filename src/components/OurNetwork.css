@@ -1,0 +1,1627 @@
+/* =========================================
+   YATRA SETU CABS - OUR NETWORK
+========================================= */
+
+.ysc-network-section {
+    --network-brown: #482014;
+    --network-orange: #f7941d;
+    --network-navy: #092d46;
+    --network-gold: #ffb347;
+    --network-cream: #fff3e5;
+
+    position: relative;
+    padding: 5px 0;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(247, 148, 29, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff3e5,
+            #ffffff 50%,
+            #fff7ed
+        ) !important;
+}
+
+.ysc-network-section * {
+    box-sizing: border-box;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.ysc-network-heading {
+    max-width: 900px;
+    margin: 0 auto 30px;
+    text-align: center;
+}
+
+.ysc-network-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 9px 17px;
+
+    background: #ffe5c4 !important;
+    color: #914608 !important;
+
+    border: 1px solid #efc18b;
+    border-radius: 30px;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ysc-network-heading h2 {
+    color: #482014 !important;
+
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 800;
+    line-height: 1.3;
+
+    margin: 16px 0;
+}
+
+.ysc-network-heading h2 span {
+    color: #c56508 !important;
+}
+
+.ysc-network-heading p {
+    color: #725345 !important;
+
+    font-size: 14px;
+    line-height: 1.85;
+
+    margin: 17px 0 0;
+}
+
+.ysc-network-heading-line {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.ysc-network-heading-line span {
+    width: 30px;
+    height: 4px;
+
+    background: #482014;
+    border-radius: 10px;
+}
+
+.ysc-network-heading-line span:nth-child(2) {
+    width: 55px;
+    background: #f7941d;
+}
+
+.ysc-network-heading-line span:nth-child(3) {
+    background: #092d46;
+}
+
+/* =========================================
+   TOP NETWORK SUMMARY CARDS
+========================================= */
+
+.ysc-network-summary {
+    margin-bottom: 25px;
+}
+
+.ysc-network-summary > div:nth-child(1),
+.ysc-network-service-card {
+    --network-card-bg: linear-gradient(
+        135deg,
+        #713d27,
+        #482014
+    );
+
+    --network-card-text: #ffffff;
+    --network-card-accent: #ffb347;
+    --network-card-icon: #482014;
+}
+
+.ysc-network-summary > div:nth-child(2) {
+    --network-card-bg: linear-gradient(
+        135deg,
+        #ffce8c,
+        #f7941d
+    );
+
+    --network-card-text: #482014;
+    --network-card-accent: #482014;
+    --network-card-icon: #ffb347;
+}
+
+.ysc-network-summary > div:nth-child(3) {
+    --network-card-bg: linear-gradient(
+        135deg,
+        #205674,
+        #092d46
+    );
+
+    --network-card-text: #ffffff;
+    --network-card-accent: #ffb347;
+    --network-card-icon: #092d46;
+}
+
+.ysc-network-summary-card {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    height: 100%;
+    min-height: 130px;
+    padding: 22px;
+
+    background: var(--network-card-bg) !important;
+    color: var(--network-card-text) !important;
+
+    border-radius: 14px;
+    border-bottom: 4px solid var(--network-card-accent);
+
+    box-shadow: 0 7px 22px rgba(72, 32, 20, 0.13);
+
+    overflow: hidden;
+}
+
+.ysc-network-summary-card::after {
+    content: "";
+
+    position: absolute;
+    top: -40px;
+    right: -40px;
+
+    width: 150px;
+    height: 150px;
+
+    border: 22px solid rgba(255, 255, 255, 0.07);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.ysc-network-summary-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 62px;
+
+    width: 62px;
+    height: 62px;
+
+    background: var(--network-card-accent) !important;
+    color: var(--network-card-icon) !important;
+
+    border-radius: 13px;
+
+    font-size: 28px;
+}
+
+.ysc-network-summary-card span {
+    display: block;
+
+    color: var(--network-card-text) !important;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+}
+
+.ysc-network-summary-card h3 {
+    color: var(--network-card-text) !important;
+
+    font-size: 29px;
+    font-weight: 800;
+
+    margin: 5px 0;
+}
+
+.ysc-network-summary-card p {
+    color: var(--network-card-text) !important;
+
+    font-size: 12px;
+
+    margin: 0;
+}
+
+/* =========================================
+   INTERACTIVE MAP CARD
+========================================= */
+
+.ysc-network-map-card {
+    position: relative;
+
+    background: #ffffff !important;
+
+    border: 1px solid #ead8c7;
+    border-radius: 17px;
+
+    box-shadow: 0 10px 30px rgba(72, 32, 20, 0.12);
+
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.ysc-network-map-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 23px;
+
+    background: linear-gradient(
+        120deg,
+        #482014,
+        #754129
+    ) !important;
+
+    border-bottom: 4px solid #f7941d;
+}
+
+.ysc-network-map-header > div:first-child > span {
+    color: #ffb347 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ysc-network-map-header h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #ffffff !important;
+
+    font-size: 25px;
+    font-weight: 800;
+
+    margin: 8px 0;
+}
+
+.ysc-network-map-header h3 i {
+    color: #ffb347 !important;
+}
+
+.ysc-network-map-header p {
+    color: #f5dfd0 !important;
+
+    font-size: 13px;
+
+    margin: 0;
+}
+
+.ysc-network-map-count {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    flex-shrink: 0;
+
+    padding: 12px 15px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* =========================================
+   FILTER BUTTONS
+========================================= */
+
+.ysc-network-filter-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+
+    padding: 15px;
+
+    background: #fff3e5 !important;
+
+    border-bottom: 1px solid #ead8c7;
+}
+
+.ysc-network-filter,
+.ysc-network-reset {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 40px;
+    padding: 10px 15px;
+
+    background: #ffffff !important;
+    color: #482014 !important;
+
+    border: 1px solid #e5cbb3 !important;
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.ysc-network-filter-active,
+.ysc-network-filter:hover {
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border-color: #482014 !important;
+}
+
+.ysc-network-filter-active i {
+    color: #ffb347 !important;
+}
+
+.ysc-network-reset {
+    margin-left: auto;
+
+    background: #092d46 !important;
+    color: #ffffff !important;
+
+    border-color: #092d46 !important;
+}
+
+.ysc-network-reset:hover {
+    background: #f7941d !important;
+    color: #482014 !important;
+}
+
+/* =========================================
+   LEAFLET MAP
+========================================= */
+
+.ysc-network-map-wrapper {
+    position: relative;
+    height: 550px;
+    isolation: isolate;
+}
+
+.ysc-network-map {
+    width: 100% !important;
+    height: 100% !important;
+
+    background: #e4eff3 !important;
+
+    z-index: 1;
+}
+
+.ysc-network-map .leaflet-control-zoom {
+    border: 0 !important;
+    border-radius: 8px !important;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+
+    overflow: hidden;
+}
+
+.ysc-network-map .leaflet-control-zoom a {
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.ysc-network-map .leaflet-control-zoom a:hover {
+    background: #f7941d !important;
+    color: #482014 !important;
+}
+
+/* =========================================
+   CUSTOM CITY MARKERS
+========================================= */
+
+.ysc-network-custom-marker {
+    background: transparent !important;
+    border: none !important;
+}
+
+.ysc-network-marker {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 36px;
+    height: 36px;
+
+    background: #092d46 !important;
+    color: #ffffff !important;
+
+    border: 3px solid #ffffff;
+    border-radius: 50%;
+
+    font-size: 13px;
+
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.28);
+
+    transition: transform 0.25s ease;
+}
+
+.ysc-network-marker-pune {
+    position: relative;
+
+    width: 48px;
+    height: 48px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border: 4px solid #482014;
+
+    font-size: 19px;
+}
+
+.ysc-network-marker-pune::before {
+    content: "";
+
+    position: absolute;
+    inset: -9px;
+
+    border: 3px solid #f7941d;
+    border-radius: 50%;
+
+    animation: yscNetworkPulse 2s infinite;
+
+    pointer-events: none;
+}
+
+@keyframes yscNetworkPulse {
+    0% {
+        transform: scale(0.85);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+.ysc-network-marker-mumbai {
+    background: #482014 !important;
+    color: #ffb347 !important;
+
+    border-color: #ffb347;
+}
+
+.ysc-network-marker-active {
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    transform: scale(1.15);
+}
+
+.ysc-network-tooltip {
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border: 1px solid #f7941d !important;
+    border-radius: 5px !important;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    padding: 5px 9px !important;
+}
+
+.ysc-network-tooltip.leaflet-tooltip-top::before {
+    border-top-color: #482014 !important;
+}
+
+/* =========================================
+   MAP POPUP
+========================================= */
+
+.ysc-network-map .leaflet-popup-content-wrapper {
+    border-radius: 12px !important;
+}
+
+.ysc-network-map .leaflet-popup-content {
+    margin: 17px !important;
+}
+
+.ysc-network-popup {
+    min-width: 190px;
+    max-width: 260px;
+}
+
+.ysc-network-popup > span {
+    color: #a94e06 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.ysc-network-popup h3 {
+    color: #482014 !important;
+
+    font-size: 21px;
+    font-weight: 800;
+
+    margin: 6px 0 3px;
+}
+
+.ysc-network-popup small {
+    color: #826c60 !important;
+
+    font-size: 11px;
+}
+
+.ysc-network-popup p {
+    color: #725345 !important;
+
+    font-size: 12px;
+    line-height: 1.7;
+
+    margin: 10px 0 !important;
+}
+
+.ysc-network-popup a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 10px;
+
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+}
+
+.ysc-network-popup a i {
+    color: #ffb347 !important;
+    font-size: 17px;
+}
+
+/* =========================================
+   MAP LEGEND
+========================================= */
+
+.ysc-network-map-legend {
+    position: absolute;
+    bottom: 25px;
+    left: 12px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    padding: 12px;
+
+    background: rgba(255, 255, 255, 0.96) !important;
+
+    border: 1px solid #e5cbb3;
+    border-radius: 8px;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.12);
+
+    z-index: 500;
+}
+
+.ysc-network-map-legend span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #482014 !important;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.ysc-network-map-legend i {
+    display: inline-block;
+
+    width: 11px;
+    height: 11px;
+
+    border-radius: 50%;
+}
+
+.ysc-legend-pune {
+    background: #f7941d;
+}
+
+.ysc-legend-mumbai {
+    background: #482014;
+}
+
+.ysc-legend-city {
+    background: #092d46;
+}
+
+/* =========================================
+   DESTINATION SIDEBAR
+========================================= */
+
+.ysc-network-sidebar {
+    display: flex;
+    flex-direction: column;
+
+    height: 550px;
+    padding: 16px;
+
+    background: #fffaf4 !important;
+
+    border-left: 1px solid #ead8c7;
+}
+
+.ysc-network-sidebar-heading {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    padding: 13px;
+    margin-bottom: 14px;
+
+    background: #092d46 !important;
+
+    border-radius: 9px;
+}
+
+.ysc-network-sidebar-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 43px;
+
+    width: 43px;
+    height: 43px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 8px;
+
+    font-size: 19px;
+}
+
+.ysc-network-sidebar-heading h3 {
+    color: #ffffff !important;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    margin: 0 0 5px;
+}
+
+.ysc-network-sidebar-heading p {
+    color: #dceaf3 !important;
+
+    font-size: 11px;
+
+    margin: 0;
+}
+
+.ysc-network-city-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    flex: 1;
+    min-height: 0;
+
+    padding-right: 5px;
+
+    overflow-y: auto;
+
+    scrollbar-width: thin;
+    scrollbar-color: #f7941d #fff3e5;
+}
+
+.ysc-network-city-list::-webkit-scrollbar {
+    width: 5px;
+}
+
+.ysc-network-city-list::-webkit-scrollbar-thumb {
+    background: #f7941d;
+    border-radius: 10px;
+}
+
+/* =========================================
+   COLOURFUL CITY CARDS
+========================================= */
+
+.ysc-network-city {
+    --city-bg: #fff0e3;
+    --city-color: #482014;
+    --city-icon-bg: #482014;
+    --city-icon-color: #ffb347;
+
+    display: flex;
+    align-items: center;
+    gap: 11px;
+
+    flex-shrink: 0;
+
+    width: 100%;
+    min-height: 67px;
+
+    padding: 10px;
+
+    background: var(--city-bg) !important;
+    color: var(--city-color) !important;
+
+    border: 1px solid rgba(72, 32, 20, 0.09) !important;
+    border-left: 4px solid var(--city-icon-bg) !important;
+    border-radius: 8px;
+
+    text-align: left;
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease;
+}
+
+.ysc-network-city:nth-child(3n + 2) {
+    --city-bg: #ffe5c4;
+    --city-color: #482014;
+    --city-icon-bg: #f7941d;
+    --city-icon-color: #482014;
+}
+
+.ysc-network-city:nth-child(3n + 3) {
+    --city-bg: #eaf3f8;
+    --city-color: #092d46;
+    --city-icon-bg: #092d46;
+    --city-icon-color: #ffffff;
+}
+
+.ysc-network-city-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 38px;
+
+    width: 38px;
+    height: 38px;
+
+    background: var(--city-icon-bg) !important;
+    color: var(--city-icon-color) !important;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+}
+
+.ysc-network-city-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-network-city-text strong {
+    display: block;
+
+    color: inherit !important;
+
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.4;
+}
+
+.ysc-network-city-text small {
+    display: block;
+
+    color: inherit !important;
+
+    font-size: 10px;
+    font-weight: 500;
+
+    margin-top: 4px;
+
+    opacity: 0.85;
+}
+
+.ysc-network-city-arrow {
+    color: inherit !important;
+
+    font-size: 10px;
+}
+
+.ysc-network-city:hover,
+.ysc-network-city-active {
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border-left-color: #f7941d !important;
+}
+
+.ysc-network-city:hover .ysc-network-city-icon,
+.ysc-network-city-active .ysc-network-city-icon {
+    background: #f7941d !important;
+    color: #482014 !important;
+}
+
+/* =========================================
+   MAP FOOTER
+========================================= */
+
+.ysc-network-map-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    padding: 15px 20px;
+
+    background: #482014 !important;
+}
+
+.ysc-network-map-footer span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #ffffff !important;
+
+    font-size: 11px;
+}
+
+.ysc-network-map-footer i {
+    color: #ffb347 !important;
+}
+
+.ysc-network-map-footer strong {
+    color: #ffb347 !important;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+/* =========================================
+   SELECTED DESTINATION DETAILS
+========================================= */
+
+.ysc-network-selected {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+
+    padding: 20px;
+    margin-top: 20px;
+
+    background: linear-gradient(
+        135deg,
+        #ffce8c,
+        #f7941d
+    ) !important;
+
+    border-left: 5px solid #482014;
+    border-radius: 12px;
+
+    box-shadow: 0 6px 20px rgba(72, 32, 20, 0.10);
+}
+
+.ysc-network-selected-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 60px;
+
+    width: 60px;
+    height: 60px;
+
+    background: #482014 !important;
+    color: #ffb347 !important;
+
+    border-radius: 12px;
+
+    font-size: 25px;
+}
+
+.ysc-network-selected-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-network-selected-content > span {
+    color: #482014 !important;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.ysc-network-selected-content h3 {
+    color: #482014 !important;
+
+    font-size: 23px;
+    font-weight: 800;
+
+    margin: 6px 0;
+}
+
+.ysc-network-selected-content p {
+    color: #482014 !important;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.ysc-network-selected > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    flex-shrink: 0;
+
+    padding: 12px 17px;
+
+    background: #482014 !important;
+    color: #ffffff !important;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+}
+
+.ysc-network-selected > a:hover {
+    background: #092d46 !important;
+}
+
+/* =========================================
+   MAJOR NETWORK SERVICES
+========================================= */
+
+.ysc-network-services-heading {
+    margin: 40px 0 23px;
+    text-align: center;
+}
+
+.ysc-network-services-heading > span {
+    color: #a94e06 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ysc-network-services-heading h2 {
+    color: #482014 !important;
+
+    font-size: clamp(25px, 3vw, 35px);
+    font-weight: 800;
+
+    margin: 10px 0;
+}
+
+.ysc-network-services-heading p {
+    color: #725345 !important;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.ysc-network-section .row > div:nth-child(2)
+.ysc-network-service-card {
+    --network-card-bg: linear-gradient(
+        135deg,
+        #ffce8c,
+        #f7941d
+    );
+
+    --network-card-text: #482014;
+    --network-card-accent: #482014;
+    --network-card-icon: #ffb347;
+}
+
+.ysc-network-section .row > div:nth-child(3)
+.ysc-network-service-card {
+    --network-card-bg: linear-gradient(
+        135deg,
+        #205674,
+        #092d46
+    );
+
+    --network-card-text: #ffffff;
+    --network-card-accent: #ffb347;
+    --network-card-icon: #092d46;
+}
+
+.ysc-network-section .row > div:nth-child(4)
+.ysc-network-service-card {
+    --network-card-bg: linear-gradient(
+        135deg,
+        #ffe8c9,
+        #ffb347
+    );
+
+    --network-card-text: #482014;
+    --network-card-accent: #482014;
+    --network-card-icon: #ffb347;
+}
+
+.ysc-network-service-card {
+    position: relative;
+
+    height: 100%;
+    padding: 22px 18px;
+
+    background: var(--network-card-bg) !important;
+    color: var(--network-card-text) !important;
+
+    border-bottom: 4px solid var(--network-card-accent);
+    border-radius: 13px;
+
+    box-shadow: 0 7px 20px rgba(72, 32, 20, 0.12);
+
+    overflow: hidden;
+
+    transition: transform 0.3s ease;
+}
+
+.ysc-network-service-card:hover {
+    transform: translateY(-5px);
+}
+
+.ysc-network-service-number {
+    position: absolute;
+    top: 10px;
+    right: 13px;
+
+    color: var(--network-card-text) !important;
+
+    font-size: 42px;
+    font-weight: 900;
+
+    opacity: 0.12;
+}
+
+.ysc-network-service-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 53px;
+    height: 53px;
+
+    background: var(--network-card-accent) !important;
+    color: var(--network-card-icon) !important;
+
+    border-radius: 11px;
+
+    font-size: 23px;
+
+    margin-bottom: 17px;
+}
+
+.ysc-network-service-card h3 {
+    color: var(--network-card-text) !important;
+
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 0 0 12px;
+}
+
+.ysc-network-service-line {
+    width: 40px;
+    height: 3px;
+
+    background: var(--network-card-accent);
+
+    border-radius: 10px;
+
+    margin-bottom: 13px;
+}
+
+.ysc-network-service-card p {
+    color: var(--network-card-text) !important;
+
+    font-size: 12px;
+    line-height: 1.8;
+
+    margin: 0;
+}
+
+/* =========================================
+   BOTTOM BOOKING BANNER
+========================================= */
+
+.ysc-network-bottom {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 25px;
+    margin-top: 30px;
+
+    background: linear-gradient(
+        120deg,
+        #092d46,
+        #174965,
+        #092d46
+    ) !important;
+
+    border-left: 6px solid #f7941d;
+    border-radius: 14px;
+
+    box-shadow: 0 8px 25px rgba(9, 45, 70, 0.15);
+}
+
+.ysc-network-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 65px;
+
+    width: 65px;
+    height: 65px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 13px;
+
+    font-size: 30px;
+}
+
+.ysc-network-bottom-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.ysc-network-bottom-content > span {
+    color: #ffb347 !important;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.8px;
+}
+
+.ysc-network-bottom-content h3 {
+    color: #ffffff !important;
+
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1.4;
+
+    margin: 7px 0;
+}
+
+.ysc-network-bottom-content p {
+    color: #e3edf4 !important;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin: 0;
+}
+
+.ysc-network-bottom-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+
+    flex-shrink: 0;
+}
+
+.ysc-network-bottom-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    min-height: 43px;
+    padding: 12px 17px;
+
+    background: #f7941d !important;
+    color: #482014 !important;
+
+    border-radius: 7px;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    text-decoration: none !important;
+
+    transition: background 0.25s ease;
+}
+
+.ysc-network-bottom-actions a:last-child {
+    background: #ffffff !important;
+}
+
+.ysc-network-bottom-actions a:last-child i {
+    color: #168346 !important;
+    font-size: 18px;
+}
+
+.ysc-network-bottom-actions a:hover {
+    background: #482014 !important;
+    color: #ffffff !important;
+}
+
+.ysc-network-bottom-actions a:hover i {
+    color: #ffb347 !important;
+}
+
+.ysc-network-section button:focus-visible,
+.ysc-network-section a:focus-visible {
+    outline: 3px solid #f7941d;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   LAPTOP RESPONSIVE
+========================================= */
+
+@media (max-width: 1199px) {
+
+    .ysc-network-summary-card {
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .ysc-network-summary-icon {
+        flex-basis: 48px;
+
+        width: 48px;
+        height: 48px;
+
+        font-size: 22px;
+    }
+
+    .ysc-network-summary-card h3 {
+        font-size: 25px;
+    }
+
+    .ysc-network-summary-card span {
+        font-size: 8px;
+    }
+
+    .ysc-network-sidebar {
+        padding: 12px;
+    }
+
+    .ysc-network-sidebar-heading h3 {
+        font-size: 15px;
+    }
+
+    .ysc-network-city-text strong {
+        font-size: 12px;
+    }
+
+    .ysc-network-service-card {
+        padding: 18px 14px;
+    }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .ysc-network-section {
+        padding: 40px 0;
+    }
+
+    .ysc-network-map-wrapper {
+        height: 480px;
+    }
+
+    .ysc-network-sidebar {
+        height: 350px;
+
+        border-left: 0;
+        border-top: 1px solid #ead8c7;
+    }
+
+    .ysc-network-city-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        align-content: start;
+    }
+
+    .ysc-network-bottom {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .ysc-network-bottom-actions {
+        flex-direction: row;
+
+        width: 100%;
+        padding-left: 80px;
+    }
+
+    .ysc-network-bottom-actions a {
+        flex: 1;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+
+    .ysc-network-section {
+        padding: 28px 0;
+    }
+
+    .ysc-network-heading {
+        margin-bottom: 22px;
+    }
+
+    .ysc-network-eyebrow {
+        padding: 8px 12px;
+
+        font-size: 9px;
+        letter-spacing: 0.4px;
+    }
+
+    .ysc-network-heading h2 {
+        font-size: 29px;
+    }
+
+    .ysc-network-heading p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .ysc-network-summary-card {
+        min-height: 95px;
+        padding: 14px;
+    }
+
+    .ysc-network-summary-icon {
+        flex-basis: 48px;
+
+        width: 48px;
+        height: 48px;
+    }
+
+    .ysc-network-summary-card h3 {
+        font-size: 23px;
+    }
+
+    .ysc-network-summary-card span {
+        font-size: 9px;
+    }
+
+    .ysc-network-summary {
+        margin-bottom: 18px;
+    }
+
+    .ysc-network-map-card {
+        border-radius: 12px;
+    }
+
+    .ysc-network-map-header {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .ysc-network-map-header h3 {
+        font-size: 20px;
+    }
+
+    .ysc-network-map-header p {
+        font-size: 11px;
+    }
+
+    .ysc-network-map-count {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .ysc-network-filter-bar {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        padding: 10px;
+        gap: 7px;
+    }
+
+    .ysc-network-filter,
+    .ysc-network-reset {
+        width: 100%;
+
+        min-height: 37px;
+        padding: 8px 6px;
+
+        font-size: 10px;
+
+        margin: 0;
+    }
+
+    .ysc-network-map-wrapper {
+        height: 410px;
+    }
+
+    .ysc-network-map-legend {
+        bottom: 25px;
+        left: 8px;
+
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .ysc-network-map-legend span {
+        font-size: 9px;
+    }
+
+    .ysc-network-sidebar {
+        height: 340px;
+        padding: 12px;
+    }
+
+    .ysc-network-city-list {
+        grid-template-columns: 1fr;
+    }
+
+    .ysc-network-city {
+        min-height: 60px;
+    }
+
+    .ysc-network-city-text strong {
+        font-size: 13px;
+    }
+
+    .ysc-network-map-footer {
+        flex-direction: column;
+        align-items: flex-start;
+
+        padding: 13px;
+        gap: 9px;
+    }
+
+    .ysc-network-map-footer span {
+        font-size: 10px;
+        line-height: 1.6;
+    }
+
+    .ysc-network-selected {
+        flex-wrap: wrap;
+
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .ysc-network-selected-icon {
+        flex-basis: 43px;
+
+        width: 43px;
+        height: 43px;
+
+        font-size: 20px;
+    }
+
+    .ysc-network-selected-content h3 {
+        font-size: 18px;
+    }
+
+    .ysc-network-selected-content p {
+        font-size: 11px;
+    }
+
+    .ysc-network-selected > a {
+        width: 100%;
+    }
+
+    .ysc-network-services-heading {
+        margin-top: 28px;
+    }
+
+    .ysc-network-service-card {
+        padding: 20px;
+    }
+
+    .ysc-network-service-card h3 {
+        font-size: 20px;
+    }
+
+    .ysc-network-service-card p {
+        font-size: 13px;
+    }
+
+    .ysc-network-service-card:hover {
+        transform: none;
+    }
+
+    .ysc-network-bottom {
+        padding: 17px 13px;
+        gap: 12px;
+
+        margin-top: 22px;
+    }
+
+    .ysc-network-bottom-icon {
+        flex-basis: 43px;
+
+        width: 43px;
+        height: 43px;
+
+        font-size: 21px;
+    }
+
+    .ysc-network-bottom-content > span {
+        font-size: 8px;
+    }
+
+    .ysc-network-bottom-content h3 {
+        font-size: 18px;
+    }
+
+    .ysc-network-bottom-content p {
+        font-size: 11px;
+    }
+
+    .ysc-network-bottom-actions {
+        flex-direction: column;
+
+        width: 100%;
+        padding-left: 0;
+    }
+
+    .ysc-network-bottom-actions a {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ysc-network-marker-pune::before {
+        animation: none !important;
+    }
+
+    .ysc-network-section * {
+        transition: none !important;
+    }
+
+    .ysc-network-service-card:hover {
+        transform: none !important;
+    }
+}

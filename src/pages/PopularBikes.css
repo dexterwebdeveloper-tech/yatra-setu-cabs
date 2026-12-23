@@ -1,0 +1,1084 @@
+/* =========================================
+   YATRA SETU CABS - POPULAR CABS
+========================================= */
+
+.ysc-popular-section {
+    --ys-brown: #482014;
+    --ys-orange: #f7941d;
+    --ys-navy: #092d46;
+    --ys-cream: #fff3e5;
+
+    position: relative;
+    padding: 10px 0 !important;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(247, 148, 29, 0.15),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #fff3e5,
+            #ffffff,
+            #fff8ef
+        ) !important;
+}
+
+.ysc-popular-section * {
+    box-sizing: border-box;
+}
+
+/* SECTION HEADING */
+
+.ysc-popular-section .ysc-popular-heading {
+    max-width: 800px;
+    margin: 0 auto 35px !important;
+    text-align: center !important;
+}
+
+.ysc-popular-subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 17px;
+    margin-bottom: 14px;
+
+    background: #ffe5c4;
+    color: #934306;
+
+    border: 1px solid #efc897;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.ysc-popular-section .ysc-popular-heading h2 {
+    color: #482014 !important;
+    font-size: clamp(28px, 4vw, 42px) !important;
+    font-weight: 800 !important;
+    margin: 0 0 14px !important;
+}
+
+.ysc-popular-section .ysc-popular-heading h2 span {
+    color: #b65c09 !important;
+}
+
+.ysc-popular-section .ysc-popular-heading p {
+    color: #795b49 !important;
+    font-size: 15px !important;
+    line-height: 1.8 !important;
+    margin: 0 !important;
+}
+
+.ysc-popular-heading-line {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-bottom: 17px;
+}
+
+.ysc-popular-heading-line span {
+    height: 4px;
+    border-radius: 10px;
+}
+
+.ysc-popular-heading-line span:nth-child(1) {
+    width: 25px;
+    background: #482014;
+}
+
+.ysc-popular-heading-line span:nth-child(2) {
+    width: 50px;
+    background: #f7941d;
+}
+
+.ysc-popular-heading-line span:nth-child(3) {
+    width: 25px;
+    background: #092d46;
+}
+
+/* =========================================
+   CARD COLOUR THEMES
+========================================= */
+
+.ysc-popular-brown {
+    --cab-color: #482014;
+    --cab-gradient: linear-gradient(135deg, #754129, #482014);
+    --cab-light: #f8ede5;
+    --cab-header-text: #ffffff;
+    --cab-accent: #482014;
+}
+
+.ysc-popular-orange {
+    --cab-color: #934306;
+    --cab-gradient: linear-gradient(135deg, #ffbf69, #f7941d);
+    --cab-light: #fff0dc;
+    --cab-header-text: #482014;
+    --cab-accent: #f7941d;
+}
+
+.ysc-popular-navy {
+    --cab-color: #092d46;
+    --cab-gradient: linear-gradient(135deg, #205674, #092d46);
+    --cab-light: #eaf2f7;
+    --cab-header-text: #ffffff;
+    --cab-accent: #092d46;
+}
+
+/* =========================================
+   MAIN VEHICLE CARD
+========================================= */
+
+.ysc-popular-section .ysc-popular-card {
+    position: relative;
+
+    display: flex !important;
+    flex-direction: column !important;
+
+    width: 100% !important;
+    min-width: 0;
+    height: 100%;
+
+    background: #ffffff !important;
+
+    border: 1px solid #ead8c5 !important;
+    border-bottom: 5px solid var(--cab-accent) !important;
+    border-radius: 18px !important;
+
+    overflow: hidden;
+
+    box-shadow: 0 7px 25px rgba(72, 32, 20, 0.08);
+
+    transition:
+        transform 0.35s ease,
+        box-shadow 0.35s ease;
+}
+
+.ysc-popular-section .ysc-popular-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(72, 32, 20, 0.15);
+}
+
+/* CARD HEADER */
+
+.ysc-popular-card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 12px 18px;
+
+    background: var(--cab-gradient);
+    color: var(--cab-header-text);
+}
+
+.ysc-popular-category {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.ysc-popular-category i {
+    font-size: 17px;
+}
+
+.ysc-popular-number {
+    padding: 5px 10px;
+
+    background: rgba(255, 255, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 6px;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* =========================================
+   VEHICLE IMAGE
+========================================= */
+
+.ysc-popular-section .ysc-popular-image {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 270px;
+
+    padding: 15px;
+
+    background: #ffffff !important;
+
+    border-bottom: 1px solid #f0e4d9;
+
+    overflow: hidden;
+}
+
+.ysc-popular-section .ysc-popular-image img {
+    display: block !important;
+
+    width: 100% !important;
+    height: 100% !important;
+
+    object-fit: contain !important;
+
+    transition: transform 0.45s ease;
+}
+
+.ysc-popular-card:hover .ysc-popular-image img {
+    transform: scale(1.045);
+}
+
+/* AC LABEL */
+
+.ysc-popular-ac {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 7px 10px;
+
+    background: #092d46;
+    color: #ffffff;
+
+    border-radius: 6px;
+
+    font-size: 10px;
+    font-weight: 800;
+
+    box-shadow: 0 3px 10px rgba(9, 45, 70, 0.15);
+}
+
+/* FAVORITE BUTTON */
+
+.ysc-popular-section .ysc-popular-favorite {
+    position: absolute;
+    top: 13px;
+    right: 13px;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 42px;
+    height: 42px;
+
+    padding: 0 !important;
+
+    background: #ffffff !important;
+    color: #482014 !important;
+
+    border: 1px solid #ead8c5 !important;
+    border-radius: 50% !important;
+
+    font-size: 19px;
+
+    box-shadow: 0 4px 12px rgba(72, 32, 20, 0.12);
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.ysc-popular-section .ysc-popular-favorite:hover,
+.ysc-popular-section .ysc-popular-favorite.active {
+    background: #fff0f0 !important;
+    color: #dc2626 !important;
+    border-color: #f5b6b6 !important;
+}
+
+/* =========================================
+   VEHICLE CONTENT
+========================================= */
+
+.ysc-popular-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    padding: 22px;
+}
+
+.ysc-popular-title-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.ysc-popular-brand {
+    display: block;
+
+    color: #a4510a;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+
+    margin-bottom: 5px;
+}
+
+.ysc-popular-section .ysc-popular-title-row h3 {
+    color: var(--cab-color) !important;
+
+    font-size: 24px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    margin: 0 !important;
+}
+
+.ysc-popular-title-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 46px;
+
+    width: 46px;
+    height: 46px;
+
+    background: var(--cab-gradient);
+    color: var(--cab-header-text);
+
+    border-radius: 13px 13px 13px 4px;
+
+    font-size: 20px;
+}
+
+.ysc-popular-title-line {
+    width: 55px;
+    height: 4px;
+
+    margin: 13px 0;
+
+    background: var(--cab-gradient);
+    border-radius: 10px;
+
+    transition: width 0.3s ease;
+}
+
+.ysc-popular-card:hover .ysc-popular-title-line {
+    width: 95px;
+}
+
+.ysc-popular-section .ysc-popular-description {
+    flex: 1;
+
+    color: #795b49 !important;
+
+    font-size: 14px !important;
+    line-height: 1.8 !important;
+
+    margin: 0 0 18px !important;
+}
+
+/* =========================================
+   VEHICLE SPECIFICATIONS
+========================================= */
+
+.ysc-popular-specifications {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.ysc-popular-spec {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    min-width: 0;
+    min-height: 53px;
+
+    padding: 9px 11px;
+
+    background: var(--cab-light);
+
+    border: 1px solid rgba(72, 32, 20, 0.06);
+    border-radius: 9px;
+
+    color: var(--cab-color);
+
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ysc-popular-spec-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 32px;
+
+    width: 32px;
+    height: 32px;
+
+    background: var(--cab-gradient);
+    color: var(--cab-header-text);
+
+    border-radius: 8px;
+
+    font-size: 14px;
+}
+
+.ysc-popular-spec > span:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* TRAVEL TYPE LABELS */
+
+.ysc-popular-travel-types {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+
+    margin-bottom: 19px;
+}
+
+.ysc-popular-travel-types span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+
+    padding: 6px 9px;
+
+    background: #fff7ec;
+    color: #79502e;
+
+    border: 1px solid #efddc7;
+    border-radius: 20px;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.ysc-popular-travel-types i {
+    color: #a4510a;
+    font-size: 10px;
+}
+
+/* =========================================
+   PRICE AND BOOKING BUTTON
+========================================= */
+
+.ysc-popular-booking {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+
+    padding-top: 17px;
+
+    border-top: 1px dashed #d9bfa9;
+}
+
+.ysc-popular-price small {
+    display: block;
+
+    color: #795b49;
+
+    font-size: 11px;
+    font-weight: 600;
+
+    margin-bottom: 3px;
+}
+
+.ysc-popular-section .ysc-popular-price h4 {
+    color: var(--cab-color) !important;
+
+    font-size: 31px !important;
+    font-weight: 800 !important;
+
+    line-height: 1.2 !important;
+    margin: 0 !important;
+}
+
+.ysc-popular-price h4 span {
+    color: #795b49 !important;
+
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+.ysc-popular-section .ysc-popular-book-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px;
+
+    min-height: 47px;
+
+    padding: 12px 18px !important;
+
+    background: var(--cab-gradient) !important;
+    color: var(--cab-header-text) !important;
+
+    border: none !important;
+    border-radius: 9px !important;
+
+    font-size: 13px !important;
+    font-weight: 800 !important;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease;
+}
+
+.ysc-popular-book-btn .fa-whatsapp {
+    font-size: 20px;
+}
+
+.ysc-popular-book-btn .fa-arrow-right-long {
+    font-size: 12px;
+}
+
+.ysc-popular-section .ysc-popular-book-btn:hover {
+    background: #092d46 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+/* CARD FOOTER */
+
+.ysc-popular-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 12px;
+
+    background: var(--cab-light);
+    color: var(--cab-color);
+
+    border-top: 1px solid rgba(72, 32, 20, 0.07);
+
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+}
+
+/* =========================================
+   PRICING NOTE
+========================================= */
+
+.ysc-popular-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-top: 23px;
+    padding: 15px 18px;
+
+    background: #fff0dc;
+
+    border: 1px solid #efd0a9;
+    border-left: 4px solid #f7941d;
+    border-radius: 9px;
+}
+
+.ysc-popular-note i {
+    color: #a4510a;
+    font-size: 17px;
+    margin-top: 3px;
+}
+
+.ysc-popular-section .ysc-popular-note p {
+    color: #79502e !important;
+
+    font-size: 12px !important;
+    line-height: 1.7 !important;
+
+    margin: 0 !important;
+}
+
+/* =========================================
+   EXPLORE COMPLETE FLEET BANNER
+========================================= */
+
+.ysc-popular-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    padding: 24px;
+    margin-top: 25px;
+
+    background: linear-gradient(
+        125deg,
+        #205674,
+        #092d46
+    );
+
+    border-left: 5px solid #f7941d;
+    border-radius: 14px;
+
+    box-shadow: 0 7px 20px rgba(9, 45, 70, 0.12);
+}
+
+.ysc-popular-bottom-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.ysc-popular-bottom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: 0 0 60px;
+
+    width: 60px;
+    height: 60px;
+
+    background: #ffb347;
+    color: #482014;
+
+    border-radius: 14px;
+
+    font-size: 26px;
+}
+
+.ysc-popular-section .ysc-popular-bottom h3 {
+    color: #ffffff !important;
+
+    font-size: 21px !important;
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+
+    margin: 0 0 6px !important;
+}
+
+.ysc-popular-section .ysc-popular-bottom p {
+    color: #d6e6ef !important;
+
+    font-size: 13px !important;
+    line-height: 1.7 !important;
+
+    margin: 0 !important;
+}
+
+.ysc-popular-section .ysc-popular-explore-btn {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 12px;
+
+    flex-shrink: 0;
+
+    padding: 14px 20px !important;
+
+    background: #ffb347 !important;
+    color: #482014 !important;
+
+    border-radius: 9px !important;
+
+    font-size: 13px !important;
+    font-weight: 800 !important;
+
+    text-decoration: none !important;
+
+    transition: all 0.25s ease;
+}
+
+.ysc-popular-section .ysc-popular-explore-btn:hover {
+    background: #ffffff !important;
+    color: #092d46 !important;
+}
+
+/* =========================================
+   TABLET VIEW
+========================================= */
+
+@media (max-width: 991px) {
+
+    .ysc-popular-section {
+        padding: 45px 0 !important;
+    }
+
+    .ysc-popular-section .ysc-popular-image {
+        height: 230px;
+    }
+
+    .ysc-popular-content {
+        padding: 17px;
+    }
+
+    .ysc-popular-section .ysc-popular-title-row h3 {
+        font-size: 21px !important;
+    }
+
+    .ysc-popular-spec {
+        padding: 8px;
+        gap: 7px;
+        font-size: 11px;
+    }
+
+    .ysc-popular-spec-icon {
+        flex-basis: 28px;
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+    }
+
+    .ysc-popular-section .ysc-popular-book-btn {
+        padding: 11px 12px !important;
+        font-size: 12px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-bottom h3 {
+        font-size: 18px !important;
+    }
+
+}
+
+/* =========================================
+   MOBILE VIEW
+========================================= */
+
+@media (max-width: 767px) {
+
+    .ysc-popular-section {
+        padding: 30px 0 !important;
+    }
+
+    .ysc-popular-section .ysc-popular-heading {
+        margin-bottom: 25px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-heading h2 {
+        font-size: 28px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-heading p {
+        font-size: 13px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-card {
+        border-radius: 13px !important;
+    }
+
+    .ysc-popular-card-header {
+        padding: 11px 14px;
+    }
+
+    .ysc-popular-section .ysc-popular-image {
+        height: 235px;
+        padding: 12px;
+    }
+
+    .ysc-popular-content {
+        padding: 16px;
+    }
+
+    .ysc-popular-section .ysc-popular-title-row h3 {
+        font-size: 22px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-description {
+        font-size: 13px !important;
+    }
+
+    .ysc-popular-specifications {
+        gap: 8px;
+    }
+
+    .ysc-popular-spec {
+        min-height: 47px;
+        font-size: 12px;
+    }
+
+    .ysc-popular-section .ysc-popular-price h4 {
+        font-size: 28px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-book-btn {
+        min-height: 44px;
+        padding: 11px 14px !important;
+    }
+
+    .ysc-popular-card-footer {
+        font-size: 10px;
+    }
+
+    .ysc-popular-bottom {
+        flex-direction: column;
+        align-items: stretch;
+
+        padding: 18px;
+        gap: 17px;
+    }
+
+    .ysc-popular-bottom-info {
+        gap: 12px;
+    }
+
+    .ysc-popular-bottom-icon {
+        flex-basis: 45px;
+        width: 45px;
+        height: 45px;
+        font-size: 21px;
+    }
+
+    .ysc-popular-section .ysc-popular-bottom h3 {
+        font-size: 17px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-bottom p {
+        font-size: 12px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-explore-btn {
+        width: 100%;
+    }
+
+}
+
+/* EXTRA SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .ysc-popular-section .ysc-popular-image {
+        height: 205px;
+    }
+
+    .ysc-popular-content {
+        padding: 12px;
+    }
+
+    .ysc-popular-spec {
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    .ysc-popular-section .ysc-popular-title-row h3 {
+        font-size: 19px !important;
+    }
+
+    .ysc-popular-booking {
+        gap: 8px;
+    }
+
+    .ysc-popular-section .ysc-popular-book-btn {
+        padding: 10px !important;
+        font-size: 11px !important;
+    }
+
+    .ysc-popular-book-btn .fa-arrow-right-long {
+        display: none;
+    }
+
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.ysc-popular-section button:focus-visible,
+.ysc-popular-section a:focus-visible {
+    outline: 3px solid #f7941d !important;
+    outline-offset: 3px;
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .ysc-popular-section *,
+    .ysc-popular-section *::before,
+    .ysc-popular-section *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   YATRA SETU CABS - BOOKING WITHOUT RATES
+========================================= */
+
+.ysc-popular-section .ysc-popular-booking {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+    gap: 12px !important;
+
+    width: 100% !important;
+    padding-top: 17px !important;
+    margin-top: auto !important;
+
+    border-top: 1px dashed #d9bfa9 !important;
+}
+
+/* REMOVE OLD PRICE */
+
+.ysc-popular-section .ysc-popular-price,
+.ysc-popular-section .ysc-popular-note {
+    display: none !important;
+}
+
+/* COMMON BUTTON DESIGN */
+
+.ysc-popular-section .ysc-popular-call-btn,
+.ysc-popular-section .ysc-popular-book-btn {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 48px !important;
+
+    padding: 13px 10px !important;
+    margin: 0 !important;
+
+    border: none !important;
+    border-radius: 9px !important;
+
+    font-size: 14px !important;
+    font-weight: 800 !important;
+
+    text-decoration: none !important;
+    white-space: nowrap !important;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+/* CALL NOW BUTTON */
+
+.ysc-popular-section .ysc-popular-call-btn {
+    background: linear-gradient(
+        135deg,
+        #754129,
+        #482014
+    ) !important;
+
+    color: #ffffff !important;
+
+    box-shadow: 0 4px 12px rgba(72, 32, 20, 0.15);
+}
+
+.ysc-popular-section .ysc-popular-call-btn i {
+    color: #ffb347 !important;
+    font-size: 17px !important;
+}
+
+.ysc-popular-section .ysc-popular-call-btn:hover {
+    background: #092d46 !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+/* WHATSAPP BOOK NOW BUTTON */
+
+.ysc-popular-section .ysc-popular-book-btn {
+    background: linear-gradient(
+        135deg,
+        #ffb347,
+        #f7941d
+    ) !important;
+
+    color: #482014 !important;
+
+    box-shadow: 0 4px 12px rgba(247, 148, 29, 0.18);
+}
+
+.ysc-popular-section .ysc-popular-book-btn i {
+    color: inherit !important;
+    font-size: 21px !important;
+}
+
+.ysc-popular-section .ysc-popular-book-btn:hover {
+    background: #128c4a !important;
+    color: #ffffff !important;
+
+    transform: translateY(-2px);
+}
+
+/* TABLET RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .ysc-popular-section .ysc-popular-booking {
+        gap: 9px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-call-btn,
+    .ysc-popular-section .ysc-popular-book-btn {
+        font-size: 13px !important;
+        padding: 12px 8px !important;
+    }
+
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 767px) {
+
+    .ysc-popular-section .ysc-popular-booking {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+    }
+
+    .ysc-popular-section .ysc-popular-call-btn,
+    .ysc-popular-section .ysc-popular-book-btn {
+        min-height: 45px !important;
+        font-size: 13px !important;
+        padding: 11px 8px !important;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .ysc-popular-section .ysc-popular-call-btn,
+    .ysc-popular-section .ysc-popular-book-btn {
+        font-size: 12px !important;
+        gap: 6px !important;
+    }
+
+}
