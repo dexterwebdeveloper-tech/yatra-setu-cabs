@@ -196,7 +196,7 @@ const Header = () => {
 
                     <li className="d-flex gap-3 ysc-social-icons">
   <a
-    href="https://www.instagram.com/"
+    href="https://www.instagram.com/yatrasetucab/"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Instagram"
@@ -205,7 +205,7 @@ const Header = () => {
   </a>
 
   <a
-    href="https://www.facebook.com/"
+    href="https://www.facebook.com/profile.php?id=61597950872533"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Facebook"
@@ -214,7 +214,7 @@ const Header = () => {
   </a>
 
   <a
-    href="https://x.com"
+    href="https://x.com/yatrasetucabs"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Twitter"
@@ -223,7 +223,7 @@ const Header = () => {
   </a>
 
   <a
-    href="https://in.pinterest.com/"
+    href="https://in.pinterest.com/yatrasetucab/"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="Pinterest"
@@ -232,7 +232,7 @@ const Header = () => {
   </a>
 
   <a
-    href="https://www.youtube.com/"
+    href="https://www.youtube.com/@Yatrasetucabs"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="YouTube"
