@@ -39,7 +39,7 @@ const testimonials = [
   },
   {
     id: 4,
-    name: "Miss. Priya Joshi",
+    name: "Miss. Priya Patel",
     location: "Pimpri-Chinchwad, Pune",
     title: "Convenient Outstation Booking",
     description:

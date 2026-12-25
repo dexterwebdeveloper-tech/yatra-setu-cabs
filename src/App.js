@@ -193,18 +193,15 @@ import Services from './components/Services';
 import OurFleet from './pages/OurFleet';
 import Packages from './pages/Packages';
 import OurNetwork from './components/OurNetwork';
-import FloatingContact from './components/FloatingContact';
-import WebMCP from './components/WebMCP';
-import BusinessSchema from './components/BusinessSchema';
 
 function App() {
   return (
     <Router>
       {/* <ContactButtons /> */}
       <ScrollToTop />
-      <FloatingContact />
-      <WebMCP/>
-      <BusinessSchema/>
+      {/* <FloatingContact /> */}
+      {/* <WebMCP/> */}
+      {/* <BusinessSchema/> */}
 <Header />
       <Routes>
         <Route path="/" element={<HeroSection />} />
